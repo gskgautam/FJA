@@ -1,0 +1,13 @@
+#!/bin/bash
+#PBS -P <project>
+#PBS -q copyq
+#PBS -l ncpus=1,mem=8GB,walltime=06:00:00,storage=scratch/<project>
+#PBS -l wd
+#PBS -j oe
+# Stage 2 robustness re-judge (stakes sentence hidden). Per-provider caps on all s2_* spend, enforced in code.
+set -u
+cd "${FJA_ROOT:-$PBS_O_WORKDIR}"
+source venv/bin/activate
+export S2_N=84 S2_CAP_ANTHROPIC=16 S2_CAP_OPENROUTER=24.5 S2_CAP_OPENAI=30 BUDGET_USD=1000
+python audit/stage2_robust.py all
+python audit/fja_pilot.py spend

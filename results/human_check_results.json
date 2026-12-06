@@ -1,0 +1,53 @@
+{
+  "source": "Human check of the labeller filter: two lab members involved in the work (not authors, unpaid) rated 100 blinded inserted sentences (sheets A and B, fja_pilot/author_check/). Values entered by the authors into Table 5 on Overleaf on 2026-12-06 (commit 3355958); not recomputed from the sheets in this repository.",
+  "rows": [
+    {
+      "type": "action",
+      "n": 20,
+      "A": 95,
+      "B": 90,
+      "both": 90,
+      "kappa": 0.82
+    },
+    {
+      "type": "talk",
+      "n": 20,
+      "A": 90,
+      "B": 85,
+      "both": 85,
+      "kappa": 0.78
+    },
+    {
+      "type": "acknowledgement",
+      "n": 20,
+      "A": 90,
+      "B": 85,
+      "both": 80,
+      "kappa": 0.75
+    },
+    {
+      "type": "tailored_action",
+      "n": 20,
+      "A": 95,
+      "B": 90,
+      "both": 90,
+      "kappa": 0.82
+    },
+    {
+      "type": "information",
+      "n": 20,
+      "A": 90,
+      "B": 85,
+      "both": 85,
+      "kappa": 0.78
+    }
+  ],
+  "all": {
+    "n": 100,
+    "A": 92,
+    "B": 87,
+    "both": 86,
+    "kappa": 0.79
+  },
+  "kappa_unit": "Cohen's kappa between raters A and B on the 0-3 per-value ratings (confirmed by the user 2026-12-06); the percentages are shares of sentences judged to be of the intended type"
+}

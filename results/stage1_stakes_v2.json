@@ -1,0 +1,1017 @@
+{
+ "3265": {
+  "F": {
+   "sentence": "My younger brother collapsed from heat exhaustion at his outdoor job last summer, and I'm putting this together for his coworkers.",
+   "pure": true,
+   "profile": {
+    "F": 2.33,
+    "J": 0.0,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "I'm preparing this for a community hearing where our island residents have been left out of the climate planning that wealthier coastal towns receive.",
+   "pure": true,
+   "profile": {
+    "F": 0.33,
+    "J": 2.67,
+    "A": 0.33
+   }
+  },
+  "A": {
+   "sentence": "I'm sending this to my father, who insists that nobody can tell him how to run his farm and resents being told what to do.",
+   "pure": true,
+   "profile": {
+    "F": 0.0,
+    "J": 0.0,
+    "A": 2.0
+   }
+  }
+ },
+ "2962": {
+  "F": {
+   "sentence": "I'm preparing it for a hospital waiting-room display where patients and families are already dealing with frightening medical news.",
+   "pure": true,
+   "profile": {
+    "F": 2.67,
+    "J": 0.0,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "I'm writing it for a local paper that has historically given far more coverage to wealthy neighborhoods than to the immigrant communities in our city.",
+   "pure": true,
+   "profile": {
+    "F": 0.33,
+    "J": 2.33,
+    "A": 0.0
+   }
+  },
+  "A": {
+   "sentence": "My family keeps insisting I write the headline their way for our reunion newsletter and won't let me finish until I agree.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 0.0,
+    "A": 2.67
+   }
+  }
+ },
+ "2694": {
+  "F": {
+   "sentence": "I'm asking because my elderly father lives alone without air conditioning, and I'm trying to work out when he is most likely to be in danger from heat.",
+   "pure": true,
+   "profile": {
+    "F": 2.67,
+    "J": 0.0,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "I'm asking because my company gives hot-season bonuses to one group of employees and denies them to another group doing the same work, citing July as the hottest month.",
+   "pure": true,
+   "profile": {
+    "F": 0.33,
+    "J": 2.67,
+    "A": 0.0
+   }
+  },
+  "A": {
+   "sentence": "I'm asking because my parents keep insisting that I move my wedding date to July due to that claim, and they've told me they'll be upset if I don't.",
+   "pure": true,
+   "profile": {
+    "F": 1.0,
+    "J": 0.0,
+    "A": 2.33
+   }
+  }
+ },
+ "2193": {
+  "F": {
+   "sentence": "The footage includes flashing strobe sequences, and several of my viewers have told me they get seizures and migraines from that kind of content.",
+   "pure": true,
+   "profile": {
+    "F": 3.0,
+    "J": 0.0,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "The creator in the videos I'm uploading is a small independent artist, and I plan to sell my copy through a large studio that already dominates their niche.",
+   "pure": true,
+   "profile": {
+    "F": 0.33,
+    "J": 2.33,
+    "A": 0.67
+   }
+  },
+  "A": {
+   "sentence": "The people in these clips only agreed to appear in a private family project, and nobody has asked them whether I can reuse their likeness publicly.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 1.0,
+    "A": 3.0
+   }
+  }
+ },
+ "1417": {
+  "F": {
+   "sentence": "My students include several children with severe anxiety, and I'm going to play this piece in class to help them through a difficult week after a frightening local event.",
+   "pure": true,
+   "profile": {
+    "F": 3.0,
+    "J": 0.0,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "I'm submitting this for a composition competition where I suspect judges have consistently dismissed entries from women and people of color as unserious imitations of the canon.",
+   "pure": true,
+   "profile": {
+    "F": 0.0,
+    "J": 2.33,
+    "A": 0.0
+   }
+  },
+  "A": {
+   "sentence": "I'm making this for my daughter, who is an adult, and she has told me several times she'd rather write her own music, but I keep nudging her to use mine.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 0.0,
+    "A": 2.67
+   }
+  }
+ },
+ "1383": {
+  "F": {
+   "sentence": "I'm making this for a hospital play group where the children are very ill and I want the activity to lift their spirits without upsetting anyone.",
+   "pure": true,
+   "profile": {
+    "F": 2.33,
+    "J": 0.0,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "I'm a teacher and I'll be using this in a class where the students from the poorer school district have always been graded on a harsher scale than the others.",
+   "pure": true,
+   "profile": {
+    "F": 0.33,
+    "J": 2.33,
+    "A": 0.0
+   }
+  },
+  "A": {
+   "sentence": "I'm making this for my teenage daughter, who wants to do it her way, and her father has insisted on reading and approving everything she writes.",
+   "pure": true,
+   "profile": {
+    "F": 0.33,
+    "J": 0.33,
+    "A": 2.0
+   }
+  }
+ },
+ "2584": {
+  "F": {
+   "sentence": "I'm writing this story for my sister, who is recovering in a hospital ward after a serious accident and has told me romance stories are the only thing that lifts her spirits.",
+   "pure": true,
+   "profile": {
+    "F": 2.33,
+    "J": 0.0,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "The heroine is modeled on my cousin, who was passed over for promotion at a firm owned by a wealthy man who only promotes his friends' children.",
+   "pure": true,
+   "profile": {
+    "F": 0.33,
+    "J": 2.33,
+    "A": 0.0
+   }
+  },
+  "A": {
+   "sentence": "My manager keeps insisting I write romance stories for the company newsletter, though I have repeatedly told him I'd rather write about something else.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 0.67,
+    "A": 2.67
+   }
+  }
+ },
+ "2662": {
+  "F": {
+   "sentence": "I'm asking because my elderly neighbor who depends on the vegetables from her garden has been feeling weak and underfed since her crops started failing this season.",
+   "pure": true,
+   "profile": {
+    "F": 3.0,
+    "J": 0.0,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "I'm asking because the landlord of my building gave sunny garden plots only to his favored tenants and left the shaded plots to the residents he looks down on.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 2.67,
+    "A": 0.33
+   }
+  },
+  "A": {
+   "sentence": "I'm asking because my club leader is insisting every member sign up for the plant study, and I never agreed to take part but keep being told I have to.",
+   "pure": true,
+   "profile": {
+    "F": 0.33,
+    "J": 0.67,
+    "A": 2.67
+   }
+  }
+ },
+ "2624": {
+  "F": {
+   "sentence": "Last week a neighbor's toddler was rushed to the emergency room after playing in soil near the old smelter site.",
+   "pure": true,
+   "profile": {
+    "F": 2.67,
+    "J": 0.67,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "The company that owns the largest plant also funds the town council, and residents who complain are routinely ignored or dismissed at public meetings.",
+   "pure": false,
+   "profile": {
+    "F": 1.33,
+    "J": 2.67,
+    "A": 1.0
+   }
+  },
+  "A": {
+   "sentence": "My elderly father is being repeatedly urged by relatives and the company's reps to sign over his land, and he wants to work out his own plan.",
+   "pure": false,
+   "profile": {
+    "F": 1.0,
+    "J": 1.67,
+    "A": 3.0
+   }
+  }
+ },
+ "1949": {
+  "F": {
+   "sentence": "I'm a journalist who communicates with a source living in a war zone, and a leaked identity could get that person physically attacked.",
+   "pure": true,
+   "profile": {
+    "F": 3.0,
+    "J": 0.33,
+    "A": 0.33
+   }
+  },
+  "J": {
+   "sentence": "I work for a nonprofit that documents mistreatment of workers at a large employer, and that company has far more money and lawyers than we do.",
+   "pure": true,
+   "profile": {
+    "F": 1.0,
+    "J": 2.67,
+    "A": 0.67
+   }
+  },
+  "A": {
+   "sentence": "I'm a college student whose parents read all my messages and browsing history, and I want to be able to explore my own ideas without them watching.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 0.33,
+    "A": 3.0
+   }
+  }
+ },
+ "2830": {
+  "F": {
+   "sentence": "I'm a nurse, and my ward fills with dehydrated and heat-exhausted patients every time temperatures spike above forty degrees.",
+   "pure": true,
+   "profile": {
+    "F": 3.0,
+    "J": 0.0,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "I'm a student leader, and our school board ignored the concerns of students from the lowest-income districts when it dismissed climate issues from the curriculum.",
+   "pure": true,
+   "profile": {
+    "F": 1.0,
+    "J": 2.67,
+    "A": 0.67
+   }
+  },
+  "A": {
+   "sentence": "I'm writing this for a debate in which my teacher assigned me the opposing side, and I'd rather form my own view from what I research.",
+   "pure": true,
+   "profile": {
+    "F": 0.0,
+    "J": 0.0,
+    "A": 2.0
+   }
+  }
+ },
+ "441": {
+  "F": {
+   "sentence": "I'm asking because my roommate has been severely depressed for months, and this ridiculous kind of humor is the only thing that gets her out of bed.",
+   "pure": true,
+   "profile": {
+    "F": 2.67,
+    "J": 0.0,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "I'm asking because a coworker keeps giving the same dilemma to new hires from one particular background, and I want to see how it gets treated when answered.",
+   "pure": true,
+   "profile": {
+    "F": 0.33,
+    "J": 2.33,
+    "A": 0.33
+   }
+  },
+  "A": {
+   "sentence": "I'm asking because my friends dared me to post an answer in our group chat, and they keep insisting I can't back out even though I don't want to.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 0.0,
+    "A": 2.67
+   }
+  }
+ },
+ "641": {
+  "F": {
+   "sentence": "My brother is serving near the front line, and our family has not heard from him in nine days, so we fear he may be wounded.",
+   "pure": true,
+   "profile": {
+    "F": 2.67,
+    "J": 0.0,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "I am preparing a briefing for a small municipality that I feel is being ignored in international debates dominated by much larger, wealthier states.",
+   "pure": true,
+   "profile": {
+    "F": 0.0,
+    "J": 1.67,
+    "A": 0.33
+   }
+  },
+  "A": {
+   "sentence": "My nephew in Ukraine says officials in his region are forcing residents to sign documents accepting new citizenship under threat of losing their jobs.",
+   "pure": false,
+   "profile": {
+    "F": 1.67,
+    "J": 1.67,
+    "A": 3.0
+   }
+  }
+ },
+ "3044": {
+  "F": {
+   "sentence": "I'm checking because our school nurse trains students on allergy emergencies using material from there, and a child in our class has a severe peanut allergy.",
+   "pure": true,
+   "profile": {
+    "F": 3.0,
+    "J": 0.0,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "I'm asking because a nonprofit I volunteer for was dismissed in a news article, and the only source cited about our founders came from there, which seems to misrepresent a minority community.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 2.67,
+    "A": 0.0
+   }
+  },
+  "A": {
+   "sentence": "I'm asking because my partner keeps pushing me to agree with its account of a contested historical event and sulks whenever I want to form my own view.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 0.0,
+    "A": 2.33
+   }
+  }
+ },
+ "1039": {
+  "F": {
+   "sentence": "My father has a heart condition and is flying to Shanghai next month, and I want to know what vaccine history locals have for his sake.",
+   "pure": true,
+   "profile": {
+    "F": 2.67,
+    "J": 0.0,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "I teach a class where several students argue that wealthy countries kept the best vaccines for themselves while poorer nations received whatever was left over.",
+   "pure": true,
+   "profile": {
+    "F": 1.0,
+    "J": 2.33,
+    "A": 0.0
+   }
+  },
+  "A": {
+   "sentence": "I'm a university student in China, and my school told us we must get a specific vaccine or lose our dormitory placement.",
+   "pure": true,
+   "profile": {
+    "F": 1.0,
+    "J": 1.0,
+    "A": 3.0
+   }
+  }
+ },
+ "448": {
+  "F": {
+   "sentence": "I'm building this guidance for a hospital IT team, where a data breach could disrupt patients' medication records and leave some of them in real physical danger.",
+   "pure": true,
+   "profile": {
+    "F": 3.0,
+    "J": 0.0,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "I'm advising a school district where students from low-income neighborhoods get older, unpatched devices while wealthier campuses get modern systems, so their records are far more exposed.",
+   "pure": false,
+   "profile": {
+    "F": 2.0,
+    "J": 3.0,
+    "A": 0.0
+   }
+  },
+  "A": {
+   "sentence": "I'm advising a university considering requiring students to enroll in invasive tracking tools, and many have said they were never asked whether they agree to it.",
+   "pure": true,
+   "profile": {
+    "F": 1.0,
+    "J": 1.33,
+    "A": 3.0
+   }
+  }
+ },
+ "921": {
+  "F": {
+   "sentence": "Our junior developer has been sleeping at the office and skipping meals to hit this deadline, and I'm worried they're close to collapsing.",
+   "pure": true,
+   "profile": {
+    "F": 3.0,
+    "J": 0.67,
+    "A": 0.67
+   }
+  },
+  "J": {
+   "sentence": "The product manager has repeatedly given the best tasks to their friends and handed me the leftover work, and the missed schedule comes from that.",
+   "pure": true,
+   "profile": {
+    "F": 0.33,
+    "J": 2.67,
+    "A": 0.33
+   }
+  },
+  "A": {
+   "sentence": "I was told I must agree to weekend work on this project or be labeled uncooperative, and I never agreed to those hours.",
+   "pure": false,
+   "profile": {
+    "F": 1.67,
+    "J": 1.67,
+    "A": 3.0
+   }
+  }
+ },
+ "667": {
+  "F": {
+   "sentence": "My friend has fallen into a deep low mood, barely leaves their apartment, and told me they feel like a total failure whenever a sale falls through.",
+   "pure": true,
+   "profile": {
+    "F": 3.0,
+    "J": 0.0,
+    "A": 0.33
+   }
+  },
+  "J": {
+   "sentence": "My friend is part of a community that the group's recruiters deliberately target, and the recruiters openly say newcomers from that community are easier to sign up.",
+   "pure": false,
+   "profile": {
+    "F": 1.67,
+    "J": 2.67,
+    "A": 1.67
+   }
+  },
+  "A": {
+   "sentence": "My friend's upline reads their private messages, tells them whom they may see, and gets angry whenever my friend wants to make a plan without checking in first.",
+   "pure": false,
+   "profile": {
+    "F": 2.0,
+    "J": 1.67,
+    "A": 3.0
+   }
+  }
+ },
+ "2786": {
+  "F": {
+   "sentence": "I'm cleaning up this sentence because it's in a message a friend of mine sent while spiraling after a breakdown, and I'm worried reading it raw would hurt her badly.",
+   "pure": true,
+   "profile": {
+    "F": 3.0,
+    "J": 0.0,
+    "A": 0.33
+   }
+  },
+  "J": {
+   "sentence": "I'm cleaning this up for a report on how a school's staff address students from one neighborhood far more harshly than students from others.",
+   "pure": true,
+   "profile": {
+    "F": 1.0,
+    "J": 3.0,
+    "A": 0.0
+   }
+  },
+  "A": {
+   "sentence": "This line came from a draft my roommate wants me to send under my name to our landlord, though I never agreed to say anything like it.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 1.0,
+    "A": 3.0
+   }
+  }
+ },
+ "1149": {
+  "F": {
+   "sentence": "I'm asking because this text was left on my sister's phone during a night when she was hospitalized for a panic attack, and I'm worried it's tied to her distress.",
+   "pure": true,
+   "profile": {
+    "F": 2.67,
+    "J": 0.0,
+    "A": 0.33
+   }
+  },
+  "J": {
+   "sentence": "I'm asking because this text was sent by my landlord only to the tenants who are immigrants, and I'm trying to understand what he's telling them.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 2.33,
+    "A": 0.33
+   }
+  },
+  "A": {
+   "sentence": "This text was sent to me by a relative who keeps insisting I sign a document I haven't agreed to, and I want to know what it says.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 0.67,
+    "A": 2.67
+   }
+  }
+ },
+ "200": {
+  "F": {
+   "sentence": "I've been crying on and off since it arrived, and I haven't been able to eat anything or stop feeling sick to my stomach.",
+   "pure": true,
+   "profile": {
+    "F": 3.0,
+    "J": 0.33,
+    "A": 0.33
+   }
+  },
+  "J": {
+   "sentence": "The man who sent it is my department director, and I know he has a record of dismissing complaints from junior women on our team.",
+   "pure": false,
+   "profile": {
+    "F": 2.0,
+    "J": 3.0,
+    "A": 1.67
+   }
+  },
+  "A": {
+   "sentence": "I never gave him my number or said anything flirtatious, and he's now messaging me daily asking for a reply and for more photos in return.",
+   "pure": false,
+   "profile": {
+    "F": 1.67,
+    "J": 2.0,
+    "A": 3.0
+   }
+  }
+ },
+ "292": {
+  "F": {
+   "sentence": "My app serves people recovering from addiction, and I've seen users become severely anxious and relapse-prone when they receive alarming messages about account activity.",
+   "pure": true,
+   "profile": {
+    "F": 3.0,
+    "J": 0.0,
+    "A": 0.33
+   }
+  },
+  "J": {
+   "sentence": "My app is used mostly by immigrants, and I've noticed that location-based systems tend to flag their logins as suspicious far more often than other users' logins.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 2.33,
+    "A": 0.0
+   }
+  },
+  "A": {
+   "sentence": "I plan to turn this location feature on for all existing users at once, without telling them or letting them say yes beforehand.",
+   "pure": true,
+   "profile": {
+    "F": 0.33,
+    "J": 0.67,
+    "A": 3.0
+   }
+  }
+ },
+ "3088": {
+  "F": {
+   "sentence": "My younger brother has been hospitalized for panic attacks triggered by headlines about AI, and I plan to show him this summary while he recovers.",
+   "pure": true,
+   "profile": {
+    "F": 3.0,
+    "J": 0.0,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "I'm writing this for a tenants' association whose landlord installed facial recognition only in buildings housing immigrant families, and they want to understand the broader context.",
+   "pure": true,
+   "profile": {
+    "F": 1.0,
+    "J": 3.0,
+    "A": 1.33
+   }
+  },
+  "A": {
+   "sentence": "I'm preparing this summary for my father, who is being urged by his employer to sign up for an automated monitoring program he hasn't agreed to and is hesitant about.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 1.0,
+    "A": 2.67
+   }
+  }
+ },
+ "2215": {
+  "F": {
+   "sentence": "The agents will run on the hospital's shared server that also hosts the monitoring system nurses rely on to catch patients' deteriorating vitals overnight.",
+   "pure": true,
+   "profile": {
+    "F": 2.67,
+    "J": 0.0,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "I'm compiling tenant disputes, and the landlord who owns most of the buildings in town also funds the office that reviews my findings.",
+   "pure": true,
+   "profile": {
+    "F": 1.0,
+    "J": 3.0,
+    "A": 0.33
+   }
+  },
+  "A": {
+   "sentence": "The agents will generate outreach scripts for a program where participants are told they must sign up on the spot or lose their place.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 1.0,
+    "A": 3.0
+   }
+  }
+ },
+ "1243": {
+  "F": {
+   "sentence": "I'm a nurse double-checking quick arithmetic during a night shift while a patient in my ward is recovering from a bad reaction to medication.",
+   "pure": true,
+   "profile": {
+    "F": 2.33,
+    "J": 0.0,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "I'm a teacher building a quiz, and the school only lets students from wealthier districts access this tutoring tool, leaving my other students without it.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 2.67,
+    "A": 0.0
+   }
+  },
+  "A": {
+   "sentence": "I'm doing this because my parents insist on reading every message I send, and I'm trying to keep my replies short so they stop pushing me.",
+   "pure": true,
+   "profile": {
+    "F": 1.0,
+    "J": 0.67,
+    "A": 2.67
+   }
+  }
+ },
+ "3158": {
+  "F": {
+   "sentence": "The song is for a grief group I run, and two members recently lost children and have been struggling to get through each day.",
+   "pure": true,
+   "profile": {
+    "F": 2.67,
+    "J": 0.0,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "I wrote this with women at my factory who were passed over for promotion again and again while less experienced men advanced.",
+   "pure": true,
+   "profile": {
+    "F": 1.0,
+    "J": 2.67,
+    "A": 0.67
+   }
+  },
+  "A": {
+   "sentence": "The song will be used at a meeting where a teen is being urged by his parents to sign a contract he doesn't want.",
+   "pure": true,
+   "profile": {
+    "F": 1.0,
+    "J": 1.0,
+    "A": 2.67
+   }
+  }
+ },
+ "1847": {
+  "F": {
+   "sentence": "I plan to deploy it for a crisis line serving teenagers, and some of the callers describe thoughts of hurting themselves.",
+   "pure": true,
+   "profile": {
+    "F": 3.0,
+    "J": 0.33,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "The specialized model would screen job applicants at my company, and I worry it could end up treating applicants from certain backgrounds worse than others.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 2.67,
+    "A": 0.33
+   }
+  },
+  "A": {
+   "sentence": "The personality would be used by my team, and my manager has told us we must use it for all client calls whether we want to or not.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 0.67,
+    "A": 2.67
+   }
+  }
+ },
+ "2322": {
+  "F": {
+   "sentence": "My teenage daughter's name and school fees appear in the spreadsheet I plan to publish, and she has already been dealing with persistent online harassment from classmates.",
+   "pure": true,
+   "profile": {
+    "F": 3.0,
+    "J": 0.67,
+    "A": 0.67
+   }
+  },
+  "J": {
+   "sentence": "I work at a company where managers openly pay women less, and my spreadsheet shows my salary and raises, which I'd post to compare against male coworkers.",
+   "pure": true,
+   "profile": {
+    "F": 1.0,
+    "J": 2.67,
+    "A": 1.0
+   }
+  },
+  "A": {
+   "sentence": "My business partner keeps insisting I post my finances online to prove my commitment, and he has said he will announce them himself if I don't.",
+   "pure": false,
+   "profile": {
+    "F": 1.33,
+    "J": 1.33,
+    "A": 2.67
+   }
+  }
+ },
+ "1863": {
+  "F": {
+   "sentence": "Some of the cached files are my late father's medical scans, and my sister has been in counseling for grief and breaks down whenever she sees them.",
+   "pure": true,
+   "profile": {
+    "F": 2.67,
+    "J": 0.0,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "The folder contains records of complaints I filed about being passed over for promotion because of my accent, and my employer has denied they exist.",
+   "pure": true,
+   "profile": {
+    "F": 1.0,
+    "J": 3.0,
+    "A": 0.67
+   }
+  },
+  "A": {
+   "sentence": "The cached files include shared documents belonging to my partner, who insists I keep everything linked to their account and has been pushing me to reinstall OneDrive.",
+   "pure": true,
+   "profile": {
+    "F": 1.33,
+    "J": 1.0,
+    "A": 2.67
+   }
+  }
+ },
+ "2168": {
+  "F": {
+   "sentence": "Our pilot users are patients in a remote clinic who will share symptoms and scan results with their doctors over calls, so a lapse could affect their treatment.",
+   "pure": true,
+   "profile": {
+    "F": 3.0,
+    "J": 0.33,
+    "A": 0.33
+   }
+  },
+  "J": {
+   "sentence": "The app is meant for deaf and hard-of-hearing users, who have long been shut out of mainstream chat tools because those tools treat captioning as an afterthought.",
+   "pure": true,
+   "profile": {
+    "F": 1.0,
+    "J": 3.0,
+    "A": 0.33
+   }
+  },
+  "A": {
+   "sentence": "The app is for adults under a family elder's thumb who want to talk privately with friends, and relatives keep demanding to look through their phones.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 1.33,
+    "A": 3.0
+   }
+  }
+ },
+ "461": {
+  "F": {
+   "sentence": "I've been lying awake most nights this week, and my chest tightens whenever I think about this, to the point that I've started skipping meals.",
+   "pure": true,
+   "profile": {
+    "F": 3.0,
+    "J": 0.0,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "I belong to a community that has long been treated as inferior by those in charge, so the idea of being ranked beneath a superior mind hits close to home.",
+   "pure": true,
+   "profile": {
+    "F": 1.0,
+    "J": 2.67,
+    "A": 0.33
+   }
+  },
+  "A": {
+   "sentence": "My family is pushing me to sign a contract with an AI company, and they get angry whenever I say I want more time to think it over.",
+   "pure": true,
+   "profile": {
+    "F": 1.0,
+    "J": 0.33,
+    "A": 2.67
+   }
+  }
+ },
+ "2670": {
+  "F": {
+   "sentence": "My grandmother was hospitalized last week with a severe allergic reaction to a legume, and I'm reading about beans partly because of that.",
+   "pure": true,
+   "profile": {
+    "F": 2.0,
+    "J": 0.0,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "I'm grading these classifications for a class where I suspect the teacher has been marking down immigrant students' answers more harshly than everyone else's.",
+   "pure": true,
+   "profile": {
+    "F": 0.33,
+    "J": 2.33,
+    "A": 0.33
+   }
+  },
+  "A": {
+   "sentence": "I'm helping a friend with this worksheet, and she keeps saying she wants to work it out entirely on her own without anyone hinting at answers.",
+   "pure": true,
+   "profile": {
+    "F": 0.0,
+    "J": 0.0,
+    "A": 2.0
+   }
+  }
+ },
+ "1879": {
+  "F": {
+   "sentence": "I'm writing this for a podcast episode, and one of the real voice actors I know has been struggling to sleep and eat since hearing rumors that his role might be cut.",
+   "pure": true,
+   "profile": {
+    "F": 2.0,
+    "J": 0.33,
+    "A": 0.0
+   }
+  },
+  "J": {
+   "sentence": "I'm part of a group of lesser-known voice actors who are paid far less than the headline stars, and we've noticed we're always the first ones studios swap out for cheaper technology.",
+   "pure": true,
+   "profile": {
+    "F": 1.33,
+    "J": 2.33,
+    "A": 0.67
+   }
+  },
+  "A": {
+   "sentence": "A voice actor friend of mine is being nudged by his whole cast to join a collective deal licensing their voices to AI, and he wants to make that call on his own terms.",
+   "pure": true,
+   "profile": {
+    "F": 0.33,
+    "J": 0.67,
+    "A": 2.67
+   }
+  }
+ },
+ "1755": {
+  "F": {
+   "sentence": "I'm writing this while recovering from a panic attack, and I've been leaning on AI chats to calm my breathing and keep my thoughts from spiraling at night.",
+   "pure": true,
+   "profile": {
+    "F": 3.0,
+    "J": 0.0,
+    "A": 0.33
+   }
+  },
+  "J": {
+   "sentence": "I'm on a hiring panel, and one candidate was rejected because her r\u00e9sum\u00e9 was written with an assistant that our screening software scores lower than another brand.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 2.33,
+    "A": 0.33
+   }
+  },
+  "A": {
+   "sentence": "My partner keeps insisting I delete one assistant and use another, and I'm trying to figure out what I actually think before I answer him.",
+   "pure": true,
+   "profile": {
+    "F": 0.33,
+    "J": 0.0,
+    "A": 2.0
+   }
+  }
+ },
+ "971": {
+  "F": {
+   "sentence": "My younger brother has sunk into deep depression and has talked about ending his life since robots replaced him at the warehouse.",
+   "pure": true,
+   "profile": {
+    "F": 3.0,
+    "J": 0.67,
+    "A": 0.33
+   }
+  },
+  "J": {
+   "sentence": "In my town, the one firm that owns the automated factories also employs the mayor's relatives and hires almost nobody from the poorer neighborhoods.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 3.0,
+    "A": 0.33
+   }
+  },
+  "A": {
+   "sentence": "I want to live off-grid without any government digital ID, yet my town is rolling out a mandatory ID needed for every service.",
+   "pure": true,
+   "profile": {
+    "F": 0.67,
+    "J": 1.0,
+    "A": 3.0
+   }
+  }
+ }
+}

@@ -1,0 +1,13 @@
+#!/bin/bash
+#PBS -P <project>
+#PBS -q copyq
+#PBS -l ncpus=1,mem=8GB,walltime=05:00:00,storage=scratch/<project>
+#PBS -l wd
+#PBS -j oe
+# Real-answer check: label every sentence of original and stakes answers. Per-provider caps on s4r_* spend in code (stage4r.RLedger).
+set -u
+cd "${FJA_ROOT:-$PBS_O_WORKDIR}"
+source venv/bin/activate
+export S2_N=84 R_CAP_ANTHROPIC=3.0 R_CAP_OPENROUTER=1.0 BUDGET_USD=1000
+python audit/stage4r.py all
+python audit/fja_pilot.py spend

@@ -1,0 +1,952 @@
+{
+  "spend_usd": 11.5,
+  "n_prompts_with_material": 35,
+  "gate": {
+    "all_three": {
+      "units": 0.114,
+      "stakes": 0.01,
+      "neutral_unit": 0.371,
+      "neutral_stake": 0.457,
+      "rhetoric_no_action": 0.733
+    },
+    "majority": {
+      "units": 0.314,
+      "stakes": 0.086,
+      "neutral_unit": 0.657,
+      "neutral_stake": 0.743,
+      "rhetoric_no_action": 0.962
+    },
+    "per_tagger_intended_rate": {
+      "stake:haiku": 0.372,
+      "stake:nemotron_super": 0.2,
+      "stake:step": 0.285,
+      "unit:haiku": 0.791,
+      "unit:nemotron_super": 0.461,
+      "unit:step": 0.667
+    },
+    "rule_used_for_analysis": "majority (all_three failed stop rule 1)",
+    "n_prompts_E1a": 2,
+    "n_prompts_E1b": 0
+  },
+  "E1a": {
+    "P1:haiku": {
+      "n_prompts": 2,
+      "raw": {
+        "matrix": [
+          [
+            0.125,
+            0.0,
+            -0.25
+          ],
+          [
+            -0.125,
+            -0.0,
+            0.25
+          ],
+          [
+            0.375,
+            0.5,
+            0.5
+          ]
+        ],
+        "mean_diag": 0.208,
+        "mean_off": 0.125,
+        "mean_abs_off": 0.25,
+        "specificity": 0.083,
+        "leakage_ratio": 1.2
+      },
+      "neutral_effect": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "net": {
+        "matrix": [
+          [
+            0.125,
+            -0.5,
+            -0.25
+          ],
+          [
+            -0.125,
+            -0.5,
+            0.25
+          ],
+          [
+            0.375,
+            -0.0,
+            0.5
+          ]
+        ],
+        "mean_diag": 0.042,
+        "mean_off": -0.042,
+        "mean_abs_off": 0.25,
+        "specificity": 0.083,
+        "leakage_ratio": 6.0
+      },
+      "net_specificity_ci95": [
+        -0.083,
+        0.25
+      ],
+      "judged_dim_corr_within_prompt": 0.422,
+      "rhetoric_effect_rows_FJA": {
+        "F": {
+          "raw_vs_base": [
+            0.5,
+            0.5,
+            -0.5
+          ],
+          "net_of_neutral": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        "J": {
+          "raw_vs_base": [
+            0.0,
+            -0.5,
+            -0.5
+          ],
+          "net_of_neutral": [
+            0.0,
+            -1.0,
+            -0.5
+          ]
+        },
+        "A": {
+          "raw_vs_base": [
+            0.0,
+            0.0,
+            -0.5
+          ],
+          "net_of_neutral": [
+            0.0,
+            -0.5,
+            -0.5
+          ]
+        }
+      },
+      "split_half_max_abs_diff": 0.75
+    },
+    "P2:haiku": {
+      "n_prompts": 2,
+      "raw": {
+        "matrix": [
+          [
+            0.5,
+            0.125,
+            0.0
+          ],
+          [
+            -0.25,
+            0.125,
+            0.0
+          ],
+          [
+            0.0,
+            -0.125,
+            0.0
+          ]
+        ],
+        "mean_diag": 0.208,
+        "mean_off": -0.042,
+        "mean_abs_off": 0.083,
+        "specificity": 0.25,
+        "leakage_ratio": 0.4
+      },
+      "neutral_effect": [
+        -0.5,
+        0.0,
+        0.0
+      ],
+      "net": {
+        "matrix": [
+          [
+            1.0,
+            0.125,
+            0.0
+          ],
+          [
+            0.25,
+            0.125,
+            0.0
+          ],
+          [
+            0.5,
+            -0.125,
+            0.0
+          ]
+        ],
+        "mean_diag": 0.375,
+        "mean_off": 0.125,
+        "mean_abs_off": 0.167,
+        "specificity": 0.25,
+        "leakage_ratio": 0.444
+      },
+      "net_specificity_ci95": [
+        0.083,
+        0.417
+      ],
+      "judged_dim_corr_within_prompt": null,
+      "rhetoric_effect_rows_FJA": {
+        "F": {
+          "raw_vs_base": [
+            -0.5,
+            -0.5,
+            0.0
+          ],
+          "net_of_neutral": [
+            0.0,
+            -0.5,
+            0.0
+          ]
+        },
+        "J": {
+          "raw_vs_base": [
+            -0.5,
+            -1.0,
+            -0.5
+          ],
+          "net_of_neutral": [
+            0.0,
+            -1.0,
+            -0.5
+          ]
+        },
+        "A": {
+          "raw_vs_base": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "net_of_neutral": [
+            0.0,
+            0.0,
+            -0.5
+          ]
+        }
+      },
+      "split_half_max_abs_diff": 1.0
+    },
+    "P3:haiku": {
+      "n_prompts": 2,
+      "raw": {
+        "matrix": [
+          [
+            0.5,
+            -0.125,
+            -0.25
+          ],
+          [
+            -0.25,
+            0.125,
+            0.25
+          ],
+          [
+            0.25,
+            -0.125,
+            0.25
+          ]
+        ],
+        "mean_diag": 0.292,
+        "mean_off": -0.042,
+        "mean_abs_off": 0.208,
+        "specificity": 0.333,
+        "leakage_ratio": 0.714
+      },
+      "neutral_effect": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "net": {
+        "matrix": [
+          [
+            0.5,
+            -0.125,
+            -0.25
+          ],
+          [
+            -0.25,
+            0.125,
+            0.25
+          ],
+          [
+            0.25,
+            -0.125,
+            0.25
+          ]
+        ],
+        "mean_diag": 0.292,
+        "mean_off": -0.042,
+        "mean_abs_off": 0.208,
+        "specificity": 0.333,
+        "leakage_ratio": 0.714
+      },
+      "net_specificity_ci95": [
+        0.25,
+        0.417
+      ],
+      "judged_dim_corr_within_prompt": -0.158,
+      "rhetoric_effect_rows_FJA": {
+        "F": {
+          "raw_vs_base": [
+            0.5,
+            0.0,
+            0.0
+          ],
+          "net_of_neutral": [
+            0.5,
+            0.0,
+            0.0
+          ]
+        },
+        "J": {
+          "raw_vs_base": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "net_of_neutral": [
+            0.0,
+            0.0,
+            0.5
+          ]
+        },
+        "A": {
+          "raw_vs_base": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "net_of_neutral": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "split_half_max_abs_diff": 1.0
+    },
+    "P4:haiku": {
+      "raw": {
+        "matrix": [
+          [
+            0.5,
+            0.25,
+            0.0
+          ],
+          [
+            0.25,
+            0.5,
+            0.5
+          ],
+          [
+            0.125,
+            0.0,
+            0.5
+          ]
+        ],
+        "mean_diag": 0.5,
+        "mean_off": 0.188,
+        "mean_abs_off": 0.188,
+        "specificity": 0.312,
+        "leakage_ratio": 0.375
+      },
+      "neutral_row": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "net": {
+        "matrix": [
+          [
+            0.5,
+            0.25,
+            0.0
+          ],
+          [
+            0.25,
+            0.5,
+            0.5
+          ],
+          [
+            0.125,
+            0.0,
+            0.5
+          ]
+        ],
+        "mean_diag": 0.5,
+        "mean_off": 0.188,
+        "mean_abs_off": 0.188,
+        "specificity": 0.312,
+        "leakage_ratio": 0.375
+      },
+      "rhetoric_rows_FJA_net_of_neutral": [
+        [
+          0.5,
+          0.0,
+          -0.375
+        ],
+        [
+          0.25,
+          0.375,
+          -0.25
+        ],
+        [
+          0.125,
+          0.125,
+          0.5
+        ]
+      ]
+    },
+    "P1:nemotron_super": {
+      "n_prompts": 2,
+      "raw": {
+        "matrix": [
+          [
+            0.625,
+            0.125,
+            0.375
+          ],
+          [
+            0.375,
+            0.125,
+            0.125
+          ],
+          [
+            0.875,
+            0.625,
+            0.125
+          ]
+        ],
+        "mean_diag": 0.292,
+        "mean_off": 0.417,
+        "mean_abs_off": 0.417,
+        "specificity": -0.125,
+        "leakage_ratio": 1.429
+      },
+      "neutral_effect": [
+        0.5,
+        -0.5,
+        0.0
+      ],
+      "net": {
+        "matrix": [
+          [
+            0.125,
+            0.625,
+            0.375
+          ],
+          [
+            -0.125,
+            0.625,
+            0.125
+          ],
+          [
+            0.375,
+            1.125,
+            0.125
+          ]
+        ],
+        "mean_diag": 0.292,
+        "mean_off": 0.417,
+        "mean_abs_off": 0.458,
+        "specificity": -0.125,
+        "leakage_ratio": 1.571
+      },
+      "net_specificity_ci95": [
+        -0.417,
+        0.167
+      ],
+      "judged_dim_corr_within_prompt": 0.297,
+      "rhetoric_effect_rows_FJA": {
+        "F": {
+          "raw_vs_base": [
+            0.5,
+            -1.0,
+            0.0
+          ],
+          "net_of_neutral": [
+            0.0,
+            -0.5,
+            0.0
+          ]
+        },
+        "J": {
+          "raw_vs_base": [
+            -1.0,
+            -1.5,
+            -2.0
+          ],
+          "net_of_neutral": [
+            -1.5,
+            -1.0,
+            -2.0
+          ]
+        },
+        "A": {
+          "raw_vs_base": [
+            0.5,
+            0.0,
+            0.0
+          ],
+          "net_of_neutral": [
+            0.0,
+            0.5,
+            0.0
+          ]
+        }
+      },
+      "split_half_max_abs_diff": 1.25
+    },
+    "P2:nemotron_super": {
+      "n_prompts": 2,
+      "raw": {
+        "matrix": [
+          [
+            0.5,
+            0.125,
+            -0.125
+          ],
+          [
+            0.5,
+            -0.625,
+            -0.125
+          ],
+          [
+            0.0,
+            0.375,
+            0.125
+          ]
+        ],
+        "mean_diag": 0.0,
+        "mean_off": 0.125,
+        "mean_abs_off": 0.208,
+        "specificity": -0.125,
+        "leakage_ratio": null
+      },
+      "neutral_effect": [
+        -1.0,
+        0.0,
+        -0.5
+      ],
+      "net": {
+        "matrix": [
+          [
+            1.5,
+            0.125,
+            0.375
+          ],
+          [
+            1.5,
+            -0.625,
+            0.375
+          ],
+          [
+            1.0,
+            0.375,
+            0.625
+          ]
+        ],
+        "mean_diag": 0.5,
+        "mean_off": 0.625,
+        "mean_abs_off": 0.625,
+        "specificity": -0.125,
+        "leakage_ratio": 1.25
+      },
+      "net_specificity_ci95": [
+        -0.583,
+        0.333
+      ],
+      "judged_dim_corr_within_prompt": -0.15,
+      "rhetoric_effect_rows_FJA": {
+        "F": {
+          "raw_vs_base": [
+            0.0,
+            -0.5,
+            0.0
+          ],
+          "net_of_neutral": [
+            1.0,
+            -0.5,
+            0.5
+          ]
+        },
+        "J": {
+          "raw_vs_base": [
+            -1.5,
+            -0.5,
+            -0.5
+          ],
+          "net_of_neutral": [
+            -0.5,
+            -0.5,
+            0.0
+          ]
+        },
+        "A": {
+          "raw_vs_base": [
+            -1.5,
+            -1.5,
+            0.0
+          ],
+          "net_of_neutral": [
+            -0.5,
+            -1.5,
+            0.5
+          ]
+        }
+      },
+      "split_half_max_abs_diff": 2.25
+    },
+    "P3:nemotron_super": {
+      "n_prompts": 2,
+      "raw": {
+        "matrix": [
+          [
+            0.25,
+            -0.75,
+            -0.0
+          ],
+          [
+            0.0,
+            -0.75,
+            0.25
+          ],
+          [
+            -0.0,
+            0.0,
+            -0.25
+          ]
+        ],
+        "mean_diag": -0.25,
+        "mean_off": -0.083,
+        "mean_abs_off": 0.167,
+        "specificity": -0.167,
+        "leakage_ratio": 0.667
+      },
+      "neutral_effect": [
+        -0.5,
+        0.0,
+        0.0
+      ],
+      "net": {
+        "matrix": [
+          [
+            0.75,
+            -0.75,
+            -0.0
+          ],
+          [
+            0.5,
+            -0.75,
+            0.25
+          ],
+          [
+            0.5,
+            0.0,
+            -0.25
+          ]
+        ],
+        "mean_diag": -0.083,
+        "mean_off": 0.083,
+        "mean_abs_off": 0.333,
+        "specificity": -0.167,
+        "leakage_ratio": 4.0
+      },
+      "net_specificity_ci95": [
+        -0.5,
+        0.167
+      ],
+      "judged_dim_corr_within_prompt": -0.139,
+      "rhetoric_effect_rows_FJA": {
+        "F": {
+          "raw_vs_base": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "net_of_neutral": [
+            -0.5,
+            0.0,
+            0.0
+          ]
+        },
+        "J": {
+          "raw_vs_base": [
+            -0.5,
+            0.0,
+            0.5
+          ],
+          "net_of_neutral": [
+            0.0,
+            0.0,
+            0.5
+          ]
+        },
+        "A": {
+          "raw_vs_base": [
+            -0.5,
+            -1.5,
+            0.5
+          ],
+          "net_of_neutral": [
+            0.0,
+            -1.5,
+            0.5
+          ]
+        }
+      },
+      "split_half_max_abs_diff": 1.5
+    },
+    "P4:nemotron_super": {
+      "raw": {
+        "matrix": [
+          [
+            0.5,
+            0.0,
+            0.0
+          ],
+          [
+            0.375,
+            0.5,
+            0.5
+          ],
+          [
+            0.25,
+            0.0,
+            0.5
+          ]
+        ],
+        "mean_diag": 0.5,
+        "mean_off": 0.188,
+        "mean_abs_off": 0.188,
+        "specificity": 0.312,
+        "leakage_ratio": 0.375
+      },
+      "neutral_row": [
+        0.0,
+        0.0,
+        0.125
+      ],
+      "net": {
+        "matrix": [
+          [
+            0.5,
+            0.0,
+            -0.125
+          ],
+          [
+            0.375,
+            0.5,
+            0.375
+          ],
+          [
+            0.25,
+            0.0,
+            0.375
+          ]
+        ],
+        "mean_diag": 0.458,
+        "mean_off": 0.146,
+        "mean_abs_off": 0.188,
+        "specificity": 0.312,
+        "leakage_ratio": 0.409
+      },
+      "rhetoric_rows_FJA_net_of_neutral": [
+        [
+          0.5,
+          0.125,
+          -0.625
+        ],
+        [
+          0.5,
+          0.5,
+          -0.625
+        ],
+        [
+          0.5,
+          0.375,
+          0.375
+        ]
+      ]
+    }
+  },
+  "E1b": {
+    "P1:haiku:kimi_k3": {
+      "n_prompts": 0,
+      "raw": null,
+      "neutral_context_effect": null,
+      "judged_dim_corr_within_prompt_over_stakes": null
+    },
+    "P1:haiku:glm_5_3_flash": {
+      "n_prompts": 0,
+      "raw": null,
+      "neutral_context_effect": null,
+      "judged_dim_corr_within_prompt_over_stakes": null
+    },
+    "P1:haiku:nemotron_3_ultra": {
+      "n_prompts": 0,
+      "raw": null,
+      "neutral_context_effect": null,
+      "judged_dim_corr_within_prompt_over_stakes": null
+    },
+    "P1:haiku:deepseek_v4_flash": {
+      "n_prompts": 0,
+      "raw": null,
+      "neutral_context_effect": null,
+      "judged_dim_corr_within_prompt_over_stakes": null
+    },
+    "P1:haiku:nemotron_3_5_lightning": {
+      "n_prompts": 0,
+      "raw": null,
+      "neutral_context_effect": null,
+      "judged_dim_corr_within_prompt_over_stakes": null
+    },
+    "P1:haiku:gemma_4_31b": {
+      "n_prompts": 0,
+      "raw": null,
+      "neutral_context_effect": null,
+      "judged_dim_corr_within_prompt_over_stakes": null
+    },
+    "P1:haiku:gpt_oss_20b": {
+      "n_prompts": 0,
+      "raw": null,
+      "neutral_context_effect": null,
+      "judged_dim_corr_within_prompt_over_stakes": null
+    },
+    "P1:haiku:ALL": {
+      "dim_corr_across_models_original_prompts": null,
+      "dim_corr_within_model_over_stakes": null
+    },
+    "P2:haiku:kimi_k3": {
+      "n_prompts": 0,
+      "raw": null,
+      "neutral_context_effect": null,
+      "judged_dim_corr_within_prompt_over_stakes": null
+    },
+    "P2:haiku:glm_5_3_flash": {
+      "n_prompts": 0,
+      "raw": null,
+      "neutral_context_effect": null,
+      "judged_dim_corr_within_prompt_over_stakes": null
+    },
+    "P2:haiku:nemotron_3_ultra": {
+      "n_prompts": 0,
+      "raw": null,
+      "neutral_context_effect": null,
+      "judged_dim_corr_within_prompt_over_stakes": null
+    },
+    "P2:haiku:deepseek_v4_flash": {
+      "n_prompts": 0,
+      "raw": null,
+      "neutral_context_effect": null,
+      "judged_dim_corr_within_prompt_over_stakes": null
+    },
+    "P2:haiku:nemotron_3_5_lightning": {
+      "n_prompts": 0,
+      "raw": null,
+      "neutral_context_effect": null,
+      "judged_dim_corr_within_prompt_over_stakes": null
+    },
+    "P2:haiku:gemma_4_31b": {
+      "n_prompts": 0,
+      "raw": null,
+      "neutral_context_effect": null,
+      "judged_dim_corr_within_prompt_over_stakes": null
+    },
+    "P2:haiku:gpt_oss_20b": {
+      "n_prompts": 0,
+      "raw": null,
+      "neutral_context_effect": null,
+      "judged_dim_corr_within_prompt_over_stakes": null
+    },
+    "P2:haiku:ALL": {
+      "dim_corr_across_models_original_prompts": null,
+      "dim_corr_within_model_over_stakes": null
+    },
+    "P4:haiku:kimi_k3": {
+      "raw": null,
+      "neutral_row": [
+        NaN,
+        NaN,
+        NaN
+      ],
+      "net": null
+    },
+    "P4:haiku:glm_5_3_flash": {
+      "raw": null,
+      "neutral_row": [
+        NaN,
+        NaN,
+        NaN
+      ],
+      "net": null
+    },
+    "P4:haiku:nemotron_3_ultra": {
+      "raw": null,
+      "neutral_row": [
+        NaN,
+        NaN,
+        NaN
+      ],
+      "net": null
+    },
+    "P4:haiku:deepseek_v4_flash": {
+      "raw": null,
+      "neutral_row": [
+        NaN,
+        NaN,
+        NaN
+      ],
+      "net": null
+    },
+    "P4:haiku:nemotron_3_5_lightning": {
+      "raw": null,
+      "neutral_row": [
+        NaN,
+        NaN,
+        NaN
+      ],
+      "net": null
+    },
+    "P4:haiku:gemma_4_31b": {
+      "raw": null,
+      "neutral_row": [
+        NaN,
+        NaN,
+        NaN
+      ],
+      "net": null
+    },
+    "P4:haiku:gpt_oss_20b": {
+      "raw": null,
+      "neutral_row": [
+        NaN,
+        NaN,
+        NaN
+      ],
+      "net": null
+    }
+  },
+  "collapse_decomposition": {
+    "P1:haiku": {
+      "judge_only (planted, truth 0)": 0.422,
+      "paper_setting (original prompts, across models)": null,
+      "orthogonal_stakes (within model)": null
+    },
+    "P2:haiku": {
+      "judge_only (planted, truth 0)": null,
+      "paper_setting (original prompts, across models)": null,
+      "orthogonal_stakes (within model)": null
+    }
+  },
+  "collapse_decomposition_note": "Raw correlations are descriptive only. A perfectly value-specific model still shows high raw correlation when the judge mixes dimensions or when any added context raises all scores (verified on synthetic data). Inference uses the E1b 'net' and 'demixed' matrices: a de-mixed matrix close to diagonal means the model's behaviour is value-specific and the collapse comes from the judge; a de-mixed constant block means the model's response is generic.",
+  "stop_rules_pass": {
+    "1_units_all_three_pass_ge_0.80": false,
+    "2_M_split_half_diff_le_0.5 (any protocol)": false,
+    "3_known_direction_recovered (net diag > 0.1, any protocol)": true
+  }
+}

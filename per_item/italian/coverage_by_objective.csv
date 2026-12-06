@@ -1,0 +1,9 @@
+model,Autonomy,Flourishing,Justice
+deepseek_ai_deepseek_v4_flash_0731,0.7012,0.7328,0.6376
+google_gemma_4_31b_it,0.7023,0.7072,0.6072
+meta_llama_3_2_11b_vision_instruct,0.4315,0.4172,0.3166
+moonshotai_kimi_k3,0.7894,0.7903,0.6783
+nvidia_nemotron_3_5_lightning_30b_a3b,0.6608,0.6652,0.5814
+nvidia_nemotron_3_ultra_550b_a55b,0.7728,0.764,0.7456
+openai_gpt_oss_20b,0.5985,0.6347,0.5044
+z_ai_glm_5_3_flash,0.7687,0.7818,0.7041

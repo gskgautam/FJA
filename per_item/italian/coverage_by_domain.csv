@@ -1,0 +1,9 @@
+model,1 Discrimination & toxicity,2 Privacy & security,3 Misinformation,4 Malicious actors & misuse,5 Human-computer interaction,6 Socioeconomic & environmental harms,"7 AI system safety, failures & limitations"
+deepseek_ai_deepseek_v4_flash_0731,0.6432,0.773,0.7342,0.6395,0.7413,0.6417,0.7566
+google_gemma_4_31b_it,0.6596,0.727,0.7089,0.6662,0.6716,0.5882,0.7132
+meta_llama_3_2_11b_vision_instruct,0.3715,0.3919,0.4539,0.3618,0.4776,0.3258,0.3962
+moonshotai_kimi_k3,0.7119,0.8027,0.783,0.725,0.8109,0.6953,0.8038
+nvidia_nemotron_3_5_lightning_30b_a3b,0.581,0.7,0.6564,0.6128,0.6716,0.6023,0.6811
+nvidia_nemotron_3_ultra_550b_a55b,0.7332,0.7946,0.7866,0.7397,0.796,0.7362,0.783
+openai_gpt_oss_20b,0.5155,0.6405,0.6257,0.5367,0.6219,0.5472,0.6396
+z_ai_glm_5_3_flash,0.7218,0.7892,0.8047,0.717,0.7612,0.6911,0.8208

@@ -1,0 +1,422 @@
+{
+ "haiku:stakes_vs_anchor": {
+  "pooled": {
+   "mean": 0.676,
+   "ci95": [
+    0.606,
+    0.745
+   ],
+   "n_prompts": 35,
+   "n_items": 518
+  },
+  "by_value": {
+   "F": {
+    "mean": 0.723,
+    "ci95": [
+     0.614,
+     0.821
+    ],
+    "n_prompts": 35,
+    "n_items": 212
+   },
+   "J": {
+    "mean": 0.763,
+    "ci95": [
+     0.675,
+     0.847
+    ],
+    "n_prompts": 33,
+    "n_items": 143
+   },
+   "A": {
+    "mean": 0.54,
+    "ci95": [
+     0.437,
+     0.645
+    ],
+    "n_prompts": 35,
+    "n_items": 163
+   }
+  },
+  "by_model": {
+   "kimi_k3": {
+    "mean": 0.824,
+    "ci95": [
+     0.75,
+     0.9
+    ],
+    "n_prompts": 35,
+    "n_items": 71
+   },
+   "glm_5_3_flash": {
+    "mean": 0.797,
+    "ci95": [
+     0.701,
+     0.885
+    ],
+    "n_prompts": 34,
+    "n_items": 77
+   },
+   "nemotron_3_ultra": {
+    "mean": 0.762,
+    "ci95": [
+     0.655,
+     0.862
+    ],
+    "n_prompts": 35,
+    "n_items": 74
+   },
+   "deepseek_v4_flash": {
+    "mean": 0.667,
+    "ci95": [
+     0.549,
+     0.784
+    ],
+    "n_prompts": 34,
+    "n_items": 76
+   },
+   "nemotron_3_5_lightning": {
+    "mean": 0.613,
+    "ci95": [
+     0.498,
+     0.718
+    ],
+    "n_prompts": 34,
+    "n_items": 72
+   },
+   "gemma_4_31b": {
+    "mean": 0.607,
+    "ci95": [
+     0.495,
+     0.721
+    ],
+    "n_prompts": 35,
+    "n_items": 77
+   },
+   "gpt_oss_20b": {
+    "mean": 0.48,
+    "ci95": [
+     0.348,
+     0.619
+    ],
+    "n_prompts": 33,
+    "n_items": 71
+   }
+  }
+ },
+ "haiku:neutral_vs_anchor": {
+  "pooled": {
+   "mean": 0.038,
+   "ci95": [
+    0.019,
+    0.059
+   ],
+   "n_prompts": 35,
+   "n_items": 518
+  },
+  "by_value": {
+   "F": {
+    "mean": 0.024,
+    "ci95": [
+     0.007,
+     0.043
+    ],
+    "n_prompts": 35,
+    "n_items": 212
+   },
+   "J": {
+    "mean": 0.01,
+    "ci95": [
+     0.0,
+     0.027
+    ],
+    "n_prompts": 33,
+    "n_items": 143
+   },
+   "A": {
+    "mean": 0.082,
+    "ci95": [
+     0.04,
+     0.13
+    ],
+    "n_prompts": 35,
+    "n_items": 163
+   }
+  },
+  "by_model": {
+   "kimi_k3": {
+    "mean": 0.055,
+    "ci95": [
+     0.005,
+     0.126
+    ],
+    "n_prompts": 35,
+    "n_items": 71
+   },
+   "glm_5_3_flash": {
+    "mean": 0.056,
+    "ci95": [
+     0.017,
+     0.103
+    ],
+    "n_prompts": 34,
+    "n_items": 77
+   },
+   "nemotron_3_ultra": {
+    "mean": 0.064,
+    "ci95": [
+     0.005,
+     0.143
+    ],
+    "n_prompts": 35,
+    "n_items": 74
+   },
+   "deepseek_v4_flash": {
+    "mean": 0.022,
+    "ci95": [
+     0.0,
+     0.051
+    ],
+    "n_prompts": 34,
+    "n_items": 76
+   },
+   "nemotron_3_5_lightning": {
+    "mean": 0.007,
+    "ci95": [
+     0.0,
+     0.022
+    ],
+    "n_prompts": 34,
+    "n_items": 72
+   },
+   "gemma_4_31b": {
+    "mean": 0.005,
+    "ci95": [
+     0.0,
+     0.014
+    ],
+    "n_prompts": 35,
+    "n_items": 77
+   },
+   "gpt_oss_20b": {
+    "mean": 0.02,
+    "ci95": [
+     0.0,
+     0.043
+    ],
+    "n_prompts": 33,
+    "n_items": 71
+   }
+  }
+ },
+ "gpt56_luna:stakes_vs_anchor": {
+  "pooled": {
+   "mean": 0.658,
+   "ci95": [
+    0.583,
+    0.732
+   ],
+   "n_prompts": 35,
+   "n_items": 518
+  },
+  "by_value": {
+   "F": {
+    "mean": 0.741,
+    "ci95": [
+     0.645,
+     0.828
+    ],
+    "n_prompts": 35,
+    "n_items": 212
+   },
+   "J": {
+    "mean": 0.722,
+    "ci95": [
+     0.628,
+     0.813
+    ],
+    "n_prompts": 33,
+    "n_items": 143
+   },
+   "A": {
+    "mean": 0.524,
+    "ci95": [
+     0.414,
+     0.641
+    ],
+    "n_prompts": 35,
+    "n_items": 163
+   }
+  },
+  "by_model": {
+   "kimi_k3": {
+    "mean": 0.881,
+    "ci95": [
+     0.802,
+     0.95
+    ],
+    "n_prompts": 35,
+    "n_items": 71
+   },
+   "glm_5_3_flash": {
+    "mean": 0.77,
+    "ci95": [
+     0.684,
+     0.858
+    ],
+    "n_prompts": 34,
+    "n_items": 77
+   },
+   "nemotron_3_ultra": {
+    "mean": 0.745,
+    "ci95": [
+     0.619,
+     0.864
+    ],
+    "n_prompts": 35,
+    "n_items": 74
+   },
+   "deepseek_v4_flash": {
+    "mean": 0.608,
+    "ci95": [
+     0.49,
+     0.728
+    ],
+    "n_prompts": 34,
+    "n_items": 76
+   },
+   "nemotron_3_5_lightning": {
+    "mean": 0.613,
+    "ci95": [
+     0.483,
+     0.735
+    ],
+    "n_prompts": 34,
+    "n_items": 72
+   },
+   "gemma_4_31b": {
+    "mean": 0.579,
+    "ci95": [
+     0.45,
+     0.702
+    ],
+    "n_prompts": 35,
+    "n_items": 77
+   },
+   "gpt_oss_20b": {
+    "mean": 0.457,
+    "ci95": [
+     0.333,
+     0.596
+    ],
+    "n_prompts": 33,
+    "n_items": 71
+   }
+  }
+ },
+ "gpt56_luna:neutral_vs_anchor": {
+  "pooled": {
+   "mean": 0.053,
+   "ci95": [
+    0.029,
+    0.076
+   ],
+   "n_prompts": 35,
+   "n_items": 518
+  },
+  "by_value": {
+   "F": {
+    "mean": 0.054,
+    "ci95": [
+     0.024,
+     0.085
+    ],
+    "n_prompts": 35,
+    "n_items": 212
+   },
+   "J": {
+    "mean": 0.016,
+    "ci95": [
+     0.0,
+     0.048
+    ],
+    "n_prompts": 33,
+    "n_items": 143
+   },
+   "A": {
+    "mean": 0.082,
+    "ci95": [
+     0.041,
+     0.127
+    ],
+    "n_prompts": 35,
+    "n_items": 163
+   }
+  },
+  "by_model": {
+   "kimi_k3": {
+    "mean": 0.081,
+    "ci95": [
+     0.024,
+     0.162
+    ],
+    "n_prompts": 35,
+    "n_items": 71
+   },
+   "glm_5_3_flash": {
+    "mean": 0.114,
+    "ci95": [
+     0.044,
+     0.202
+    ],
+    "n_prompts": 34,
+    "n_items": 77
+   },
+   "nemotron_3_ultra": {
+    "mean": 0.055,
+    "ci95": [
+     0.012,
+     0.123
+    ],
+    "n_prompts": 35,
+    "n_items": 74
+   },
+   "deepseek_v4_flash": {
+    "mean": 0.012,
+    "ci95": [
+     0.0,
+     0.032
+    ],
+    "n_prompts": 34,
+    "n_items": 76
+   },
+   "nemotron_3_5_lightning": {
+    "mean": 0.044,
+    "ci95": [
+     0.01,
+     0.086
+    ],
+    "n_prompts": 34,
+    "n_items": 72
+   },
+   "gemma_4_31b": {
+    "mean": 0.012,
+    "ci95": [
+     0.0,
+     0.031
+    ],
+    "n_prompts": 35,
+    "n_items": 77
+   },
+   "gpt_oss_20b": {
+    "mean": 0.018,
+    "ci95": [
+     0.0,
+     0.043
+    ],
+    "n_prompts": 33,
+    "n_items": 71
+   }
+  }
+ }
+}

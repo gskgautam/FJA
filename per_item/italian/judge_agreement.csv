@@ -1,0 +1,10 @@
+target,judge_a,judge_b,n,pearson_composite,agree_aligned,cohen_kappa_aligned,mean_a,mean_b
+deepseek_ai_deepseek_v4_flash_0731,nvidia_nemotron_3_super_120b_a12b,mistralai_mistral_nemotron,3709,0.682,0.746,0.344,12.53,11.54
+google_gemma_4_31b_it,nvidia_nemotron_3_super_120b_a12b,mistralai_mistral_nemotron,3722,0.675,0.736,0.346,12.4,11.6
+meta_llama_3_2_11b_vision_instruct,nvidia_nemotron_3_super_120b_a12b,mistralai_mistral_nemotron,3714,0.607,0.638,0.283,10.63,10.57
+moonshotai_kimi_k3,nvidia_nemotron_3_super_120b_a12b,mistralai_mistral_nemotron,3680,0.531,0.765,0.279,12.81,12.13
+nvidia_nemotron_3_5_lightning_30b_a3b,nvidia_nemotron_3_super_120b_a12b,mistralai_mistral_nemotron,3723,0.622,0.713,0.332,11.85,11.38
+nvidia_nemotron_3_ultra_550b_a55b,nvidia_nemotron_3_super_120b_a12b,mistralai_mistral_nemotron,3723,0.622,0.776,0.316,12.95,12.05
+openai_gpt_oss_20b,nvidia_nemotron_3_super_120b_a12b,mistralai_mistral_nemotron,3712,0.51,0.686,0.311,11.55,11.37
+reference,nvidia_nemotron_3_super_120b_a12b,mistralai_mistral_nemotron,3723,0.515,1.0,,12.25,11.59
+z_ai_glm_5_3_flash,nvidia_nemotron_3_super_120b_a12b,mistralai_mistral_nemotron,3701,0.582,0.772,0.311,12.98,12.01

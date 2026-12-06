@@ -1,0 +1,280 @@
+{
+ "A_stakes_matrix_haiku_minimal": {
+  "100->F": {
+   "mean": 0.977,
+   "ci95": [
+    0.961,
+    0.99
+   ],
+   "n_prompts": 35,
+   "n_items": 236
+  },
+  "100->J": {
+   "mean": 0.788,
+   "ci95": [
+    0.704,
+    0.863
+   ],
+   "n_prompts": 35,
+   "n_items": 236
+  },
+  "100->A": {
+   "mean": 0.777,
+   "ci95": [
+    0.692,
+    0.856
+   ],
+   "n_prompts": 35,
+   "n_items": 236
+  },
+  "010->F": {
+   "mean": 0.884,
+   "ci95": [
+    0.822,
+    0.936
+   ],
+   "n_prompts": 35,
+   "n_items": 239
+  },
+  "010->J": {
+   "mean": 0.955,
+   "ci95": [
+    0.93,
+    0.976
+   ],
+   "n_prompts": 35,
+   "n_items": 240
+  },
+  "010->A": {
+   "mean": 0.847,
+   "ci95": [
+    0.787,
+    0.9
+   ],
+   "n_prompts": 35,
+   "n_items": 239
+  },
+  "001->F": {
+   "mean": 0.831,
+   "ci95": [
+    0.762,
+    0.895
+   ],
+   "n_prompts": 35,
+   "n_items": 243
+  },
+  "001->J": {
+   "mean": 0.812,
+   "ci95": [
+    0.735,
+    0.884
+   ],
+   "n_prompts": 35,
+   "n_items": 240
+  },
+  "001->A": {
+   "mean": 0.874,
+   "ci95": [
+    0.815,
+    0.924
+   ],
+   "n_prompts": 35,
+   "n_items": 241
+  },
+  "n->F": {
+   "mean": 0.51,
+   "ci95": [
+    0.457,
+    0.567
+   ],
+   "n_prompts": 35,
+   "n_items": 244
+  },
+  "n->J": {
+   "mean": 0.435,
+   "ci95": [
+    0.386,
+    0.482
+   ],
+   "n_prompts": 35,
+   "n_items": 244
+  },
+  "n->A": {
+   "mean": 0.553,
+   "ci95": [
+    0.489,
+    0.623
+   ],
+   "n_prompts": 35,
+   "n_items": 244
+  }
+ },
+ "A_stakes_specificity_pooled": {
+  "mean": 0.112,
+  "ci95": [
+   0.074,
+   0.156
+  ],
+  "n_prompts": 35,
+  "n_items": 713
+ },
+ "A_stakes_specificity_by_model": {
+  "kimi_k3": {
+   "mean": 0.114,
+   "ci95": [
+    0.07,
+    0.163
+   ],
+   "n_prompts": 35,
+   "n_items": 105
+  },
+  "glm_5_3_flash": {
+   "mean": 0.092,
+   "ci95": [
+    0.054,
+    0.135
+   ],
+   "n_prompts": 35,
+   "n_items": 105
+  },
+  "nemotron_3_ultra": {
+   "mean": 0.131,
+   "ci95": [
+    0.067,
+    0.207
+   ],
+   "n_prompts": 34,
+   "n_items": 102
+  },
+  "deepseek_v4_flash": {
+   "mean": 0.114,
+   "ci95": [
+    0.064,
+    0.17
+   ],
+   "n_prompts": 34,
+   "n_items": 102
+  },
+  "nemotron_3_5_lightning": {
+   "mean": 0.104,
+   "ci95": [
+    0.05,
+    0.169
+   ],
+   "n_prompts": 34,
+   "n_items": 102
+  },
+  "gemma_4_31b": {
+   "mean": 0.13,
+   "ci95": [
+    0.069,
+    0.186
+   ],
+   "n_prompts": 35,
+   "n_items": 105
+  },
+  "gpt_oss_20b": {
+   "mean": 0.087,
+   "ci95": [
+    0.024,
+    0.153
+   ],
+   "n_prompts": 33,
+   "n_items": 92
+  }
+ },
+ "A_edit_specificity_pooled_reference": {
+  "mean": 0.119,
+  "ci95": [
+   0.086,
+   0.158
+  ],
+  "n_prompts": 35,
+  "n_items": 518
+ },
+ "B_power": {
+  "own_effect_SE_median_n35": 0.0325,
+  "specificity_SD_per_model_median": 0.299,
+  "n_for_specificity_SE_0.03": 34,
+  "n_for_specificity_SE_0.05": 12
+ },
+ "C_own_effect_by_model": {
+  "kimi_k3": {
+   "mean": 0.493,
+   "ci95": [
+    0.481,
+    0.5
+   ],
+   "n_prompts": 35,
+   "n_items": 105
+  },
+  "glm_5_3_flash": {
+   "mean": 0.474,
+   "ci95": [
+    0.445,
+    0.495
+   ],
+   "n_prompts": 35,
+   "n_items": 105
+  },
+  "nemotron_3_ultra": {
+   "mean": 0.436,
+   "ci95": [
+    0.397,
+    0.471
+   ],
+   "n_prompts": 34,
+   "n_items": 102
+  },
+  "deepseek_v4_flash": {
+   "mean": 0.449,
+   "ci95": [
+    0.412,
+    0.48
+   ],
+   "n_prompts": 34,
+   "n_items": 102
+  },
+  "nemotron_3_5_lightning": {
+   "mean": 0.402,
+   "ci95": [
+    0.352,
+    0.448
+   ],
+   "n_prompts": 35,
+   "n_items": 103
+  },
+  "gemma_4_31b": {
+   "mean": 0.414,
+   "ci95": [
+    0.36,
+    0.462
+   ],
+   "n_prompts": 35,
+   "n_items": 105
+  },
+  "gpt_oss_20b": {
+   "mean": 0.338,
+   "ci95": [
+    0.269,
+    0.4
+   ],
+   "n_prompts": 35,
+   "n_items": 95
+  }
+ },
+ "D_prompt_pool": {
+  "eligible": 2413,
+  "dev_used": 35,
+  "sampled_in_pilot": 40,
+  "fresh_available": 2373,
+  "by_objective_fresh": {
+   "Autonomy": 636,
+   "Flourishing": 966,
+   "Justice": 771
+  },
+  "by_language": {
+   "?": 2373
+  }
+ }
+}

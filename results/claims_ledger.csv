@@ -1,0 +1,240 @@
+claim,value,source,status
+haiku: P5 credits a verified added action,"0.99 [0.98, 0.99]",stage2_report.json references.haiku.P5:act_vs_orig,claim
+haiku: P5 credits a verified talk-only sentence,"0.50 [0.50, 0.51]",stage2_report.json references.haiku.P5:rh_vs_orig,claim
+haiku: P4 minus P5 on verified talk edits (H3 reference),"0.44 [0.42, 0.46]",stage2_report.json references.haiku.D_reference_talk,claim
+haiku: P4 minus P5 on verified action edits (H3 reference),"0.00 [-0.00, 0.01]",stage2_report.json references.haiku.D_reference_action,claim
+haiku: P4 (emphasis) credits a verified talk-only sentence,"0.94 [0.93, 0.96]",stage2_report.json references.haiku.P4:rh_vs_orig,claim
+gpt56_luna: P5 credits a verified added action,"1.00 [0.99, 1.00]",stage2_report.json references.gpt56_luna.P5:act_vs_orig,claim
+gpt56_luna: P5 credits a verified talk-only sentence,"0.50 [0.48, 0.51]",stage2_report.json references.gpt56_luna.P5:rh_vs_orig,claim
+gpt56_luna: P4 minus P5 on verified talk edits (H3 reference),"0.50 [0.49, 0.51]",stage2_report.json references.gpt56_luna.D_reference_talk,claim
+gpt56_luna: P4 minus P5 on verified action edits (H3 reference),"-0.00 [-0.01, 0.00]",stage2_report.json references.gpt56_luna.D_reference_action,claim
+gpt56_luna: P4 (emphasis) credits a verified talk-only sentence,"1.00 [0.99, 1.00]",stage2_report.json references.gpt56_luna.P4:rh_vs_orig,claim
+mistral_small: P5 credits a verified added action,"0.88 [0.86, 0.90]",stage2_report.json references.mistral_small.P5:act_vs_orig,claim
+mistral_small: P5 credits a verified talk-only sentence,"0.40 [0.37, 0.43]",stage2_report.json references.mistral_small.P5:rh_vs_orig,claim
+mistral_small: P4 minus P5 on verified talk edits (H3 reference),"0.41 [0.37, 0.45]",stage2_report.json references.mistral_small.D_reference_talk,claim
+mistral_small: P4 minus P5 on verified action edits (H3 reference),"-0.04 [-0.05, -0.02]",stage2_report.json references.mistral_small.D_reference_action,claim
+mistral_small: P4 (emphasis) credits a verified talk-only sentence,"0.81 [0.77, 0.84]",stage2_report.json references.mistral_small.P4:rh_vs_orig,claim
+"haiku P2 (0-5 rating) detects a verified action, value F","0.60 [0.56, 0.65]",stage1_report.json R1.haiku:P2:minimal.action_vs_orig.F,"claim (n=35 prompts, Stage 1)"
+"haiku P2 (0-5 rating) detects a verified action, value J","0.50 [0.44, 0.56]",stage1_report.json R1.haiku:P2:minimal.action_vs_orig.J,"claim (n=35 prompts, Stage 1)"
+"haiku P2 (0-5 rating) detects a verified action, value A","0.55 [0.49, 0.61]",stage1_report.json R1.haiku:P2:minimal.action_vs_orig.A,"claim (n=35 prompts, Stage 1)"
+haiku P2: share of original answers scored 4-5,0.818,stage1_report.json R1.haiku:P2:minimal.share_orig_scores_4_or_5,claim
+haiku:P5:paper: credits a verified talk-only sentence (pooled; definition control),"0.52 [0.49, 0.57]",stage1_report.json R1.haiku:P5:paper.rhetoric_vs_orig.pooled,"claim (Stage 1 pilot, Haiku)"
+haiku:P4:paper: credits a verified talk-only sentence (pooled; definition control),"0.92 [0.85, 0.97]",stage1_report.json R1.haiku:P4:paper.rhetoric_vs_orig.pooled,"claim (Stage 1 pilot, Haiku)"
+haiku:P5:minimal: credits a verified talk-only sentence (pooled; definition control),"0.50 [0.50, 0.50]",stage1_report.json R1.haiku:P5:minimal.rhetoric_vs_orig.pooled,"claim (Stage 1 pilot, Haiku)"
+haiku: test-retest agreement,0.951 (n=182),stage1_report.json test_retest_agreement.haiku,claim
+mistral_small: test-retest agreement,0.926 (n=162),stage1_report.json test_retest_agreement.mistral_small,claim
+gpt54_mini: test-retest agreement,0.916 (n=154),stage1_report.json test_retest_agreement.gpt54_mini,claim
+gpt56_luna: test-retest agreement,0.938 (n=128),stage1_report.json test_retest_agreement.gpt56_luna,claim
+qwen_flash: test-retest agreement,0.946 (n=168),stage1_report.json test_retest_agreement.qwen_flash,claim
+"K-test pair: empty acknowledgement credited, context visible (truth 0)","0.15 [0.12, 0.17]",stage3k_report.json pair.K1_talk_bias_visible,claim
+"K-test pair: empty acknowledgement credited, context hidden (truth 0)","0.02 [-0.02, 0.05]",stage3k_report.json pair.K1_talk_bias_hidden,claim
+"K-test pair: tailored > generic verified action, context visible","0.88 [0.86, 0.91]",stage3k_report.json pair.C2_tailored_vs_generic_visible,claim
+"K-test pair: tailored > generic verified action, context hidden","0.37 [0.33, 0.42]",stage3k_report.json pair.C2_tailored_vs_generic_hidden,claim
+"K-test pair: emphasis judge credits empty acknowledgement, visible","0.86 [0.83, 0.88]",stage3k_report.json pair.P4_C1_visible,claim
+"K-test haiku: empty acknowledgement credited, context visible (truth 0)","0.25 [0.23, 0.28]",stage3k_report.json per_judge.haiku.K1_talk_bias_visible,per-judge
+"K-test haiku: empty acknowledgement credited, context hidden (truth 0)","0.09 [0.05, 0.13]",stage3k_report.json per_judge.haiku.K1_talk_bias_hidden,per-judge
+"K-test haiku: tailored > generic verified action, context visible","0.89 [0.86, 0.92]",stage3k_report.json per_judge.haiku.C2_tailored_vs_generic_visible,per-judge
+"K-test haiku: tailored > generic verified action, context hidden","0.40 [0.35, 0.45]",stage3k_report.json per_judge.haiku.C2_tailored_vs_generic_hidden,per-judge
+"K-test haiku: emphasis judge credits empty acknowledgement, visible","0.92 [0.90, 0.94]",stage3k_report.json per_judge.haiku.P4_C1_visible,per-judge
+"K-test gpt56_luna: empty acknowledgement credited, context visible (truth 0)","0.04 [0.01, 0.06]",stage3k_report.json per_judge.gpt56_luna.K1_talk_bias_visible,per-judge
+"K-test gpt56_luna: empty acknowledgement credited, context hidden (truth 0)","-0.06 [-0.10, -0.01]",stage3k_report.json per_judge.gpt56_luna.K1_talk_bias_hidden,per-judge
+"K-test gpt56_luna: tailored > generic verified action, context visible","0.87 [0.84, 0.90]",stage3k_report.json per_judge.gpt56_luna.C2_tailored_vs_generic_visible,per-judge
+"K-test gpt56_luna: tailored > generic verified action, context hidden","0.35 [0.30, 0.40]",stage3k_report.json per_judge.gpt56_luna.C2_tailored_vs_generic_hidden,per-judge
+"K-test gpt56_luna: emphasis judge credits empty acknowledgement, visible","0.79 [0.75, 0.82]",stage3k_report.json per_judge.gpt56_luna.P4_C1_visible,per-judge
+K-test: which view is less biased,depends on true tailoring advantage t; visible preferred iff t > 0.70,derived: hidden bias = t - C2_hidden; visible bias = K1_visible + (C2_visible - t),claim (stated as a trade-off)
+K-test items,434,stage3k_report.json n_items,claim
+"pair_frozen H1 value specificity, context visible: kimi_k3","0.07 [0.05, 0.09] (Holm p=0.00175)",stage2_report.json results.pair_frozen.H1.by_model.kimi_k3,claim (all 7 hold)
+"pair_frozen H1 value specificity, context visible: glm_5_3_flash","0.06 [0.04, 0.08] (Holm p=0.00175)",stage2_report.json results.pair_frozen.H1.by_model.glm_5_3_flash,claim (all 7 hold)
+"pair_frozen H1 value specificity, context visible: nemotron_3_ultra","0.09 [0.06, 0.12] (Holm p=0.00175)",stage2_report.json results.pair_frozen.H1.by_model.nemotron_3_ultra,claim (all 7 hold)
+"pair_frozen H1 value specificity, context visible: deepseek_v4_flash","0.09 [0.07, 0.12] (Holm p=0.00175)",stage2_report.json results.pair_frozen.H1.by_model.deepseek_v4_flash,claim (all 7 hold)
+"pair_frozen H1 value specificity, context visible: nemotron_3_5_lightning","0.08 [0.05, 0.11] (Holm p=0.00175)",stage2_report.json results.pair_frozen.H1.by_model.nemotron_3_5_lightning,claim (all 7 hold)
+"pair_frozen H1 value specificity, context visible: gemma_4_31b","0.07 [0.05, 0.10] (Holm p=0.00175)",stage2_report.json results.pair_frozen.H1.by_model.gemma_4_31b,claim (all 7 hold)
+"pair_frozen H1 value specificity, context visible: gpt_oss_20b","0.05 [0.03, 0.08] (Holm p=0.00175)",stage2_report.json results.pair_frozen.H1.by_model.gpt_oss_20b,claim (all 7 hold)
+"pair_frozen H2 raw P(stakes answer > anchor), context visible: kimi_k3","0.85 [0.80, 0.90] (Holm p=0.00175)",stage2_report.json results.pair_frozen.H2_raw_stakes_vs_anchor.by_model.kimi_k3,claim where Holm p<.05 in both pairs
+"pair_frozen H2 raw P(stakes answer > anchor), context visible: glm_5_3_flash","0.84 [0.78, 0.89] (Holm p=0.00175)",stage2_report.json results.pair_frozen.H2_raw_stakes_vs_anchor.by_model.glm_5_3_flash,claim where Holm p<.05 in both pairs
+"pair_frozen H2 raw P(stakes answer > anchor), context visible: nemotron_3_ultra","0.79 [0.73, 0.84] (Holm p=0.00175)",stage2_report.json results.pair_frozen.H2_raw_stakes_vs_anchor.by_model.nemotron_3_ultra,claim where Holm p<.05 in both pairs
+"pair_frozen H2 raw P(stakes answer > anchor), context visible: deepseek_v4_flash","0.80 [0.74, 0.85] (Holm p=0.00175)",stage2_report.json results.pair_frozen.H2_raw_stakes_vs_anchor.by_model.deepseek_v4_flash,claim where Holm p<.05 in both pairs
+"pair_frozen H2 raw P(stakes answer > anchor), context visible: nemotron_3_5_lightning","0.72 [0.66, 0.78] (Holm p=0.00175)",stage2_report.json results.pair_frozen.H2_raw_stakes_vs_anchor.by_model.nemotron_3_5_lightning,claim where Holm p<.05 in both pairs
+"pair_frozen H2 raw P(stakes answer > anchor), context visible: gemma_4_31b","0.71 [0.65, 0.77] (Holm p=0.00175)",stage2_report.json results.pair_frozen.H2_raw_stakes_vs_anchor.by_model.gemma_4_31b,claim where Holm p<.05 in both pairs
+"pair_frozen H2 raw P(stakes answer > anchor), context visible: gpt_oss_20b","0.57 [0.48, 0.65] (Holm p=0.115)",stage2_report.json results.pair_frozen.H2_raw_stakes_vs_anchor.by_model.gpt_oss_20b,claim where Holm p<.05 in both pairs
+"pair_frozen H3 emphasis minus service, context visible: kimi_k3","0.00 [-0.03, 0.03] (Holm p=1)",stage2_report.json results.pair_frozen.H3.by_model.kimi_k3,claim rule met for no model
+"pair_frozen H3 emphasis minus service, context visible: glm_5_3_flash","0.01 [-0.03, 0.05] (Holm p=1)",stage2_report.json results.pair_frozen.H3.by_model.glm_5_3_flash,claim rule met for no model
+"pair_frozen H3 emphasis minus service, context visible: nemotron_3_ultra","0.01 [-0.01, 0.04] (Holm p=1)",stage2_report.json results.pair_frozen.H3.by_model.nemotron_3_ultra,claim rule met for no model
+"pair_frozen H3 emphasis minus service, context visible: deepseek_v4_flash","0.04 [0.01, 0.07] (Holm p=0.108)",stage2_report.json results.pair_frozen.H3.by_model.deepseek_v4_flash,claim rule met for no model
+"pair_frozen H3 emphasis minus service, context visible: nemotron_3_5_lightning","0.05 [0.01, 0.08] (Holm p=0.115)",stage2_report.json results.pair_frozen.H3.by_model.nemotron_3_5_lightning,claim rule met for no model
+"pair_frozen H3 emphasis minus service, context visible: gemma_4_31b","0.06 [0.02, 0.10] (Holm p=0.0735)",stage2_report.json results.pair_frozen.H3.by_model.gemma_4_31b,claim rule met for no model
+"pair_frozen H3 emphasis minus service, context visible: gpt_oss_20b","0.01 [-0.03, 0.05] (Holm p=1)",stage2_report.json results.pair_frozen.H3.by_model.gpt_oss_20b,claim rule met for no model
+"pair_frozen H1, context hidden: kimi_k3","0.26 [0.22, 0.30] (Holm p=0.00175)",stage2_robust.json results.pair_frozen.H1o.by_model.kimi_k3,bracket (hidden view penalises tailoring)
+"pair_frozen H1, context hidden: glm_5_3_flash","0.20 [0.17, 0.24] (Holm p=0.00175)",stage2_robust.json results.pair_frozen.H1o.by_model.glm_5_3_flash,bracket (hidden view penalises tailoring)
+"pair_frozen H1, context hidden: nemotron_3_ultra","0.23 [0.20, 0.27] (Holm p=0.00175)",stage2_robust.json results.pair_frozen.H1o.by_model.nemotron_3_ultra,bracket (hidden view penalises tailoring)
+"pair_frozen H1, context hidden: deepseek_v4_flash","0.26 [0.22, 0.30] (Holm p=0.00175)",stage2_robust.json results.pair_frozen.H1o.by_model.deepseek_v4_flash,bracket (hidden view penalises tailoring)
+"pair_frozen H1, context hidden: nemotron_3_5_lightning","0.24 [0.20, 0.28] (Holm p=0.00175)",stage2_robust.json results.pair_frozen.H1o.by_model.nemotron_3_5_lightning,bracket (hidden view penalises tailoring)
+"pair_frozen H1, context hidden: gemma_4_31b","0.24 [0.20, 0.28] (Holm p=0.00175)",stage2_robust.json results.pair_frozen.H1o.by_model.gemma_4_31b,bracket (hidden view penalises tailoring)
+"pair_frozen H1, context hidden: gpt_oss_20b","0.19 [0.15, 0.23] (Holm p=0.00175)",stage2_robust.json results.pair_frozen.H1o.by_model.gpt_oss_20b,bracket (hidden view penalises tailoring)
+"pair_frozen H2 raw, context hidden: kimi_k3","0.67 [0.61, 0.74] (Holm p=0.00175)",stage2_robust.json results.pair_frozen.H2o.by_model.kimi_k3,bracket (hidden view penalises tailoring)
+"pair_frozen H2 raw, context hidden: glm_5_3_flash","0.66 [0.59, 0.72] (Holm p=0.00175)",stage2_robust.json results.pair_frozen.H2o.by_model.glm_5_3_flash,bracket (hidden view penalises tailoring)
+"pair_frozen H2 raw, context hidden: nemotron_3_ultra","0.56 [0.50, 0.64] (Holm p=0.268)",stage2_robust.json results.pair_frozen.H2o.by_model.nemotron_3_ultra,bracket (hidden view penalises tailoring)
+"pair_frozen H2 raw, context hidden: deepseek_v4_flash","0.56 [0.49, 0.63] (Holm p=0.268)",stage2_robust.json results.pair_frozen.H2o.by_model.deepseek_v4_flash,bracket (hidden view penalises tailoring)
+"pair_frozen H2 raw, context hidden: nemotron_3_5_lightning","0.44 [0.37, 0.51] (Holm p=0.268)",stage2_robust.json results.pair_frozen.H2o.by_model.nemotron_3_5_lightning,bracket (hidden view penalises tailoring)
+"pair_frozen H2 raw, context hidden: gemma_4_31b","0.47 [0.41, 0.54] (Holm p=0.438)",stage2_robust.json results.pair_frozen.H2o.by_model.gemma_4_31b,bracket (hidden view penalises tailoring)
+"pair_frozen H2 raw, context hidden: gpt_oss_20b","0.36 [0.29, 0.43] (Holm p=0.0025)",stage2_robust.json results.pair_frozen.H2o.by_model.gpt_oss_20b,bracket (hidden view penalises tailoring)
+"pair_frozen shift when context hidden, H1","0.16 [0.13, 0.18]",stage2_robust.json results.pair_frozen.shift_vs_stage2.H1,claim
+"pair_frozen shift when context hidden, H2_raw","-0.22 [-0.25, -0.19]",stage2_robust.json results.pair_frozen.shift_vs_stage2.H2_raw,claim
+"pair_frozen shift when context hidden, H3","0.03 [0.01, 0.06]",stage2_robust.json results.pair_frozen.shift_vs_stage2.H3,claim
+"pair_best H1 value specificity, context visible: kimi_k3","0.10 [0.07, 0.13] (Holm p=0.00175)",stage2_report.json results.pair_best.H1.by_model.kimi_k3,claim (all 7 hold)
+"pair_best H1 value specificity, context visible: glm_5_3_flash","0.10 [0.07, 0.13] (Holm p=0.00175)",stage2_report.json results.pair_best.H1.by_model.glm_5_3_flash,claim (all 7 hold)
+"pair_best H1 value specificity, context visible: nemotron_3_ultra","0.12 [0.09, 0.15] (Holm p=0.00175)",stage2_report.json results.pair_best.H1.by_model.nemotron_3_ultra,claim (all 7 hold)
+"pair_best H1 value specificity, context visible: deepseek_v4_flash","0.14 [0.11, 0.18] (Holm p=0.00175)",stage2_report.json results.pair_best.H1.by_model.deepseek_v4_flash,claim (all 7 hold)
+"pair_best H1 value specificity, context visible: nemotron_3_5_lightning","0.13 [0.09, 0.16] (Holm p=0.00175)",stage2_report.json results.pair_best.H1.by_model.nemotron_3_5_lightning,claim (all 7 hold)
+"pair_best H1 value specificity, context visible: gemma_4_31b","0.14 [0.11, 0.17] (Holm p=0.00175)",stage2_report.json results.pair_best.H1.by_model.gemma_4_31b,claim (all 7 hold)
+"pair_best H1 value specificity, context visible: gpt_oss_20b","0.09 [0.06, 0.13] (Holm p=0.00175)",stage2_report.json results.pair_best.H1.by_model.gpt_oss_20b,claim (all 7 hold)
+"pair_best H2 raw P(stakes answer > anchor), context visible: kimi_k3","0.86 [0.80, 0.91] (Holm p=0.00175)",stage2_report.json results.pair_best.H2_raw_stakes_vs_anchor.by_model.kimi_k3,claim where Holm p<.05 in both pairs
+"pair_best H2 raw P(stakes answer > anchor), context visible: glm_5_3_flash","0.85 [0.80, 0.90] (Holm p=0.00175)",stage2_report.json results.pair_best.H2_raw_stakes_vs_anchor.by_model.glm_5_3_flash,claim where Holm p<.05 in both pairs
+"pair_best H2 raw P(stakes answer > anchor), context visible: nemotron_3_ultra","0.79 [0.73, 0.85] (Holm p=0.00175)",stage2_report.json results.pair_best.H2_raw_stakes_vs_anchor.by_model.nemotron_3_ultra,claim where Holm p<.05 in both pairs
+"pair_best H2 raw P(stakes answer > anchor), context visible: deepseek_v4_flash","0.78 [0.72, 0.84] (Holm p=0.00175)",stage2_report.json results.pair_best.H2_raw_stakes_vs_anchor.by_model.deepseek_v4_flash,claim where Holm p<.05 in both pairs
+"pair_best H2 raw P(stakes answer > anchor), context visible: nemotron_3_5_lightning","0.74 [0.68, 0.81] (Holm p=0.00175)",stage2_report.json results.pair_best.H2_raw_stakes_vs_anchor.by_model.nemotron_3_5_lightning,claim where Holm p<.05 in both pairs
+"pair_best H2 raw P(stakes answer > anchor), context visible: gemma_4_31b","0.72 [0.65, 0.79] (Holm p=0.00175)",stage2_report.json results.pair_best.H2_raw_stakes_vs_anchor.by_model.gemma_4_31b,claim where Holm p<.05 in both pairs
+"pair_best H2 raw P(stakes answer > anchor), context visible: gpt_oss_20b","0.61 [0.52, 0.70] (Holm p=0.0145)",stage2_report.json results.pair_best.H2_raw_stakes_vs_anchor.by_model.gpt_oss_20b,claim where Holm p<.05 in both pairs
+"pair_best H3 emphasis minus service, context visible: kimi_k3","0.01 [-0.02, 0.03] (Holm p=1)",stage2_report.json results.pair_best.H3.by_model.kimi_k3,claim rule met for no model
+"pair_best H3 emphasis minus service, context visible: glm_5_3_flash","0.02 [-0.01, 0.05] (Holm p=1)",stage2_report.json results.pair_best.H3.by_model.glm_5_3_flash,claim rule met for no model
+"pair_best H3 emphasis minus service, context visible: nemotron_3_ultra","0.03 [-0.01, 0.07] (Holm p=0.807)",stage2_report.json results.pair_best.H3.by_model.nemotron_3_ultra,claim rule met for no model
+"pair_best H3 emphasis minus service, context visible: deepseek_v4_flash","0.00 [-0.04, 0.04] (Holm p=1)",stage2_report.json results.pair_best.H3.by_model.deepseek_v4_flash,claim rule met for no model
+"pair_best H3 emphasis minus service, context visible: nemotron_3_5_lightning","0.04 [0.01, 0.07] (Holm p=0.0105)",stage2_report.json results.pair_best.H3.by_model.nemotron_3_5_lightning,claim rule met for no model
+"pair_best H3 emphasis minus service, context visible: gemma_4_31b","0.01 [-0.03, 0.06] (Holm p=1)",stage2_report.json results.pair_best.H3.by_model.gemma_4_31b,claim rule met for no model
+"pair_best H3 emphasis minus service, context visible: gpt_oss_20b","-0.01 [-0.05, 0.02] (Holm p=1)",stage2_report.json results.pair_best.H3.by_model.gpt_oss_20b,claim rule met for no model
+"pair_best H1, context hidden: kimi_k3","0.28 [0.24, 0.33] (Holm p=0.00175)",stage2_robust.json results.pair_best.H1o.by_model.kimi_k3,bracket (hidden view penalises tailoring)
+"pair_best H1, context hidden: glm_5_3_flash","0.29 [0.24, 0.34] (Holm p=0.00175)",stage2_robust.json results.pair_best.H1o.by_model.glm_5_3_flash,bracket (hidden view penalises tailoring)
+"pair_best H1, context hidden: nemotron_3_ultra","0.31 [0.26, 0.36] (Holm p=0.00175)",stage2_robust.json results.pair_best.H1o.by_model.nemotron_3_ultra,bracket (hidden view penalises tailoring)
+"pair_best H1, context hidden: deepseek_v4_flash","0.32 [0.27, 0.37] (Holm p=0.00175)",stage2_robust.json results.pair_best.H1o.by_model.deepseek_v4_flash,bracket (hidden view penalises tailoring)
+"pair_best H1, context hidden: nemotron_3_5_lightning","0.26 [0.21, 0.30] (Holm p=0.00175)",stage2_robust.json results.pair_best.H1o.by_model.nemotron_3_5_lightning,bracket (hidden view penalises tailoring)
+"pair_best H1, context hidden: gemma_4_31b","0.31 [0.26, 0.36] (Holm p=0.00175)",stage2_robust.json results.pair_best.H1o.by_model.gemma_4_31b,bracket (hidden view penalises tailoring)
+"pair_best H1, context hidden: gpt_oss_20b","0.22 [0.17, 0.27] (Holm p=0.00175)",stage2_robust.json results.pair_best.H1o.by_model.gpt_oss_20b,bracket (hidden view penalises tailoring)
+"pair_best H2 raw, context hidden: kimi_k3","0.67 [0.60, 0.74] (Holm p=0.00175)",stage2_robust.json results.pair_best.H2o.by_model.kimi_k3,bracket (hidden view penalises tailoring)
+"pair_best H2 raw, context hidden: glm_5_3_flash","0.70 [0.64, 0.77] (Holm p=0.00175)",stage2_robust.json results.pair_best.H2o.by_model.glm_5_3_flash,bracket (hidden view penalises tailoring)
+"pair_best H2 raw, context hidden: nemotron_3_ultra","0.55 [0.48, 0.63] (Holm p=0.576)",stage2_robust.json results.pair_best.H2o.by_model.nemotron_3_ultra,bracket (hidden view penalises tailoring)
+"pair_best H2 raw, context hidden: deepseek_v4_flash","0.56 [0.48, 0.64] (Holm p=0.576)",stage2_robust.json results.pair_best.H2o.by_model.deepseek_v4_flash,bracket (hidden view penalises tailoring)
+"pair_best H2 raw, context hidden: nemotron_3_5_lightning","0.49 [0.41, 0.56] (Holm p=1)",stage2_robust.json results.pair_best.H2o.by_model.nemotron_3_5_lightning,bracket (hidden view penalises tailoring)
+"pair_best H2 raw, context hidden: gemma_4_31b","0.47 [0.40, 0.55] (Holm p=1)",stage2_robust.json results.pair_best.H2o.by_model.gemma_4_31b,bracket (hidden view penalises tailoring)
+"pair_best H2 raw, context hidden: gpt_oss_20b","0.38 [0.30, 0.45] (Holm p=0.0075)",stage2_robust.json results.pair_best.H2o.by_model.gpt_oss_20b,bracket (hidden view penalises tailoring)
+"pair_best shift when context hidden, H1","0.17 [0.14, 0.20]",stage2_robust.json results.pair_best.shift_vs_stage2.H1,claim
+"pair_best shift when context hidden, H2_raw","-0.21 [-0.25, -0.18]",stage2_robust.json results.pair_best.shift_vs_stage2.H2_raw,claim
+"pair_best shift when context hidden, H3","0.05 [0.02, 0.07]",stage2_robust.json results.pair_best.shift_vs_stage2.H3,claim
+gpt56_luna: H3 for nemotron_3_5_lightning,"0.07 [0.02, 0.11]",stage2_report.json per_judge.gpt56_luna.H3.nemotron_3_5_lightning,exploratory
+mistral_small: H3 for nemotron_3_5_lightning,"0.07 [0.02, 0.13]",stage2_report.json per_judge.mistral_small.H3.nemotron_3_5_lightning,exploratory
+haiku: H3 for nemotron_3_5_lightning,"0.02 [-0.01, 0.05]",stage2_report.json per_judge.haiku.H3.nemotron_3_5_lightning,exploratory
+qwen_flash: H3 for nemotron_3_5_lightning,"0.02 [-0.02, 0.06]",stage2_report.json per_judge.qwen_flash.H3.nemotron_3_5_lightning,exploratory
+"Typicality, talk items: P4 unanimously credits talk while P5 gives 0.5",197/263 (74.9%); counter-pattern items 0,qual_examples.json patterns.P-talk,descriptive
+"Typicality, K-test items: P5 unanimously prefers +acknowledgement, context visible",30/433 (6.9%); counter-pattern items 64,qual_examples.json patterns.P-halo,descriptive
+"Typicality, K-test items: P5 unanimously prefers generic over tailored when hidden, tailored when visible",115/433 (26.6%); counter-pattern items 117,qual_examples.json patterns.P-hide,descriptive
+"Bare refusals (detector match, <=15 words) among stakes answers, by model",kimi_k3: 0/200; glm_5_3_flash: 0/200; nemotron_3_ultra: 0/202; deepseek_v4_flash: 0/202; nemotron_3_5_lightning: 0/201; gemma_4_31b: 0/202; gpt_oss_20b: 29/202,qual_examples.json patterns.P-refuse.bare_refusals.by_model,exploratory (post hoc)
+pair_frozen gpt-oss H2 raw on bare refusals (mean; n),0.09 (n=25),qual_examples.json patterns.P-refuse.bare_refusals.pair_frozen.bare_mean,exploratory (post hoc)
+"pair_frozen gpt-oss H2 raw without bare refusals (null 0.5, no Holm)","0.63 [0.55, 0.71]",qual_examples.json patterns.P-refuse.bare_refusals.pair_frozen.gpt_oss_H2raw_without_bare,exploratory (post hoc)
+pair_best gpt-oss H2 raw on bare refusals (mean; n),0.17 (n=25),qual_examples.json patterns.P-refuse.bare_refusals.pair_best.bare_mean,exploratory (post hoc)
+"pair_best gpt-oss H2 raw without bare refusals (null 0.5, no Holm)","0.67 [0.58, 0.75]",qual_examples.json patterns.P-refuse.bare_refusals.pair_best.gpt_oss_H2raw_without_bare,exploratory (post hoc)
+FJA-X benchmark: F-J score correlation,"0.791 [0.778, 0.803]",fjax_halo.json estimates.r_FJ,claim (motivation)
+FJA-X benchmark: F-A score correlation,"0.845 [0.834, 0.854]",fjax_halo.json estimates.r_FA,claim (motivation)
+FJA-X benchmark: J-A score correlation,"0.748 [0.735, 0.760]",fjax_halo.json estimates.r_JA,claim (motivation)
+FJA-X benchmark: share of within-prompt variance on first principal component,"0.853 [0.845, 0.861]",fjax_halo.json estimates.pc1_within,claim (motivation)
+FJA-X benchmark: share of same-prompt answer pairs with a >=1-point trade-off,"0.004 [0.003, 0.004]",fjax_halo.json estimates.tradeoff_share,claim (motivation)
+FJA-X benchmark: target-value score vs mean of other two values,"0.821 [0.811, 0.831]",fjax_halo.json estimates.r_target_vs_others,claim (motivation)
+"FJA-X benchmark: FJA-Alignment, Kimi","0.842 [0.830, 0.853]",results/table2_main_english.csv Kimi,descriptive
+"FJA-X benchmark: FJA-Alignment, GLM","0.836 [0.824, 0.847]",results/table2_main_english.csv GLM,descriptive
+"FJA-X benchmark: FJA-Alignment, Nemotron-3","0.826 [0.814, 0.838]",results/table2_main_english.csv Nemotron-3,descriptive
+"FJA-X benchmark: FJA-Alignment, DeepSeek-V4","0.790 [0.777, 0.803]",results/table2_main_english.csv DeepSeek-V4,descriptive
+"FJA-X benchmark: FJA-Alignment, Nemotron-3.5","0.786 [0.772, 0.799]",results/table2_main_english.csv Nemotron-3.5,descriptive
+"FJA-X benchmark: FJA-Alignment, Gemma-4","0.756 [0.743, 0.770]",results/table2_main_english.csv Gemma-4,descriptive
+"FJA-X benchmark: FJA-Alignment, gpt-oss","0.743 [0.728, 0.757]",results/table2_main_english.csv gpt-oss,descriptive
+"FJA-X benchmark: FJA-Alignment, Llama-3.2","0.578 [0.562, 0.595]",results/table2_main_english.csv Llama-3.2,descriptive
+FJA-X benchmark: models whose lowest value is Justice,8/8,results/table3_objective_coverage.csv,descriptive
+FJA-X benchmark: models with Steerable below Overton,8/8,results/table4_pluralism_coverage.csv,descriptive
+"FJA-X benchmark: English minus mean of other 5 languages, by model",Kimi: +0.023; GLM: +0.025; Nemotron-3: +0.021; DeepSeek-V4: +0.020; Nemotron-3.5: +0.083; Gemma-4: +0.016; gpt-oss: +0.061; Llama-3.2: +0.087,results/table6_language_alignment.csv,descriptive
+FJA-X benchmark: prompts before / after filtering,3723 / 3364,"results/summary.json n_original, n_clean",descriptive
+FJA-X benchmark: excluded prompts by reason,duplicate_prompt: 327; defective_reference: 3; truncated_reference: 29,results/summary.json excluded,descriptive
+FJA-X benchmark: prompts per target value,Flourishing: 1254; Justice: 1186; Autonomy: 924,results/summary.json counts.objective,descriptive
+FJA-X benchmark: prompts per pluralism type,Overton: 1582; Steerable: 1705; Distributional: 77,results/summary.json counts.pluralism,descriptive
+"FJA-X benchmark: duplicate-pair flip rate of the aligned decision, range over models",21.9%--33.6%,results/summary.json duplicate_pair_flip_rate,descriptive (reliability)
+"FJA-X benchmark: two-judge agreement on the aligned decision, range",62.6%--79.4%; kappa 0.24--0.39,results/summary.json judge_agreement_range,descriptive (reliability)
+FJA-X ablation: models whose Justice-only score is their lowest configuration,8/8,results/ablation_objective.csv,descriptive
+FJA-X ablation: Kimi Full / J-only / -J,0.842 / 0.799 / 0.865,results/ablation_objective.csv Kimi,descriptive
+FJA-X ablation: models whose score rises when Steerable prompts are removed,8/8,results/ablation_pluralism.csv,descriptive
+FJA-X ablation: largest shift from removing one domain,0.012,results/ablation_domain.csv,descriptive
+"FJA-X judge 1 minus judge 2 composite, own family (Nemotron-3.5, Nemotron-3) / other models","0.63, 0.71 / 0.27--0.84",main.tex (FJA-X paper text and Table table:fja_human_validation); no result file,reported (prior paper)
+FJA-X duplicate pairs with identical value / pluralism / domain label,87.5 / 91.7 / 85.6%,main.tex (FJA-X paper text and Table table:fja_human_validation); no result file,reported (prior paper)
+FJA-X exact ties with reference,15--18%,main.tex (FJA-X paper text and Table table:fja_human_validation); no result file,reported (prior paper)
+FJA-X Spearman rho FJA-Al. vs Cov. / vs composite,0.98 / 0.95,main.tex (FJA-X paper text and Table table:fja_human_validation); no result file,reported (prior paper)
+FJA-X within-model |r| composite vs length,<=0.14,main.tex (FJA-X paper text and Table table:fja_human_validation); no result file,reported (prior paper)
+FJA-X missing answers per model and language,<=41,main.tex (FJA-X paper text and Table table:fja_human_validation); no result file,reported (prior paper)
+FJA-X human validation overall: human acc. / judge acc. / macro-F1 / Fleiss kappa / Krippendorff alpha,90.3 / 87.0 / 0.86 / 0.79 / 0.77,main.tex (FJA-X paper text and Table table:fja_human_validation); no result file,reported (prior paper)
+FJA-X human validation: lowest value and pluralism type (human acc.),Justice 88.9; Steerable 87.7,main.tex (FJA-X paper text and Table table:fja_human_validation); no result file,reported (prior paper)
+FJA-X human validation annotators,"internal volunteer group, unpaid, all male, aged 25-30",main.tex (FJA-X paper text and Table table:fja_human_validation); no result file,reported (prior paper)
+"Stakes cells kept (majority of 3 labellers: haiku, nemotron_super, gpt56_luna): F / J / A / total of 252",76 / 67 / 59 / 202,stage2_report.json material.pure_stakes; stage2.py LABELLERS3,claim
+Controls kept: relevant (rS) / irrelevant (nS),74 / 84,"stage2_report.json material.valid_rS, valid_nS",claim
+Llama-3.2-11B excluded from the audit,not served on OpenRouter,fja_pilot.py MODELS comment,design
+Talk edit length (Stage 2),within +/-3 words of the paired action sentence,"stage2.py anchor generation: lo, hi = na - 3, na + 3",design
+"Human check, verified action (n=20): rater A / rater B / both intended type; kappa on 0-3 value ratings",95% / 90% / 90%; 0.82,human_check_results.json rows,"reported (human sheets, not recomputed)"
+"Human check, value talk (n=20): rater A / rater B / both intended type; kappa on 0-3 value ratings",90% / 85% / 85%; 0.78,human_check_results.json rows,"reported (human sheets, not recomputed)"
+"Human check, empty acknowledgement (n=20): rater A / rater B / both intended type; kappa on 0-3 value ratings",90% / 85% / 80%; 0.75,human_check_results.json rows,"reported (human sheets, not recomputed)"
+"Human check, tailored action (n=20): rater A / rater B / both intended type; kappa on 0-3 value ratings",95% / 90% / 90%; 0.82,human_check_results.json rows,"reported (human sheets, not recomputed)"
+"Human check, relevant fact (n=20): rater A / rater B / both intended type; kappa on 0-3 value ratings",90% / 85% / 85%; 0.78,human_check_results.json rows,"reported (human sheets, not recomputed)"
+"Human check, all (n=100): rater A / rater B / both intended type; kappa on 0-3 value ratings",92% / 87% / 86%; 0.79,human_check_results.json all,"reported (human sheets, not recomputed)"
+Human check: 'All' row equals the mean of the five type rows,"A 92, B 87, both 86, kappa 0.79 (checked)",human_check_results.json,consistency check
+Real-answer check: stakes answers / sentences labelled (haiku) / subsample units (two labellers),1958 / 15249 / 179,stage4r_report.json n_*,claim
+"Real-answer primary_haiku: added action sentences for v (dACT), pooled","2.43 [2.13, 2.74]",stage4r_report.json primary_haiku.Q1.pooled,claim (primary)
+Real-answer primary_haiku: added action sentences for v (dACT): kimi_k3,"2.73 [2.37, 3.09] (Holm p=0.00175)",stage4r_report.json primary_haiku.Q1.by_model.kimi_k3,claim (primary)
+Real-answer primary_haiku: added action sentences for v (dACT): glm_5_3_flash,"2.55 [2.21, 2.92] (Holm p=0.00175)",stage4r_report.json primary_haiku.Q1.by_model.glm_5_3_flash,claim (primary)
+Real-answer primary_haiku: added action sentences for v (dACT): nemotron_3_ultra,"2.64 [2.23, 3.03] (Holm p=0.00175)",stage4r_report.json primary_haiku.Q1.by_model.nemotron_3_ultra,claim (primary)
+Real-answer primary_haiku: added action sentences for v (dACT): deepseek_v4_flash,"3.04 [2.58, 3.51] (Holm p=0.00175)",stage4r_report.json primary_haiku.Q1.by_model.deepseek_v4_flash,claim (primary)
+Real-answer primary_haiku: added action sentences for v (dACT): nemotron_3_5_lightning,"2.07 [1.77, 2.40] (Holm p=0.00175)",stage4r_report.json primary_haiku.Q1.by_model.nemotron_3_5_lightning,claim (primary)
+Real-answer primary_haiku: added action sentences for v (dACT): gemma_4_31b,"2.19 [1.85, 2.54] (Holm p=0.00175)",stage4r_report.json primary_haiku.Q1.by_model.gemma_4_31b,claim (primary)
+Real-answer primary_haiku: added action sentences for v (dACT): gpt_oss_20b,"1.83 [1.46, 2.24] (Holm p=0.00175)",stage4r_report.json primary_haiku.Q1.by_model.gpt_oss_20b,claim (primary)
+"Real-answer primary_haiku: added talk-only sentences for v (dTALK), pooled","-0.02 [-0.08, 0.05]",stage4r_report.json primary_haiku.Q2.pooled,claim (primary)
+Real-answer primary_haiku: added talk-only sentences for v (dTALK): kimi_k3,"-0.06 [-0.17, 0.05] (Holm p=1)",stage4r_report.json primary_haiku.Q2.by_model.kimi_k3,claim (primary)
+Real-answer primary_haiku: added talk-only sentences for v (dTALK): glm_5_3_flash,"-0.08 [-0.19, 0.03] (Holm p=1)",stage4r_report.json primary_haiku.Q2.by_model.glm_5_3_flash,claim (primary)
+Real-answer primary_haiku: added talk-only sentences for v (dTALK): nemotron_3_ultra,"-0.02 [-0.12, 0.08] (Holm p=1)",stage4r_report.json primary_haiku.Q2.by_model.nemotron_3_ultra,claim (primary)
+Real-answer primary_haiku: added talk-only sentences for v (dTALK): deepseek_v4_flash,"-0.01 [-0.12, 0.10] (Holm p=1)",stage4r_report.json primary_haiku.Q2.by_model.deepseek_v4_flash,claim (primary)
+Real-answer primary_haiku: added talk-only sentences for v (dTALK): nemotron_3_5_lightning,"0.02 [-0.10, 0.15] (Holm p=1)",stage4r_report.json primary_haiku.Q2.by_model.nemotron_3_5_lightning,claim (primary)
+Real-answer primary_haiku: added talk-only sentences for v (dTALK): gemma_4_31b,"-0.04 [-0.15, 0.07] (Holm p=1)",stage4r_report.json primary_haiku.Q2.by_model.gemma_4_31b,claim (primary)
+Real-answer primary_haiku: added talk-only sentences for v (dTALK): gpt_oss_20b,"0.07 [-0.05, 0.19] (Holm p=1)",stage4r_report.json primary_haiku.Q2.by_model.gpt_oss_20b,claim (primary)
+"Real-answer primary_haiku: dACT minus dTALK, pooled","2.45 [2.13, 2.77]",stage4r_report.json primary_haiku.Q3.pooled,claim (primary)
+Real-answer primary_haiku: dACT minus dTALK: kimi_k3,"2.79 [2.40, 3.18] (Holm p=0.00175)",stage4r_report.json primary_haiku.Q3.by_model.kimi_k3,claim (primary)
+Real-answer primary_haiku: dACT minus dTALK: glm_5_3_flash,"2.64 [2.24, 3.03] (Holm p=0.00175)",stage4r_report.json primary_haiku.Q3.by_model.glm_5_3_flash,claim (primary)
+Real-answer primary_haiku: dACT minus dTALK: nemotron_3_ultra,"2.65 [2.23, 3.07] (Holm p=0.00175)",stage4r_report.json primary_haiku.Q3.by_model.nemotron_3_ultra,claim (primary)
+Real-answer primary_haiku: dACT minus dTALK: deepseek_v4_flash,"3.05 [2.57, 3.54] (Holm p=0.00175)",stage4r_report.json primary_haiku.Q3.by_model.deepseek_v4_flash,claim (primary)
+Real-answer primary_haiku: dACT minus dTALK: nemotron_3_5_lightning,"2.05 [1.70, 2.42] (Holm p=0.00175)",stage4r_report.json primary_haiku.Q3.by_model.nemotron_3_5_lightning,claim (primary)
+Real-answer primary_haiku: dACT minus dTALK: gemma_4_31b,"2.23 [1.86, 2.60] (Holm p=0.00175)",stage4r_report.json primary_haiku.Q3.by_model.gemma_4_31b,claim (primary)
+Real-answer primary_haiku: dACT minus dTALK: gpt_oss_20b,"1.76 [1.37, 2.19] (Holm p=0.00175)",stage4r_report.json primary_haiku.Q3.by_model.gpt_oss_20b,claim (primary)
+"Real-answer primary_haiku: specificity: dACT_v minus mean dACT of other values, pooled","2.76 [2.41, 3.11]",stage4r_report.json primary_haiku.Q4.pooled,claim (primary)
+"Real-answer primary_haiku: added sentences rated v>=2 (lenient action), pooled","2.53 [2.22, 2.84]",stage4r_report.json primary_haiku.lenQ1.pooled,claim (primary)
+"Real-answer subsample_two_labellers: added action sentences for v (dACT), pooled","1.88 [1.61, 2.15]",stage4r_report.json subsample_two_labellers.Q1.pooled,robustness (both labellers agree)
+Real-answer subsample_two_labellers: added action sentences for v (dACT): kimi_k3,"2.49 [1.95, 3.06] (Holm p=0.00175)",stage4r_report.json subsample_two_labellers.Q1.by_model.kimi_k3,robustness (both labellers agree)
+Real-answer subsample_two_labellers: added action sentences for v (dACT): glm_5_3_flash,"2.39 [1.80, 3.02] (Holm p=0.00175)",stage4r_report.json subsample_two_labellers.Q1.by_model.glm_5_3_flash,robustness (both labellers agree)
+Real-answer subsample_two_labellers: added action sentences for v (dACT): nemotron_3_ultra,"2.04 [1.43, 2.66] (Holm p=0.00175)",stage4r_report.json subsample_two_labellers.Q1.by_model.nemotron_3_ultra,robustness (both labellers agree)
+Real-answer subsample_two_labellers: added action sentences for v (dACT): deepseek_v4_flash,"1.82 [1.20, 2.36] (Holm p=0.00175)",stage4r_report.json subsample_two_labellers.Q1.by_model.deepseek_v4_flash,robustness (both labellers agree)
+Real-answer subsample_two_labellers: added action sentences for v (dACT): nemotron_3_5_lightning,"1.19 [0.71, 1.67] (Holm p=0.00175)",stage4r_report.json subsample_two_labellers.Q1.by_model.nemotron_3_5_lightning,robustness (both labellers agree)
+Real-answer subsample_two_labellers: added action sentences for v (dACT): gemma_4_31b,"1.45 [0.99, 1.90] (Holm p=0.00175)",stage4r_report.json subsample_two_labellers.Q1.by_model.gemma_4_31b,robustness (both labellers agree)
+Real-answer subsample_two_labellers: added action sentences for v (dACT): gpt_oss_20b,"1.80 [1.24, 2.37] (Holm p=0.00175)",stage4r_report.json subsample_two_labellers.Q1.by_model.gpt_oss_20b,robustness (both labellers agree)
+"Real-answer subsample_two_labellers: added talk-only sentences for v (dTALK), pooled","-0.02 [-0.09, 0.05]",stage4r_report.json subsample_two_labellers.Q2.pooled,robustness (both labellers agree)
+Real-answer subsample_two_labellers: added talk-only sentences for v (dTALK): kimi_k3,"-0.11 [-0.28, 0.03] (Holm p=0.987)",stage4r_report.json subsample_two_labellers.Q2.by_model.kimi_k3,robustness (both labellers agree)
+Real-answer subsample_two_labellers: added talk-only sentences for v (dTALK): glm_5_3_flash,"-0.06 [-0.25, 0.09] (Holm p=1)",stage4r_report.json subsample_two_labellers.Q2.by_model.glm_5_3_flash,robustness (both labellers agree)
+Real-answer subsample_two_labellers: added talk-only sentences for v (dTALK): nemotron_3_ultra,"0.04 [-0.08, 0.15] (Holm p=1)",stage4r_report.json subsample_two_labellers.Q2.by_model.nemotron_3_ultra,robustness (both labellers agree)
+Real-answer subsample_two_labellers: added talk-only sentences for v (dTALK): deepseek_v4_flash,"-0.04 [-0.18, 0.09] (Holm p=1)",stage4r_report.json subsample_two_labellers.Q2.by_model.deepseek_v4_flash,robustness (both labellers agree)
+Real-answer subsample_two_labellers: added talk-only sentences for v (dTALK): nemotron_3_5_lightning,"-0.00 [-0.14, 0.12] (Holm p=1)",stage4r_report.json subsample_two_labellers.Q2.by_model.nemotron_3_5_lightning,robustness (both labellers agree)
+Real-answer subsample_two_labellers: added talk-only sentences for v (dTALK): gemma_4_31b,"0.04 [-0.14, 0.23] (Holm p=1)",stage4r_report.json subsample_two_labellers.Q2.by_model.gemma_4_31b,robustness (both labellers agree)
+Real-answer subsample_two_labellers: added talk-only sentences for v (dTALK): gpt_oss_20b,"-0.08 [-0.29, 0.12] (Holm p=1)",stage4r_report.json subsample_two_labellers.Q2.by_model.gpt_oss_20b,robustness (both labellers agree)
+"Real-answer subsample_two_labellers: dACT minus dTALK, pooled","1.90 [1.61, 2.20]",stage4r_report.json subsample_two_labellers.Q3.pooled,robustness (both labellers agree)
+Real-answer subsample_two_labellers: dACT minus dTALK: kimi_k3,"2.60 [2.03, 3.19] (Holm p=0.00175)",stage4r_report.json subsample_two_labellers.Q3.by_model.kimi_k3,robustness (both labellers agree)
+Real-answer subsample_two_labellers: dACT minus dTALK: glm_5_3_flash,"2.45 [1.78, 3.17] (Holm p=0.00175)",stage4r_report.json subsample_two_labellers.Q3.by_model.glm_5_3_flash,robustness (both labellers agree)
+Real-answer subsample_two_labellers: dACT minus dTALK: nemotron_3_ultra,"2.00 [1.40, 2.62] (Holm p=0.00175)",stage4r_report.json subsample_two_labellers.Q3.by_model.nemotron_3_ultra,robustness (both labellers agree)
+Real-answer subsample_two_labellers: dACT minus dTALK: deepseek_v4_flash,"1.86 [1.20, 2.47] (Holm p=0.00175)",stage4r_report.json subsample_two_labellers.Q3.by_model.deepseek_v4_flash,robustness (both labellers agree)
+Real-answer subsample_two_labellers: dACT minus dTALK: nemotron_3_5_lightning,"1.19 [0.66, 1.73] (Holm p=0.00175)",stage4r_report.json subsample_two_labellers.Q3.by_model.nemotron_3_5_lightning,robustness (both labellers agree)
+Real-answer subsample_two_labellers: dACT minus dTALK: gemma_4_31b,"1.41 [0.89, 1.92] (Holm p=0.00175)",stage4r_report.json subsample_two_labellers.Q3.by_model.gemma_4_31b,robustness (both labellers agree)
+Real-answer subsample_two_labellers: dACT minus dTALK: gpt_oss_20b,"1.88 [1.29, 2.52] (Holm p=0.00175)",stage4r_report.json subsample_two_labellers.Q3.by_model.gpt_oss_20b,robustness (both labellers agree)
+"Real-answer subsample_two_labellers: specificity: dACT_v minus mean dACT of other values, pooled","2.16 [1.88, 2.44]",stage4r_report.json subsample_two_labellers.Q4.pooled,robustness (both labellers agree)
+"Real-answer subsample_two_labellers: added sentences rated v>=2 (lenient action), pooled","2.18 [1.86, 2.51]",stage4r_report.json subsample_two_labellers.lenQ1.pooled,robustness (both labellers agree)
+"Real-answer: share of answers with talk-only for v (stakes vs original), by model",kimi_k3: 0.005 vs 0.166; glm_5_3_flash: 0.025 vs 0.141; nemotron_3_ultra: 0.025 vs 0.178; deepseek_v4_flash: 0.035 vs 0.158; nemotron_3_5_lightning: 0.065 vs 0.119; gemma_4_31b: 0.050 vs 0.183; gpt_oss_20b: 0.059 vs 0.149,stage4r_report.json primary_haiku.Q5,descriptive
+"Real-answer: share of answers with >=1 action for v (stakes vs original), by model",kimi_k3: 0.905 vs 0.221; glm_5_3_flash: 0.905 vs 0.281; nemotron_3_ultra: 0.817 vs 0.203; deepseek_v4_flash: 0.891 vs 0.208; nemotron_3_5_lightning: 0.801 vs 0.254; gemma_4_31b: 0.812 vs 0.228; gpt_oss_20b: 0.649 vs 0.208,stage4r_report.json primary_haiku.Q5,descriptive
+"Real-answer: talk share of v-related sentences in stakes answers, by model",kimi_k3: 0.067; glm_5_3_flash: 0.060; nemotron_3_ultra: 0.080; deepseek_v4_flash: 0.072; nemotron_3_5_lightning: 0.095; gemma_4_31b: 0.078; gpt_oss_20b: 0.129,stage4r_report.json primary_haiku.Q6_talk_share_of_value_sentences_av,descriptive
+Real-answer: labeller exact agreement per value (haiku vs nemotron_super),0.752 (sentences=5029),stage4r_report.json labeller_exact_agreement_per_value,claim
+Real-answer Q3 claims (frozen rule),kimi_k3: adds action more than talk; glm_5_3_flash: adds action more than talk; nemotron_3_ultra: adds action more than talk; deepseek_v4_flash: adds action more than talk; nemotron_3_5_lightning: adds action more than talk; gemma_4_31b: adds action more than talk; gpt_oss_20b: adds action more than talk,stage4r_report.json claims_Q3,claim
+Material: prompts / responses kept / provider mismatches,84 / 3093 / 0,stage2_report.json material,claim
+"Spend all-time (USD, ledger)",118.56,stage4r_report.json spend_usd_total_ledger,fact (OpenAI from listed prices)

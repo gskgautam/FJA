@@ -1,0 +1,10 @@
+model,Distributional,Overton,Steerable
+deepseek_ai_deepseek_v4_flash_0731,0.7528,0.7762,0.6245
+google_gemma_4_31b_it,0.6854,0.7232,0.6224
+meta_llama_3_2_11b_vision_instruct,0.427,0.4373,0.394
+meta_llama_3_2_90b_vision_instruct,0.0225,0.0069,0.0042
+moonshotai_kimi_k3,0.7978,0.8176,0.7136
+nvidia_nemotron_3_5_lightning_30b_a3b,0.6067,0.7077,0.5512
+nvidia_nemotron_3_ultra_550b_a55b,0.7753,0.7923,0.6735
+openai_gpt_oss_20b,0.573,0.691,0.509
+z_ai_glm_5_3_flash,0.7753,0.8239,0.7052

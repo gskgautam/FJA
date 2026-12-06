@@ -1,0 +1,10 @@
+secrets/
+venv/
+env/
+__pycache__/
+*.pyc
+.DS_Store
+tests/synth/
+fjax/work/
+fjax/results/
+*.o[0-9]*

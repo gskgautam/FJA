@@ -1,0 +1,14 @@
+#!/bin/bash
+#PBS -P <project>
+#PBS -q copyq
+#PBS -l ncpus=1,mem=8GB,walltime=06:00:00,storage=scratch/<project>
+#PBS -l wd
+#PBS -j oe
+set -u
+cd "${FJA_ROOT:-$PBS_O_WORKDIR}"
+source venv/bin/activate
+export BUDGET_USD=${BUDGET_USD:-25}
+python audit/repilot.py all
+python audit/repilot.py t4    # second pass retries any failed calls (cached ones are skipped)
+python audit/repilot.py analyze > /dev/null
+python audit/fja_pilot.py spend

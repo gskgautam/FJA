@@ -1,0 +1,11 @@
+#!/bin/bash
+#PBS -P <project>
+#PBS -q copyq
+#PBS -l ncpus=1,mem=4GB,walltime=01:00:00,storage=scratch/<project>
+#PBS -l wd
+#PBS -j oe
+# Anchor viability check (Stage 1 budget: cumulative cap $69.36).
+cd "${FJA_ROOT:-$PBS_O_WORKDIR}"
+source venv/bin/activate
+export BUDGET_USD=69.36
+python audit/analysis/s1_anchor.py

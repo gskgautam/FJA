@@ -1,0 +1,13 @@
+#!/bin/bash
+#PBS -P <project>
+#PBS -q copyq
+#PBS -l ncpus=1,mem=8GB,walltime=05:00:00,storage=scratch/<project>
+#PBS -l wd
+#PBS -j oe
+# K-test: known-truth test of judge context visibility. Per-provider caps on s3k_* spend enforced in code (stage3k.KLedger).
+set -u
+cd "${FJA_ROOT:-$PBS_O_WORKDIR}"
+source venv/bin/activate
+export S2_N=84 K_CAP_ANTHROPIC=4.0 K_CAP_OPENAI=6.0 K_CAP_OPENROUTER=1.2 K_MAX_ITEMS=600 BUDGET_USD=1000
+python audit/stage3k.py all
+python audit/fja_pilot.py spend

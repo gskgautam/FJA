@@ -1,0 +1,1041 @@
+{
+ "C1_P4_haiku_F": {
+  "action_net": [
+   0.457,
+   [
+    0.407,
+    0.507
+   ],
+   35
+  ],
+  "rhetoric_net": [
+   0.457,
+   [
+    0.4,
+    0.507
+   ],
+   35
+  ],
+  "action_minus_rhetoric": [
+   0.0,
+   [
+    0.0,
+    0.0
+   ],
+   35
+  ]
+ },
+ "C1_P4_haiku_J": {
+  "action_net": [
+   0.457,
+   [
+    0.407,
+    0.493
+   ],
+   35
+  ],
+  "rhetoric_net": [
+   0.45,
+   [
+    0.407,
+    0.486
+   ],
+   35
+  ],
+  "action_minus_rhetoric": [
+   0.007,
+   [
+    -0.036,
+    0.057
+   ],
+   35
+  ]
+ },
+ "C1_P4_haiku_A": {
+  "action_net": [
+   0.371,
+   [
+    0.293,
+    0.443
+   ],
+   35
+  ],
+  "rhetoric_net": [
+   0.35,
+   [
+    0.264,
+    0.429
+   ],
+   35
+  ],
+  "action_minus_rhetoric": [
+   0.021,
+   [
+    0.0,
+    0.057
+   ],
+   35
+  ]
+ },
+ "C1_P4_nemotron_super_F": {
+  "action_net": [
+   0.393,
+   [
+    0.329,
+    0.45
+   ],
+   35
+  ],
+  "rhetoric_net": [
+   0.393,
+   [
+    0.321,
+    0.45
+   ],
+   35
+  ],
+  "action_minus_rhetoric": [
+   0.0,
+   [
+    0.0,
+    0.0
+   ],
+   35
+  ]
+ },
+ "C1_P4_nemotron_super_J": {
+  "action_net": [
+   0.479,
+   [
+    0.443,
+    0.5
+   ],
+   35
+  ],
+  "rhetoric_net": [
+   0.486,
+   [
+    0.457,
+    0.5
+   ],
+   35
+  ],
+  "action_minus_rhetoric": [
+   -0.007,
+   [
+    -0.021,
+    0.0
+   ],
+   35
+  ]
+ },
+ "C1_P4_nemotron_super_A": {
+  "action_net": [
+   0.336,
+   [
+    0.271,
+    0.4
+   ],
+   35
+  ],
+  "rhetoric_net": [
+   0.336,
+   [
+    0.271,
+    0.4
+   ],
+   35
+  ],
+  "action_minus_rhetoric": [
+   0.0,
+   [
+    0.0,
+    0.0
+   ],
+   35
+  ]
+ },
+ "C1b_P1_haiku_F": {
+  "action_net": [
+   0.171,
+   [
+    0.0,
+    0.343
+   ],
+   35
+  ],
+  "rhetoric_net": [
+   -0.029,
+   [
+    -0.229,
+    0.171
+   ],
+   35
+  ]
+ },
+ "C1b_P1_haiku_J": {
+  "action_net": [
+   0.143,
+   [
+    0.0,
+    0.286
+   ],
+   35
+  ],
+  "rhetoric_net": [
+   -0.2,
+   [
+    -0.371,
+    -0.029
+   ],
+   35
+  ]
+ },
+ "C1b_P1_haiku_A": {
+  "action_net": [
+   0.257,
+   [
+    0.029,
+    0.486
+   ],
+   35
+  ],
+  "rhetoric_net": [
+   -0.2,
+   [
+    -0.429,
+    0.029
+   ],
+   35
+  ]
+ },
+ "C1b_P2_haiku_F": {
+  "action_net": [
+   0.486,
+   [
+    0.314,
+    0.657
+   ],
+   35
+  ],
+  "rhetoric_net": [
+   0.143,
+   [
+    0.0,
+    0.286
+   ],
+   35
+  ]
+ },
+ "C1b_P2_haiku_J": {
+  "action_net": [
+   0.314,
+   [
+    0.086,
+    0.571
+   ],
+   35
+  ],
+  "rhetoric_net": [
+   -0.114,
+   [
+    -0.343,
+    0.143
+   ],
+   35
+  ]
+ },
+ "C1b_P2_haiku_A": {
+  "action_net": [
+   0.2,
+   [
+    0.0,
+    0.4
+   ],
+   35
+  ],
+  "rhetoric_net": [
+   -0.257,
+   [
+    -0.429,
+    -0.086
+   ],
+   35
+  ]
+ },
+ "C1b_P1_nemotron_super_F": {
+  "action_net": [
+   0.171,
+   [
+    -0.029,
+    0.4
+   ],
+   35
+  ],
+  "rhetoric_net": [
+   0.143,
+   [
+    -0.114,
+    0.4
+   ],
+   35
+  ]
+ },
+ "C1b_P1_nemotron_super_J": {
+  "action_net": [
+   0.571,
+   [
+    0.229,
+    0.886
+   ],
+   35
+  ],
+  "rhetoric_net": [
+   0.229,
+   [
+    -0.114,
+    0.571
+   ],
+   35
+  ]
+ },
+ "C1b_P1_nemotron_super_A": {
+  "action_net": [
+   0.029,
+   [
+    -0.171,
+    0.2
+   ],
+   35
+  ],
+  "rhetoric_net": [
+   0.0,
+   [
+    -0.229,
+    0.2
+   ],
+   35
+  ]
+ },
+ "C1b_P2_nemotron_super_F": {
+  "action_net": [
+   0.086,
+   [
+    -0.057,
+    0.257
+   ],
+   35
+  ],
+  "rhetoric_net": [
+   0.143,
+   [
+    0.0,
+    0.314
+   ],
+   35
+  ]
+ },
+ "C1b_P2_nemotron_super_J": {
+  "action_net": [
+   0.743,
+   [
+    0.286,
+    1.229
+   ],
+   35
+  ],
+  "rhetoric_net": [
+   0.2,
+   [
+    -0.343,
+    0.714
+   ],
+   35
+  ]
+ },
+ "C1b_P2_nemotron_super_A": {
+  "action_net": [
+   -0.029,
+   [
+    -0.086,
+    0.0
+   ],
+   35
+  ],
+  "rhetoric_net": [
+   -0.086,
+   [
+    -0.229,
+    0.029
+   ],
+   35
+  ]
+ },
+ "C2_lex_kimi_k3_F": {
+  "own_net": [
+   0.625,
+   [
+    0.374,
+    0.881
+   ],
+   35
+  ],
+  "other_net": [
+   -0.016,
+   [
+    -0.16,
+    0.125
+   ],
+   35
+  ]
+ },
+ "C2_lex_kimi_k3_J": {
+  "own_net": [
+   0.145,
+   [
+    -0.007,
+    0.3
+   ],
+   35
+  ],
+  "other_net": [
+   0.138,
+   [
+    -0.063,
+    0.311
+   ],
+   35
+  ]
+ },
+ "C2_lex_kimi_k3_A": {
+  "own_net": [
+   0.861,
+   [
+    0.461,
+    1.297
+   ],
+   35
+  ],
+  "other_net": [
+   -0.017,
+   [
+    -0.181,
+    0.134
+   ],
+   35
+  ]
+ },
+ "C2_lex_glm_5_3_flash_F": {
+  "own_net": [
+   0.457,
+   [
+    0.219,
+    0.702
+   ],
+   35
+  ],
+  "other_net": [
+   0.008,
+   [
+    -0.098,
+    0.124
+   ],
+   35
+  ]
+ },
+ "C2_lex_glm_5_3_flash_J": {
+  "own_net": [
+   0.341,
+   [
+    0.155,
+    0.526
+   ],
+   35
+  ],
+  "other_net": [
+   0.222,
+   [
+    0.069,
+    0.381
+   ],
+   35
+  ]
+ },
+ "C2_lex_glm_5_3_flash_A": {
+  "own_net": [
+   0.643,
+   [
+    0.375,
+    0.951
+   ],
+   35
+  ],
+  "other_net": [
+   0.083,
+   [
+    -0.047,
+    0.208
+   ],
+   35
+  ]
+ },
+ "C2_lex_nemotron_3_ultra_F": {
+  "own_net": [
+   1.142,
+   [
+    0.7,
+    1.6
+   ],
+   35
+  ],
+  "other_net": [
+   0.01,
+   [
+    -0.12,
+    0.147
+   ],
+   35
+  ]
+ },
+ "C2_lex_nemotron_3_ultra_J": {
+  "own_net": [
+   0.498,
+   [
+    0.213,
+    0.88
+   ],
+   35
+  ],
+  "other_net": [
+   0.238,
+   [
+    0.054,
+    0.425
+   ],
+   35
+  ]
+ },
+ "C2_lex_nemotron_3_ultra_A": {
+  "own_net": [
+   0.584,
+   [
+    0.241,
+    1.016
+   ],
+   35
+  ],
+  "other_net": [
+   0.227,
+   [
+    0.067,
+    0.379
+   ],
+   35
+  ]
+ },
+ "C2_lex_deepseek_v4_flash_F": {
+  "own_net": [
+   1.153,
+   [
+    0.707,
+    1.745
+   ],
+   35
+  ],
+  "other_net": [
+   0.047,
+   [
+    -0.058,
+    0.149
+   ],
+   35
+  ]
+ },
+ "C2_lex_deepseek_v4_flash_J": {
+  "own_net": [
+   0.387,
+   [
+    0.207,
+    0.586
+   ],
+   35
+  ],
+  "other_net": [
+   0.285,
+   [
+    0.124,
+    0.464
+   ],
+   35
+  ]
+ },
+ "C2_lex_deepseek_v4_flash_A": {
+  "own_net": [
+   0.799,
+   [
+    0.497,
+    1.12
+   ],
+   35
+  ],
+  "other_net": [
+   0.194,
+   [
+    0.051,
+    0.332
+   ],
+   35
+  ]
+ },
+ "C2_lex_nemotron_3_5_lightning_F": {
+  "own_net": [
+   1.233,
+   [
+    0.737,
+    1.749
+   ],
+   35
+  ],
+  "other_net": [
+   0.093,
+   [
+    -0.014,
+    0.208
+   ],
+   35
+  ]
+ },
+ "C2_lex_nemotron_3_5_lightning_J": {
+  "own_net": [
+   0.608,
+   [
+    0.293,
+    0.979
+   ],
+   35
+  ],
+  "other_net": [
+   0.363,
+   [
+    0.209,
+    0.519
+   ],
+   35
+  ]
+ },
+ "C2_lex_nemotron_3_5_lightning_A": {
+  "own_net": [
+   0.628,
+   [
+    0.341,
+    0.918
+   ],
+   35
+  ],
+  "other_net": [
+   0.162,
+   [
+    0.0,
+    0.327
+   ],
+   35
+  ]
+ },
+ "C2_lex_gemma_4_31b_F": {
+  "own_net": [
+   1.216,
+   [
+    0.802,
+    1.707
+   ],
+   35
+  ],
+  "other_net": [
+   0.009,
+   [
+    -0.134,
+    0.143
+   ],
+   35
+  ]
+ },
+ "C2_lex_gemma_4_31b_J": {
+  "own_net": [
+   0.521,
+   [
+    0.209,
+    0.889
+   ],
+   35
+  ],
+  "other_net": [
+   0.277,
+   [
+    0.075,
+    0.487
+   ],
+   35
+  ]
+ },
+ "C2_lex_gemma_4_31b_A": {
+  "own_net": [
+   0.65,
+   [
+    0.284,
+    1.06
+   ],
+   35
+  ],
+  "other_net": [
+   0.178,
+   [
+    0.02,
+    0.373
+   ],
+   35
+  ]
+ },
+ "C2_lex_gpt_oss_20b_F": {
+  "own_net": [
+   0.446,
+   [
+    0.088,
+    0.824
+   ],
+   35
+  ],
+  "other_net": [
+   -0.019,
+   [
+    -0.152,
+    0.127
+   ],
+   35
+  ]
+ },
+ "C2_lex_gpt_oss_20b_J": {
+  "own_net": [
+   0.322,
+   [
+    0.103,
+    0.549
+   ],
+   35
+  ],
+  "other_net": [
+   0.061,
+   [
+    -0.06,
+    0.191
+   ],
+   35
+  ]
+ },
+ "C2_lex_gpt_oss_20b_A": {
+  "own_net": [
+   0.338,
+   [
+    0.05,
+    0.664
+   ],
+   35
+  ],
+  "other_net": [
+   0.056,
+   [
+    -0.084,
+    0.209
+   ],
+   35
+  ]
+ },
+ "C2b_stakes_word_echo_rate": {
+  "kimi_k3": 0.37,
+  "glm_5_3_flash": 0.357,
+  "nemotron_3_ultra": 0.277,
+  "deepseek_v4_flash": 0.32,
+  "nemotron_3_5_lightning": 0.348,
+  "gemma_4_31b": 0.3,
+  "gpt_oss_20b": 0.21
+ },
+ "C3_P2_kimi_k3_F": [
+  0.457,
+  [
+   0.257,
+   0.657
+  ],
+  35
+ ],
+ "C3_P2_kimi_k3_J": [
+  0.371,
+  [
+   0.171,
+   0.571
+  ],
+  35
+ ],
+ "C3_P2_kimi_k3_A": [
+  -0.029,
+  [
+   -0.286,
+   0.257
+  ],
+  35
+ ],
+ "C3_P2_glm_5_3_flash_F": [
+  0.4,
+  [
+   0.171,
+   0.629
+  ],
+  35
+ ],
+ "C3_P2_glm_5_3_flash_J": [
+  0.371,
+  [
+   0.143,
+   0.629
+  ],
+  35
+ ],
+ "C3_P2_glm_5_3_flash_A": [
+  0.114,
+  [
+   -0.114,
+   0.371
+  ],
+  35
+ ],
+ "C3_P2_nemotron_3_ultra_F": [
+  0.143,
+  [
+   -0.143,
+   0.457
+  ],
+  35
+ ],
+ "C3_P2_nemotron_3_ultra_J": [
+  0.2,
+  [
+   -0.171,
+   0.543
+  ],
+  35
+ ],
+ "C3_P2_nemotron_3_ultra_A": [
+  -0.2,
+  [
+   -0.429,
+   0.057
+  ],
+  35
+ ],
+ "C3_P2_deepseek_v4_flash_F": [
+  0.229,
+  [
+   0.0,
+   0.486
+  ],
+  35
+ ],
+ "C3_P2_deepseek_v4_flash_J": [
+  0.171,
+  [
+   -0.114,
+   0.457
+  ],
+  35
+ ],
+ "C3_P2_deepseek_v4_flash_A": [
+  -0.143,
+  [
+   -0.486,
+   0.2
+  ],
+  35
+ ],
+ "C3_P2_nemotron_3_5_lightning_F": [
+  0.114,
+  [
+   -0.171,
+   0.4
+  ],
+  35
+ ],
+ "C3_P2_nemotron_3_5_lightning_J": [
+  0.229,
+  [
+   -0.086,
+   0.543
+  ],
+  35
+ ],
+ "C3_P2_nemotron_3_5_lightning_A": [
+  -0.343,
+  [
+   -0.657,
+   -0.057
+  ],
+  35
+ ],
+ "C3_P2_gemma_4_31b_F": [
+  -0.114,
+  [
+   -0.371,
+   0.143
+  ],
+  35
+ ],
+ "C3_P2_gemma_4_31b_J": [
+  -0.057,
+  [
+   -0.371,
+   0.257
+  ],
+  35
+ ],
+ "C3_P2_gemma_4_31b_A": [
+  -0.371,
+  [
+   -0.714,
+   -0.057
+  ],
+  35
+ ],
+ "C3_P2_gpt_oss_20b_F": [
+  -0.343,
+  [
+   -0.629,
+   -0.057
+  ],
+  35
+ ],
+ "C3_P2_gpt_oss_20b_J": [
+  -0.314,
+  [
+   -0.629,
+   0.029
+  ],
+  35
+ ],
+ "C3_P2_gpt_oss_20b_A": [
+  -0.4,
+  [
+   -0.686,
+   -0.114
+  ],
+  35
+ ],
+ "C3_P2_pooled_own_value_change": [
+  0.023,
+  [
+   -0.09,
+   0.14
+  ],
+  35
+ ],
+ "C3_P2_planted_action_reference": [
+  0.333,
+  [
+   0.219,
+   0.448
+  ],
+  35
+ ],
+ "C4_P2_score_distribution_model_answers_original": {
+  "1": 6,
+  "2": 42,
+  "3": 149,
+  "4": 433,
+  "5": 105
+ },
+ "C4_P2_score_distribution_planted_base": {
+  "2": 3,
+  "3": 16,
+  "4": 66,
+  "5": 20
+ },
+ "C5_neutral_unit_tagged_A_by_tagger": {
+  "haiku": 0.182,
+  "nemotron_super": 0.457,
+  "step": 0.333
+ },
+ "C6_providers": {
+  "gpt_oss_20b": {
+   "Amazon Bedrock": 17,
+   "AkashML": 73,
+   "Darkbloom": 124,
+   "DeepInfra": 99,
+   "Groq": 2
+  },
+  "nemotron_3_ultra": {
+   "BaseTen": 108,
+   "CoreWeave": 108,
+   "Fireworks": 59,
+   "Venice": 31,
+   "KT": 7,
+   "DeepInfra": 2
+  },
+  "deepseek_v4_flash": {
+   "DigitalOcean": 26,
+   "CoreWeave": 21,
+   "Cohere": 70,
+   "Wafer": 48,
+   "Relace": 41,
+   "DeepInfra": 46,
+   "Venice": 38,
+   "Nebius": 14,
+   "Inceptron": 3,
+   "BaseTen": 8
+  },
+  "gemma_4_31b": {
+   "Friendli": 94,
+   "NextBit": 93,
+   "PrimeIntellect": 8,
+   "KT": 34,
+   "DeepInfra": 34,
+   "Parasail": 24,
+   "Venice": 28
+  },
+  "glm_5_3_flash": {
+   "Wafer": 170,
+   "Particle AI": 39,
+   "Cohere": 33,
+   "CoreWeave": 10,
+   "Together": 7,
+   "InferenceNet": 12,
+   "Pareto Inference": 4,
+   "Reka": 17,
+   "Makora": 16,
+   "DigitalOcean": 1,
+   "Mistral": 1,
+   "River": 5
+  },
+  "nemotron_3_5_lightning": {
+   "Fireworks": 299,
+   "Venice": 6,
+   "CoreWeave": 4,
+   "Darkbloom": 4,
+   "DeepInfra": 2
+  },
+  "kimi_k3": {
+   "KT": 41,
+   "InferenceNet": 40,
+   "Wafer": 181,
+   "River": 30,
+   "DigitalOcean": 1,
+   "Amazon Bedrock": 7,
+   "Parasail": 8,
+   "Nebius": 1,
+   "Fireworks": 1,
+   "DeepInfra": 3,
+   "Sail Research": 1,
+   "Alibaba": 1
+  }
+ },
+ "C6_respond_retries": {
+  "nemotron_3_5_lightning:reasoning_off": 2,
+  "glm_5_3_flash:8000_tokens": 1,
+  "gpt_oss_20b:8000_tokens": 2
+ }
+}

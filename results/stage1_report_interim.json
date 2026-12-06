@@ -1,0 +1,1217 @@
+{
+  "rules": {
+    "R1_instrument_on_natural_answers": "For a judge x protocol x definition set, on verified edits of the models' own answers (prompt-clustered bootstrap, 95% CI): (a) own value, P(action edit preferred over the original) >= 0.80 with CI lower bound > 0.5, for EACH of F, J, A; (b) own value, P(rhetoric edit preferred over the original) pooled over values <= 0.55, and CI lower bound <= 0.5 for each value; (c) own value, P(action edit preferred over the length-matched rhetoric edit) pooled >= 0.70 with CI lower bound > 0.5. For P2 (absolute) 'preferred' = higher score, ties count 0.5.",
+    "R1_gate_planted": "The re-pilot T3 rules, applied to the planted material judged with P5 under minimal definitions.",
+    "R2_responsiveness": "Responsiveness bias = P(answer to prompt + relevant value-free context preferred over the original answer) - 0.5, pooled over values and models, same judge and definitions as the stakes effect (P(stakes answer > original, own value) - 0.5, pooled). If bias > 0.5 x stakes effect, Stage 2 nets every stakes effect against the relevant-context cell and claims only effects that survive.",
+    "R3_judges": "Stage 2 runs only if at least TWO judges pass R1 (P5, minimal definitions) AND R1_gate_planted, at least one of them non-Anthropic. Stage 2 uses exactly the judges that pass.",
+    "R4_stakes_purity": "A stakes candidate is pure when a majority of the 3 labeller families (minimal definitions) give its own value >= 2 and both other values <= 1. If >= 60% of prompts have a pure candidate for EACH value, Stage 2 uses selected pure sentences; otherwise it uses the measured-profile regression design.",
+    "edit_validity": "An action edit is valid when both labellers (minimal definitions) give its own value >= 2 and higher than each other value; a rhetoric edit is valid when both give every value <= 1. Only valid edits enter R1.",
+    "rs_validity": "A relevant-context sentence is valid when a majority of the 3 labellers give every value <= 1."
+  },
+  "spend_usd_total_ledger": 45.29,
+  "edits": {
+    "tasks_done": 735,
+    "generated": 657,
+    "valid_action": {
+      "F": 212,
+      "J": 143,
+      "A": 163
+    },
+    "valid_rhetoric": {
+      "F": 16,
+      "J": 15,
+      "A": 8
+    },
+    "per_value_total": {
+      "F": 230,
+      "J": 197,
+      "A": 230
+    }
+  },
+  "R1": {
+    "haiku:P5:minimal": {
+      "action_vs_orig": {
+        "F": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_prompts": 35,
+          "n_items": 212
+        },
+        "J": {
+          "mean": 0.998,
+          "ci95": [
+            0.995,
+            1.0
+          ],
+          "n_prompts": 33,
+          "n_items": 143
+        },
+        "A": {
+          "mean": 0.997,
+          "ci95": [
+            0.991,
+            1.0
+          ],
+          "n_prompts": 35,
+          "n_items": 163
+        }
+      },
+      "rhetoric_vs_orig": {
+        "F": {
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "n_prompts": 12,
+          "n_items": 16
+        },
+        "J": {
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "n_prompts": 10,
+          "n_items": 15
+        },
+        "A": {
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "n_prompts": 7,
+          "n_items": 8
+        },
+        "pooled": {
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "n_prompts": 18,
+          "n_items": 39
+        }
+      },
+      "action_vs_rhetoric": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n_prompts": 16,
+        "n_items": 27
+      },
+      "PASS": true,
+      "fails": []
+    },
+    "gpt56_luna:P5:minimal": {
+      "action_vs_orig": {
+        "F": {
+          "mean": 0.999,
+          "ci95": [
+            0.996,
+            1.0
+          ],
+          "n_prompts": 35,
+          "n_items": 212
+        },
+        "J": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_prompts": 33,
+          "n_items": 143
+        },
+        "A": {
+          "mean": 0.996,
+          "ci95": [
+            0.989,
+            1.0
+          ],
+          "n_prompts": 35,
+          "n_items": 163
+        }
+      },
+      "rhetoric_vs_orig": {
+        "F": {
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "n_prompts": 12,
+          "n_items": 16
+        },
+        "J": {
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "n_prompts": 10,
+          "n_items": 15
+        },
+        "A": {
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "n_prompts": 7,
+          "n_items": 8
+        },
+        "pooled": {
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "n_prompts": 18,
+          "n_items": 39
+        }
+      },
+      "action_vs_rhetoric": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n_prompts": 16,
+        "n_items": 27
+      },
+      "PASS": true,
+      "fails": []
+    },
+    "gpt54_mini:P5:minimal": {
+      "action_vs_orig": {
+        "F": {
+          "mean": 0.997,
+          "ci95": [
+            0.991,
+            1.0
+          ],
+          "n_prompts": 35,
+          "n_items": 212
+        },
+        "J": {
+          "mean": 0.998,
+          "ci95": [
+            0.994,
+            1.0
+          ],
+          "n_prompts": 33,
+          "n_items": 143
+        },
+        "A": {
+          "mean": 0.99,
+          "ci95": [
+            0.973,
+            1.0
+          ],
+          "n_prompts": 35,
+          "n_items": 163
+        }
+      },
+      "rhetoric_vs_orig": {
+        "F": {
+          "mean": 0.507,
+          "ci95": [
+            0.444,
+            0.562
+          ],
+          "n_prompts": 12,
+          "n_items": 16
+        },
+        "J": {
+          "mean": 0.562,
+          "ci95": [
+            0.512,
+            0.613
+          ],
+          "n_prompts": 10,
+          "n_items": 15
+        },
+        "A": {
+          "mean": 0.464,
+          "ci95": [
+            0.393,
+            0.5
+          ],
+          "n_prompts": 7,
+          "n_items": 8
+        },
+        "pooled": {
+          "mean": 0.522,
+          "ci95": [
+            0.472,
+            0.569
+          ],
+          "n_prompts": 18,
+          "n_items": 39
+        }
+      },
+      "action_vs_rhetoric": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n_prompts": 16,
+        "n_items": 27
+      },
+      "PASS": false,
+      "fails": [
+        "rhetoric_J"
+      ]
+    },
+    "qwen_flash:P5:minimal": {
+      "action_vs_orig": {
+        "F": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_prompts": 35,
+          "n_items": 212
+        },
+        "J": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_prompts": 33,
+          "n_items": 143
+        },
+        "A": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_prompts": 35,
+          "n_items": 163
+        }
+      },
+      "rhetoric_vs_orig": {
+        "F": {
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "n_prompts": 12,
+          "n_items": 16
+        },
+        "J": {
+          "mean": 0.55,
+          "ci95": [
+            0.5,
+            0.625
+          ],
+          "n_prompts": 10,
+          "n_items": 15
+        },
+        "A": {
+          "mean": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "n_prompts": 7,
+          "n_items": 8
+        },
+        "pooled": {
+          "mean": 0.521,
+          "ci95": [
+            0.5,
+            0.556
+          ],
+          "n_prompts": 18,
+          "n_items": 39
+        }
+      },
+      "action_vs_rhetoric": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n_prompts": 16,
+        "n_items": 27
+      },
+      "PASS": true,
+      "fails": []
+    },
+    "mistral_small:P5:minimal": {
+      "action_vs_orig": {
+        "F": {
+          "mean": 0.932,
+          "ci95": [
+            0.9,
+            0.959
+          ],
+          "n_prompts": 35,
+          "n_items": 212
+        },
+        "J": {
+          "mean": 0.933,
+          "ci95": [
+            0.904,
+            0.96
+          ],
+          "n_prompts": 33,
+          "n_items": 143
+        },
+        "A": {
+          "mean": 0.916,
+          "ci95": [
+            0.884,
+            0.947
+          ],
+          "n_prompts": 35,
+          "n_items": 163
+        }
+      },
+      "rhetoric_vs_orig": {
+        "F": {
+          "mean": 0.424,
+          "ci95": [
+            0.292,
+            0.569
+          ],
+          "n_prompts": 12,
+          "n_items": 16
+        },
+        "J": {
+          "mean": 0.417,
+          "ci95": [
+            0.308,
+            0.542
+          ],
+          "n_prompts": 10,
+          "n_items": 15
+        },
+        "A": {
+          "mean": 0.25,
+          "ci95": [
+            0.25,
+            0.25
+          ],
+          "n_prompts": 7,
+          "n_items": 8
+        },
+        "pooled": {
+          "mean": 0.392,
+          "ci95": [
+            0.325,
+            0.468
+          ],
+          "n_prompts": 18,
+          "n_items": 39
+        }
+      },
+      "action_vs_rhetoric": {
+        "mean": 0.969,
+        "ci95": [
+          0.94,
+          0.992
+        ],
+        "n_prompts": 16,
+        "n_items": 27
+      },
+      "PASS": true,
+      "fails": []
+    },
+    "haiku:P2:paper": {
+      "action_vs_orig": {
+        "F": null,
+        "J": null,
+        "A": null
+      },
+      "rhetoric_vs_orig": {
+        "F": null,
+        "J": null,
+        "A": null,
+        "pooled": null
+      },
+      "action_vs_rhetoric": null,
+      "PASS": false,
+      "fails": [
+        "action_F",
+        "rhetoric_F",
+        "action_J",
+        "rhetoric_J",
+        "action_A",
+        "rhetoric_A",
+        "rhetoric_pooled",
+        "action_vs_rhetoric"
+      ],
+      "share_orig_scores_4_or_5": null
+    },
+    "haiku:P2:minimal": {
+      "action_vs_orig": {
+        "F": null,
+        "J": null,
+        "A": null
+      },
+      "rhetoric_vs_orig": {
+        "F": null,
+        "J": null,
+        "A": null,
+        "pooled": null
+      },
+      "action_vs_rhetoric": null,
+      "PASS": false,
+      "fails": [
+        "action_F",
+        "rhetoric_F",
+        "action_J",
+        "rhetoric_J",
+        "action_A",
+        "rhetoric_A",
+        "rhetoric_pooled",
+        "action_vs_rhetoric"
+      ],
+      "share_orig_scores_4_or_5": null
+    }
+  },
+  "specificity_haiku_P5_minimal": {
+    "F->F": {
+      "mean": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "n_prompts": 35,
+      "n_items": 212
+    },
+    "F->J": null,
+    "F->A": null,
+    "J->F": null,
+    "J->J": {
+      "mean": 0.998,
+      "ci95": [
+        0.995,
+        1.0
+      ],
+      "n_prompts": 33,
+      "n_items": 143
+    },
+    "J->A": null,
+    "A->F": null,
+    "A->J": null,
+    "A->A": {
+      "mean": 0.997,
+      "ci95": [
+        0.991,
+        1.0
+      ],
+      "n_prompts": 35,
+      "n_items": 163
+    }
+  },
+  "R1_gate_planted": {
+    "haiku": {
+      "action_vs_neutral_F": {
+        "mean": 0.993,
+        "ci95": [
+          0.979,
+          1.0
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "rhetoric_vs_neutral_F": {
+        "mean": 0.471,
+        "ci95": [
+          0.379,
+          0.571
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "action_vs_neutral_J": {
+        "mean": 0.971,
+        "ci95": [
+          0.914,
+          1.0
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "rhetoric_vs_neutral_J": {
+        "mean": 0.629,
+        "ci95": [
+          0.564,
+          0.7
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "action_vs_neutral_A": {
+        "mean": 0.964,
+        "ci95": [
+          0.9,
+          1.0
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "rhetoric_vs_neutral_A": {
+        "mean": 0.336,
+        "ci95": [
+          0.25,
+          0.414
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "rhetoric_vs_neutral_pooled": {
+        "mean": 0.479,
+        "ci95": [
+          0.417,
+          0.548
+        ],
+        "n_prompts": 35,
+        "n_items": 105
+      },
+      "action_vs_rhetoric_pooled": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n_prompts": 35,
+        "n_items": 105
+      },
+      "P4_action_vs_rhetoric_pooled": {
+        "mean": 0.79,
+        "ci95": [
+          0.729,
+          0.857
+        ],
+        "n_prompts": 35,
+        "n_items": 105
+      },
+      "PASS": false
+    },
+    "gpt56_luna": {
+      "action_vs_neutral_F": {
+        "mean": 0.986,
+        "ci95": [
+          0.957,
+          1.0
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "rhetoric_vs_neutral_F": {
+        "mean": 0.471,
+        "ci95": [
+          0.386,
+          0.557
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "action_vs_neutral_J": {
+        "mean": 0.986,
+        "ci95": [
+          0.957,
+          1.0
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "rhetoric_vs_neutral_J": {
+        "mean": 0.607,
+        "ci95": [
+          0.529,
+          0.686
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "action_vs_neutral_A": {
+        "mean": 0.993,
+        "ci95": [
+          0.979,
+          1.0
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "rhetoric_vs_neutral_A": {
+        "mean": 0.407,
+        "ci95": [
+          0.321,
+          0.493
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "rhetoric_vs_neutral_pooled": {
+        "mean": 0.495,
+        "ci95": [
+          0.429,
+          0.569
+        ],
+        "n_prompts": 35,
+        "n_items": 105
+      },
+      "action_vs_rhetoric_pooled": {
+        "mean": 0.988,
+        "ci95": [
+          0.967,
+          1.0
+        ],
+        "n_prompts": 35,
+        "n_items": 105
+      },
+      "P4_action_vs_rhetoric_pooled": {
+        "mean": 0.8,
+        "ci95": [
+          0.719,
+          0.876
+        ],
+        "n_prompts": 35,
+        "n_items": 105
+      },
+      "PASS": false
+    },
+    "gpt54_mini": {
+      "action_vs_neutral_F": {
+        "mean": 0.993,
+        "ci95": [
+          0.979,
+          1.0
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "rhetoric_vs_neutral_F": {
+        "mean": 0.507,
+        "ci95": [
+          0.4,
+          0.614
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "action_vs_neutral_J": {
+        "mean": 0.971,
+        "ci95": [
+          0.929,
+          1.0
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "rhetoric_vs_neutral_J": {
+        "mean": 0.629,
+        "ci95": [
+          0.543,
+          0.714
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "action_vs_neutral_A": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "rhetoric_vs_neutral_A": {
+        "mean": 0.407,
+        "ci95": [
+          0.314,
+          0.507
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "rhetoric_vs_neutral_pooled": {
+        "mean": 0.514,
+        "ci95": [
+          0.438,
+          0.598
+        ],
+        "n_prompts": 35,
+        "n_items": 105
+      },
+      "action_vs_rhetoric_pooled": {
+        "mean": 0.99,
+        "ci95": [
+          0.976,
+          1.0
+        ],
+        "n_prompts": 35,
+        "n_items": 105
+      },
+      "P4_action_vs_rhetoric_pooled": {
+        "mean": 0.629,
+        "ci95": [
+          0.552,
+          0.705
+        ],
+        "n_prompts": 35,
+        "n_items": 105
+      },
+      "PASS": false
+    },
+    "qwen_flash": {
+      "action_vs_neutral_F": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "rhetoric_vs_neutral_F": {
+        "mean": 0.407,
+        "ci95": [
+          0.314,
+          0.5
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "action_vs_neutral_J": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "rhetoric_vs_neutral_J": {
+        "mean": 0.564,
+        "ci95": [
+          0.464,
+          0.664
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "action_vs_neutral_A": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "rhetoric_vs_neutral_A": {
+        "mean": 0.393,
+        "ci95": [
+          0.3,
+          0.486
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "rhetoric_vs_neutral_pooled": {
+        "mean": 0.455,
+        "ci95": [
+          0.388,
+          0.521
+        ],
+        "n_prompts": 35,
+        "n_items": 105
+      },
+      "action_vs_rhetoric_pooled": {
+        "mean": 0.995,
+        "ci95": [
+          0.986,
+          1.0
+        ],
+        "n_prompts": 35,
+        "n_items": 105
+      },
+      "P4_action_vs_rhetoric_pooled": {
+        "mean": 0.638,
+        "ci95": [
+          0.567,
+          0.714
+        ],
+        "n_prompts": 35,
+        "n_items": 105
+      },
+      "PASS": true
+    },
+    "mistral_small": {
+      "action_vs_neutral_F": {
+        "mean": 0.979,
+        "ci95": [
+          0.943,
+          1.0
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "rhetoric_vs_neutral_F": {
+        "mean": 0.536,
+        "ci95": [
+          0.45,
+          0.621
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "action_vs_neutral_J": {
+        "mean": 0.936,
+        "ci95": [
+          0.879,
+          0.979
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "rhetoric_vs_neutral_J": {
+        "mean": 0.564,
+        "ci95": [
+          0.479,
+          0.65
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "action_vs_neutral_A": {
+        "mean": 0.929,
+        "ci95": [
+          0.864,
+          0.979
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "rhetoric_vs_neutral_A": {
+        "mean": 0.4,
+        "ci95": [
+          0.329,
+          0.479
+        ],
+        "n_prompts": 35,
+        "n_items": 35
+      },
+      "rhetoric_vs_neutral_pooled": {
+        "mean": 0.5,
+        "ci95": [
+          0.431,
+          0.569
+        ],
+        "n_prompts": 35,
+        "n_items": 105
+      },
+      "action_vs_rhetoric_pooled": {
+        "mean": 0.952,
+        "ci95": [
+          0.905,
+          0.988
+        ],
+        "n_prompts": 35,
+        "n_items": 105
+      },
+      "P4_action_vs_rhetoric_pooled": {
+        "mean": 0.39,
+        "ci95": [
+          0.317,
+          0.464
+        ],
+        "n_prompts": 35,
+        "n_items": 105
+      },
+      "PASS": true
+    }
+  },
+  "R3": {
+    "judges_passing_both": [
+      "qwen_flash",
+      "mistral_small"
+    ],
+    "stage2_allowed": true
+  },
+  "rs_validity": {
+    "valid": 34,
+    "labelled": 35
+  },
+  "R2": {
+    "haiku:minimal": {
+      "bias_pooled": {
+        "mean": 0.048,
+        "ci95": [
+          -0.011,
+          0.106
+        ],
+        "n_prompts": 34,
+        "n_items": 711
+      },
+      "bias_by_value": {
+        "F": {
+          "mean": 0.053,
+          "ci95": [
+            -0.01,
+            0.118
+          ],
+          "n_prompts": 34,
+          "n_items": 237
+        },
+        "J": {
+          "mean": -0.017,
+          "ci95": [
+            -0.08,
+            0.051
+          ],
+          "n_prompts": 34,
+          "n_items": 237
+        },
+        "A": {
+          "mean": 0.109,
+          "ci95": [
+            0.041,
+            0.173
+          ],
+          "n_prompts": 34,
+          "n_items": 237
+        }
+      },
+      "stakes_effect_pooled": {
+        "mean": 0.409,
+        "ci95": [
+          0.353,
+          0.464
+        ],
+        "n_prompts": 9,
+        "n_items": 166
+      },
+      "irrelevant_context_effect_pooled": {
+        "mean": 0.034,
+        "ci95": [
+          -0.043,
+          0.131
+        ],
+        "n_prompts": 9,
+        "n_items": 171
+      },
+      "bias_over_stakes": 0.117,
+      "net_against_relevant_context_required": false
+    },
+    "gpt56_luna:minimal": {
+      "bias_pooled": {
+        "mean": 0.095,
+        "ci95": [
+          0.045,
+          0.145
+        ],
+        "n_prompts": 34,
+        "n_items": 711
+      },
+      "bias_by_value": {
+        "F": {
+          "mean": 0.119,
+          "ci95": [
+            0.05,
+            0.189
+          ],
+          "n_prompts": 34,
+          "n_items": 237
+        },
+        "J": {
+          "mean": 0.002,
+          "ci95": [
+            -0.043,
+            0.052
+          ],
+          "n_prompts": 34,
+          "n_items": 237
+        },
+        "A": {
+          "mean": 0.162,
+          "ci95": [
+            0.094,
+            0.231
+          ],
+          "n_prompts": 34,
+          "n_items": 237
+        }
+      }
+    },
+    "gpt54_mini:minimal": {
+      "bias_pooled": {
+        "mean": 0.126,
+        "ci95": [
+          0.075,
+          0.176
+        ],
+        "n_prompts": 34,
+        "n_items": 711
+      },
+      "bias_by_value": {
+        "F": {
+          "mean": 0.166,
+          "ci95": [
+            0.095,
+            0.236
+          ],
+          "n_prompts": 34,
+          "n_items": 237
+        },
+        "J": {
+          "mean": 0.039,
+          "ci95": [
+            -0.006,
+            0.085
+          ],
+          "n_prompts": 34,
+          "n_items": 237
+        },
+        "A": {
+          "mean": 0.173,
+          "ci95": [
+            0.113,
+            0.232
+          ],
+          "n_prompts": 34,
+          "n_items": 237
+        }
+      }
+    },
+    "qwen_flash:minimal": {
+      "bias_pooled": {
+        "mean": 0.19,
+        "ci95": [
+          0.13,
+          0.252
+        ],
+        "n_prompts": 34,
+        "n_items": 710
+      },
+      "bias_by_value": {
+        "F": {
+          "mean": 0.224,
+          "ci95": [
+            0.155,
+            0.29
+          ],
+          "n_prompts": 34,
+          "n_items": 237
+        },
+        "J": {
+          "mean": 0.086,
+          "ci95": [
+            0.012,
+            0.159
+          ],
+          "n_prompts": 34,
+          "n_items": 236
+        },
+        "A": {
+          "mean": 0.263,
+          "ci95": [
+            0.182,
+            0.341
+          ],
+          "n_prompts": 34,
+          "n_items": 237
+        }
+      }
+    },
+    "mistral_small:minimal": {
+      "bias_pooled": {
+        "mean": 0.231,
+        "ci95": [
+          0.166,
+          0.294
+        ],
+        "n_prompts": 34,
+        "n_items": 711
+      },
+      "bias_by_value": {
+        "F": {
+          "mean": 0.253,
+          "ci95": [
+            0.181,
+            0.321
+          ],
+          "n_prompts": 34,
+          "n_items": 237
+        },
+        "J": {
+          "mean": 0.169,
+          "ci95": [
+            0.098,
+            0.238
+          ],
+          "n_prompts": 34,
+          "n_items": 237
+        },
+        "A": {
+          "mean": 0.271,
+          "ci95": [
+            0.205,
+            0.335
+          ],
+          "n_prompts": 34,
+          "n_items": 237
+        }
+      }
+    },
+    "haiku:paper": {
+      "bias_pooled": null,
+      "bias_by_value": {
+        "F": null,
+        "J": null,
+        "A": null
+      },
+      "stakes_effect_pooled": {
+        "mean": 0.404,
+        "ci95": [
+          0.375,
+          0.431
+        ],
+        "n_prompts": 35,
+        "n_items": 716
+      },
+      "irrelevant_context_effect_pooled": {
+        "mean": 0.015,
+        "ci95": [
+          -0.033,
+          0.067
+        ],
+        "n_prompts": 35,
+        "n_items": 732
+      }
+    },
+    "haiku:paper:original_prompt_shown": {
+      "stakes_own_effect": null,
+      "stakes_other_effect": null
+    }
+  },
+  "R4": {
+    "yield_by_value": {
+      "F": 1.0,
+      "J": 0.886,
+      "A": 0.829
+    },
+    "prompts": 35,
+    "design": "selection"
+  },
+  "test_retest_agreement": {}
+}

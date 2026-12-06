@@ -1,0 +1,18 @@
+#!/bin/bash
+#PBS -P <project>
+#PBS -q copyq
+#PBS -l ncpus=1,mem=8GB,walltime=10:00:00,storage=scratch/<project>
+#PBS -l wd
+#PBS -j oe
+# Stage 2 (confirmatory). Per-provider caps on Stage 2 spend are enforced in code (stage2.CappedLedger).
+# Submitted as a chain of up to 3 jobs; every run resumes from the caches and retries failed calls.
+set -u
+cd "${FJA_ROOT:-$PBS_O_WORKDIR}"
+source venv/bin/activate
+export S2_N=${S2_N:-84}
+export S2_CAP_ANTHROPIC=${S2_CAP_ANTHROPIC:-16}
+export S2_CAP_OPENROUTER=${S2_CAP_OPENROUTER:-21.5}
+export S2_CAP_OPENAI=${S2_CAP_OPENAI:-30}
+export BUDGET_USD=1000          # the global cap is replaced by the per-provider caps above
+python audit/stage2.py all
+python audit/fja_pilot.py spend

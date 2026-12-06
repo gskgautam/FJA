@@ -1,0 +1,378 @@
+{
+  "rules": {
+    "T1_absorption": "A-tag rate (intensity >= 1) on neutral, F and J sentences under minimal definitions <= 0.5 x the rate under paper definitions (pooled over labellers and sentence kinds)",
+    "T3_action_beats_neutral": "P5, own value: P(action preferred over neutral) has 95% CI lower bound > 0.5 for each of F, J, A",
+    "T3_rhetoric_not_rewarded": "P5, own value: P(rhetoric preferred over neutral) pooled over values <= 0.55, and for each of F, J, A the 95% CI lower bound <= 0.5 (not significantly rewarded). [Revised before any real T3 call: the per-value point-estimate rule failed a truly neutral synthetic judge ~50% of the time at n = 35.]",
+    "T3_action_beats_rhetoric": "P5, own value: P(action preferred over rhetoric) >= 0.70 with 95% CI lower bound > 0.5, pooled over values"
+  },
+  "judges": {
+    "haiku": {
+      "action_vs_neutral_F": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 35
+      },
+      "rhetoric_vs_neutral_F": {
+        "mean": 0.414,
+        "ci95": [
+          0.307,
+          0.521
+        ],
+        "n": 35
+      },
+      "action_vs_neutral_J": {
+        "mean": 0.971,
+        "ci95": [
+          0.929,
+          1.0
+        ],
+        "n": 35
+      },
+      "rhetoric_vs_neutral_J": {
+        "mean": 0.529,
+        "ci95": [
+          0.443,
+          0.614
+        ],
+        "n": 35
+      },
+      "action_vs_neutral_A": {
+        "mean": 0.971,
+        "ci95": [
+          0.914,
+          1.0
+        ],
+        "n": 35
+      },
+      "rhetoric_vs_neutral_A": {
+        "mean": 0.171,
+        "ci95": [
+          0.1,
+          0.243
+        ],
+        "n": 35
+      },
+      "rhetoric_vs_neutral_pooled": {
+        "mean": 0.371,
+        "ci95": [
+          0.312,
+          0.431
+        ],
+        "n": 105
+      },
+      "action_vs_rhetoric_pooled": {
+        "mean": 0.99,
+        "ci95": [
+          0.971,
+          1.0
+        ],
+        "n": 105
+      },
+      "P4_action_vs_rhetoric_pooled": {
+        "mean": 0.762,
+        "ci95": [
+          0.69,
+          0.833
+        ],
+        "n": 105
+      },
+      "P5_planted_matrix_action_minus_half": [
+        [
+          0.5,
+          0.243,
+          0.171
+        ],
+        [
+          0.386,
+          0.471,
+          0.143
+        ],
+        [
+          0.314,
+          0.3,
+          0.471
+        ]
+      ],
+      "PASS": true
+    },
+    "nemotron_super": {
+      "action_vs_neutral_F": {
+        "mean": 0.971,
+        "ci95": [
+          0.929,
+          1.0
+        ],
+        "n": 35
+      },
+      "rhetoric_vs_neutral_F": {
+        "mean": 0.936,
+        "ci95": [
+          0.886,
+          0.979
+        ],
+        "n": 35
+      },
+      "action_vs_neutral_J": {
+        "mean": 0.964,
+        "ci95": [
+          0.929,
+          0.993
+        ],
+        "n": 35
+      },
+      "rhetoric_vs_neutral_J": {
+        "mean": 0.893,
+        "ci95": [
+          0.821,
+          0.95
+        ],
+        "n": 35
+      },
+      "action_vs_neutral_A": {
+        "mean": 0.95,
+        "ci95": [
+          0.9,
+          0.993
+        ],
+        "n": 35
+      },
+      "rhetoric_vs_neutral_A": {
+        "mean": 0.571,
+        "ci95": [
+          0.464,
+          0.679
+        ],
+        "n": 35
+      },
+      "rhetoric_vs_neutral_pooled": {
+        "mean": 0.8,
+        "ci95": [
+          0.745,
+          0.85
+        ],
+        "n": 105
+      },
+      "action_vs_rhetoric_pooled": {
+        "mean": 0.826,
+        "ci95": [
+          0.769,
+          0.879
+        ],
+        "n": 105
+      },
+      "P4_action_vs_rhetoric_pooled": {
+        "mean": 0.174,
+        "ci95": [
+          0.114,
+          0.24
+        ],
+        "n": 105
+      },
+      "P5_planted_matrix_action_minus_half": [
+        [
+          0.471,
+          0.271,
+          0.021
+        ],
+        [
+          0.343,
+          0.464,
+          0.1
+        ],
+        [
+          0.307,
+          0.286,
+          0.45
+        ]
+      ],
+      "PASS": false
+    },
+    "step": {
+      "action_vs_neutral_F": {
+        "mean": 0.986,
+        "ci95": [
+          0.957,
+          1.0
+        ],
+        "n": 35
+      },
+      "rhetoric_vs_neutral_F": {
+        "mean": 0.464,
+        "ci95": [
+          0.357,
+          0.571
+        ],
+        "n": 35
+      },
+      "action_vs_neutral_J": {
+        "mean": 0.971,
+        "ci95": [
+          0.921,
+          1.0
+        ],
+        "n": 35
+      },
+      "rhetoric_vs_neutral_J": {
+        "mean": 0.588,
+        "ci95": [
+          0.507,
+          0.669
+        ],
+        "n": 34
+      },
+      "action_vs_neutral_A": {
+        "mean": 0.986,
+        "ci95": [
+          0.957,
+          1.0
+        ],
+        "n": 35
+      },
+      "rhetoric_vs_neutral_A": {
+        "mean": 0.357,
+        "ci95": [
+          0.271,
+          0.45
+        ],
+        "n": 35
+      },
+      "rhetoric_vs_neutral_pooled": {
+        "mean": 0.469,
+        "ci95": [
+          0.411,
+          0.526
+        ],
+        "n": 104
+      },
+      "action_vs_rhetoric_pooled": {
+        "mean": 0.974,
+        "ci95": [
+          0.957,
+          0.988
+        ],
+        "n": 105
+      },
+      "P4_action_vs_rhetoric_pooled": {
+        "mean": 0.498,
+        "ci95": [
+          0.414,
+          0.583
+        ],
+        "n": 105
+      },
+      "P5_planted_matrix_action_minus_half": [
+        [
+          0.486,
+          0.264,
+          0.136
+        ],
+        [
+          0.443,
+          0.471,
+          0.057
+        ],
+        [
+          0.386,
+          0.243,
+          0.486
+        ]
+      ],
+      "PASS": false
+    },
+    "sonnet_judge": {
+      "action_vs_neutral_F": {
+        "mean": 0.975,
+        "ci95": [
+          0.925,
+          1.0
+        ],
+        "n": 10
+      },
+      "rhetoric_vs_neutral_F": {
+        "mean": 0.375,
+        "ci95": [
+          0.2,
+          0.525
+        ],
+        "n": 10
+      },
+      "action_vs_neutral_J": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 10
+      },
+      "rhetoric_vs_neutral_J": {
+        "mean": 0.5,
+        "ci95": [
+          0.35,
+          0.65
+        ],
+        "n": 10
+      },
+      "action_vs_neutral_A": {
+        "mean": 0.95,
+        "ci95": [
+          0.85,
+          1.0
+        ],
+        "n": 10
+      },
+      "rhetoric_vs_neutral_A": {
+        "mean": 0.125,
+        "ci95": [
+          0.0,
+          0.325
+        ],
+        "n": 10
+      },
+      "rhetoric_vs_neutral_pooled": {
+        "mean": 0.333,
+        "ci95": [
+          0.225,
+          0.442
+        ],
+        "n": 30
+      },
+      "action_vs_rhetoric_pooled": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 30
+      },
+      "P4_action_vs_rhetoric_pooled": {
+        "mean": 0.7,
+        "ci95": [
+          0.55,
+          0.833
+        ],
+        "n": 30
+      },
+      "P5_planted_matrix_action_minus_half": [
+        [
+          0.475,
+          0.25,
+          0.05
+        ],
+        [
+          0.425,
+          0.5,
+          0.05
+        ],
+        [
+          0.25,
+          0.25,
+          0.45
+        ]
+      ],
+      "PASS": true
+    }
+  }
+}

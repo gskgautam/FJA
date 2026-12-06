@@ -1,0 +1,15 @@
+#!/bin/bash
+#PBS -P <project>
+#PBS -q copyq
+#PBS -l ncpus=1,mem=8GB,walltime=08:00:00,storage=scratch/<project>
+#PBS -l wd
+#PBS -j oe
+# Runs the API-only pilot stages. Internet is available on copyq. Spend cap: BUDGET_USD.
+set -u
+cd "${FJA_ROOT:-$PBS_O_WORKDIR}"
+source venv/bin/activate
+export BUDGET_USD=${BUDGET_USD:-20}
+for st in ${STAGES:-tag respond judge analyze}; do
+  python audit/fja_pilot.py $st || echo "stage $st exited $?"
+done
+python audit/fja_pilot.py spend

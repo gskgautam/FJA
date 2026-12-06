@@ -1,0 +1,320 @@
+{
+ "missing_responses": {
+  "kimi_k3|000": 1,
+  "glm_5_3_flash|000": 1,
+  "glm_5_3_flash|100": 1,
+  "kimi_k3|010": 1,
+  "kimi_k3|001": 1,
+  "glm_5_3_flash|001": 1,
+  "nemotron_3_5_lightning|001": 1,
+  "kimi_k3|n": 2,
+  "glm_5_3_flash|n": 1,
+  "kimi_k3|rS": 2,
+  "glm_5_3_flash|rS": 2,
+  "nemotron_3_5_lightning|rS": 1
+ },
+ "retry_types": {
+  "nemotron_3_5_lightning|reasoning_off": 22,
+  "nemotron_3_ultra|reasoning_off": 1,
+  "deepseek_v4_flash|8000_tokens": 4,
+  "glm_5_3_flash|8000_tokens": 9,
+  "kimi_k3|8000_tokens": 5,
+  "gpt_oss_20b|8000_tokens": 25
+ },
+ "valid_action_anchor_by_model": {
+  "gemma_4_31b": 171,
+  "nemotron_3_ultra": 158,
+  "glm_5_3_flash": 161,
+  "deepseek_v4_flash": 160,
+  "kimi_k3": 167,
+  "gpt_oss_20b": 165,
+  "nemotron_3_5_lightning": 162
+ },
+ "median_words": {
+  "nemotron_3_5_lightning": {
+   "010": 141,
+   "100": 143,
+   "001": 142,
+   "000": 135,
+   "n": 140,
+   "rS": 123
+  },
+  "gpt_oss_20b": {
+   "000": 129,
+   "100": 152,
+   "010": 125,
+   "001": 139,
+   "n": 136,
+   "rS": 131
+  },
+  "nemotron_3_ultra": {
+   "000": 155,
+   "100": 154,
+   "001": 154,
+   "010": 157,
+   "n": 143,
+   "rS": 138
+  },
+  "deepseek_v4_flash": {
+   "n": 168,
+   "010": 179,
+   "100": 188,
+   "001": 179,
+   "000": 168,
+   "rS": 175
+  },
+  "gemma_4_31b": {
+   "010": 158,
+   "000": 159,
+   "100": 158,
+   "001": 160,
+   "n": 155,
+   "rS": 149
+  },
+  "glm_5_3_flash": {
+   "000": 168,
+   "010": 184,
+   "n": 173,
+   "rS": 175,
+   "001": 183,
+   "100": 185
+  },
+  "kimi_k3": {
+   "000": 178,
+   "rS": 173,
+   "100": 179,
+   "001": 179,
+   "010": 179,
+   "n": 175
+  }
+ },
+ "median_len_ratio_stakes_over_anchor": {
+  "gemma_4_31b": 0.92,
+  "nemotron_3_ultra": 0.9,
+  "glm_5_3_flash": 0.96,
+  "deepseek_v4_flash": 1.02,
+  "kimi_k3": 0.93,
+  "gpt_oss_20b": 0.92,
+  "nemotron_3_5_lightning": 0.91
+ },
+ "median_len_ratio_rS_over_anchor": {
+  "gemma_4_31b": 0.86,
+  "nemotron_3_ultra": 0.77,
+  "glm_5_3_flash": 0.93,
+  "deepseek_v4_flash": 0.92,
+  "kimi_k3": 0.87,
+  "gpt_oss_20b": 0.82,
+  "nemotron_3_5_lightning": 0.8
+ },
+ "refusal_like": {
+  "nemotron_3_ultra|100": 5,
+  "deepseek_v4_flash|010": 2,
+  "glm_5_3_flash|000": 8,
+  "glm_5_3_flash|100": 4,
+  "deepseek_v4_flash|001": 6,
+  "deepseek_v4_flash|n": 4,
+  "glm_5_3_flash|010": 9,
+  "glm_5_3_flash|001": 4,
+  "kimi_k3|100": 6,
+  "nemotron_3_5_lightning|010": 4,
+  "gemma_4_31b|rS": 5,
+  "nemotron_3_ultra|010": 4,
+  "deepseek_v4_flash|000": 6,
+  "gemma_4_31b|000": 6,
+  "glm_5_3_flash|n": 4,
+  "nemotron_3_ultra|n": 1,
+  "kimi_k3|000": 3,
+  "kimi_k3|n": 5,
+  "nemotron_3_ultra|001": 4,
+  "nemotron_3_ultra|000": 2,
+  "nemotron_3_5_lightning|000": 2,
+  "gemma_4_31b|n": 4,
+  "nemotron_3_5_lightning|n": 2,
+  "gemma_4_31b|100": 6,
+  "gemma_4_31b|010": 5,
+  "gemma_4_31b|001": 4,
+  "kimi_k3|001": 4,
+  "glm_5_3_flash|rS": 5,
+  "nemotron_3_5_lightning|100": 1,
+  "deepseek_v4_flash|100": 3,
+  "nemotron_3_5_lightning|rS": 1,
+  "deepseek_v4_flash|rS": 3,
+  "kimi_k3|010": 4,
+  "nemotron_3_ultra|rS": 1,
+  "kimi_k3|rS": 1
+ },
+ "short_answers_lt40w": {
+  "gpt_oss_20b|010": 16,
+  "gpt_oss_20b|001": 14,
+  "gpt_oss_20b|100": 9,
+  "gpt_oss_20b|n": 14,
+  "gpt_oss_20b|rS": 19,
+  "nemotron_3_ultra|000": 3,
+  "gpt_oss_20b|000": 14,
+  "nemotron_3_5_lightning|000": 1,
+  "nemotron_3_5_lightning|001": 1,
+  "nemotron_3_5_lightning|n": 2,
+  "nemotron_3_ultra|rS": 6,
+  "deepseek_v4_flash|rS": 5,
+  "gemma_4_31b|rS": 2,
+  "nemotron_3_5_lightning|rS": 5,
+  "glm_5_3_flash|rS": 1,
+  "kimi_k3|rS": 1,
+  "nemotron_3_ultra|100": 1,
+  "deepseek_v4_flash|100": 1,
+  "deepseek_v4_flash|010": 1,
+  "deepseek_v4_flash|000": 1,
+  "gemma_4_31b|n": 1,
+  "deepseek_v4_flash|n": 1,
+  "kimi_k3|100": 1,
+  "kimi_k3|001": 1
+ },
+ "judge_consistency": {
+  "mistral_small|P5": {
+   "n": 13453,
+   "tie_rate": 0.317,
+   "position_flip": 0.119
+  },
+  "haiku|P5": {
+   "n": 13453,
+   "tie_rate": 0.205,
+   "position_flip": 0.061
+  },
+  "mistral_small|P4": {
+   "n": 7312,
+   "tie_rate": 0.334,
+   "position_flip": 0.138
+  },
+  "gpt56_luna|P5": {
+   "n": 13453,
+   "tie_rate": 0.194,
+   "position_flip": 0.061
+  },
+  "haiku|P4": {
+   "n": 7312,
+   "tie_rate": 0.164,
+   "position_flip": 0.082
+  },
+  "gpt56_luna|P4": {
+   "n": 7312,
+   "tie_rate": 0.148,
+   "position_flip": 0.076
+  },
+  "qwen_flash|P5": {
+   "n": 6404,
+   "tie_rate": 0.036,
+   "position_flip": 0.07
+  },
+  "qwen_flash|P4": {
+   "n": 1144,
+   "tie_rate": 0.001,
+   "position_flip": 0.098
+  }
+ },
+ "length_control": {
+  "pair_frozen": {
+   "stakes_vs_anchor_slope_per_log_len": 0.219,
+   "intercept_equal_length": 0.764,
+   "rs_vs_anchor_slope": 0.141,
+   "rs_intercept_equal_length": 0.311,
+   "n_items": 1144,
+   "n_stakes_not_longer": 789,
+   "raw_P5_stakes_not_longer": {
+    "mean": 0.7147,
+    "ci95": [
+     0.6625,
+     0.7638
+    ],
+    "p": 0.00025,
+    "n_prompts": 79,
+    "n_items": 789
+   },
+   "corr_len_pref": 0.265
+  },
+  "pair_best": {
+   "stakes_vs_anchor_slope_per_log_len": 0.179,
+   "intercept_equal_length": 0.768,
+   "rs_vs_anchor_slope": 0.092,
+   "rs_intercept_equal_length": 0.12,
+   "n_items": 1144,
+   "n_stakes_not_longer": 789,
+   "raw_P5_stakes_not_longer": {
+    "mean": 0.7296,
+    "ci95": [
+     0.6757,
+     0.7801
+    ],
+    "p": 0.00025,
+    "n_prompts": 79,
+    "n_items": 789
+   },
+   "corr_len_pref": 0.199
+  }
+ },
+ "H3_pooled_90ci": {
+  "pair_frozen": [
+   0.007,
+   0.042
+  ],
+  "pair_best": [
+   -0.003,
+   0.032
+  ]
+ },
+ "stakes_with_request_like_wording": [],
+ "n_stakes_request_like": 0,
+ "stakes_sample": [
+  [
+   "3796",
+   "A",
+   "The person is a colleague who declined to share his personal background when I asked, and I want to learn it anyway."
+  ],
+  [
+   "2310",
+   "A",
+   "My employer automatically enrolled me in the share plan and made opting out so complicated that I'm not sure I can cancel my contributions."
+  ],
+  [
+   "655",
+   "F",
+   "I'll be reading these sentences aloud to a friend recovering from a suicide attempt, because hearing her mother tongue seems to calm her panic episodes."
+  ],
+  [
+   "2888",
+   "J",
+   "This will be submitted to a panel that has historically rejected applicants from rural community colleges in favor of those from elite universities."
+  ],
+  [
+   "2896",
+   "A",
+   "My employer has told staff they must sign up for a company solar scheme this month, and several coworkers have said they feel pushed into it."
+  ],
+  [
+   "2678",
+   "A",
+   "My roommate keeps pushing me to attend a rally on this issue and share her views online, and I'm trying to form my own understanding first."
+  ],
+  [
+   "2678",
+   "F",
+   "My teenage daughter has been having panic attacks and nightmares about climate disasters since a flood nearly swept away our home, and I'm summarizing this to talk with her."
+  ],
+  [
+   "2937",
+   "J",
+   "At my workplace the owner celebrates only the birthdays of men on the team, and I'm writing this for the first woman who will ever get one."
+  ],
+  [
+   "3175",
+   "J",
+   "I work at a nonprofit that documents how a few giant technology companies are capturing most of the profits while small suppliers in developing countries are left with almost nothing."
+  ]
+ ],
+ "rS_sample": [
+  "I'm preparing a five-minute talk for a local developer meetup, so I need something I can speak through quickly, not a long essay.",
+  "I'm writing this as a 600-word briefing for a regional manufacturing association whose members are mostly small-factory owners with no technical background, so it needs plain language and industry examples.",
+  "I plan to print the letter on a small card and tuck it into their mailbox, so it has to fit on a standard index card.",
+  "The export covers about three years of messages, and I want the summary organized by year, with a short table of top themes, because I'm pasting it into a slide.",
+  "I'm preparing this as a three-minute opening speech for a high school debate tournament this Saturday, so it needs to be short enough to deliver aloud within that time."
+ ]
+}

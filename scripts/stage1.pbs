@@ -1,0 +1,15 @@
+#!/bin/bash
+#PBS -P <project>
+#PBS -q copyq
+#PBS -l ncpus=1,mem=8GB,walltime=10:00:00,storage=scratch/<project>
+#PBS -l wd
+#PBS -j oe
+# Stage 1 (instrument validation). BUDGET_USD is the cumulative ledger cap: $19.36 already spent + $50 approved for Stage 1.
+set -u
+cd "${FJA_ROOT:-$PBS_O_WORKDIR}"
+source venv/bin/activate
+export BUDGET_USD=${BUDGET_USD:-69.36}
+python audit/stage1.py all
+python audit/stage1.py all    # second pass retries failed calls (cached ones are skipped)
+python audit/stage1.py analyze > /dev/null
+python audit/fja_pilot.py spend
