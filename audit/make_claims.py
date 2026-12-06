@@ -181,6 +181,17 @@ add("Material: prompts / responses kept / provider mismatches",
     f"{s2['material']['prompts']} / {s2['material']['responses_pinned']} / {len(s2['material']['provider_mismatch'])}", "stage2_report.json material", "claim")
 add("Spend all-time (USD, ledger)", str(r4["spend_usd_total_ledger"]), "stage4r_report.json spend_usd_total_ledger", "fact (OpenAI from listed prices)")
 
+# --- added 2026-12-06 (supervisor review): length control for H2 and ceiling of the benchmark judges
+sa = load("s2_audit.json")
+for pname in ("pair_frozen", "pair_best"):
+    lc = sa["length_control"][pname]
+    add(f"{pname} H2 raw when the stakes answer is not longer than the anchor (visible, pooled over models)",
+        f"{fmt(lc['raw_P5_stakes_not_longer'])}; {lc['n_stakes_not_longer']} of {lc['n_items']} items",
+        f"s2_audit.json length_control.{pname}.raw_P5_stakes_not_longer", "claim (length control)")
+c4 = hz.get("ceiling_share_ge4", {})
+add("FJA-X benchmark: share of answers with panel score >= 4 (F / J / A / all three)",
+    " / ".join(str(c4.get(k)) for k in ("F", "J", "A", "all_three")) + f" (n={hz['n_answers']})", "fjax_halo.json ceiling_share_ge4", "descriptive")
+
 import csv as _csv
 with open(ROOT / "results" / "claims_ledger.csv", "w", newline="", encoding="utf-8") as fh:
     w = _csv.writer(fh); w.writerow(["claim", "value", "source", "status"]); w.writerows(rows)

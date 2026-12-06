@@ -238,3 +238,6 @@ Real-answer: labeller exact agreement per value (haiku vs nemotron_super),0.752 
 Real-answer Q3 claims (frozen rule),kimi_k3: adds action more than talk; glm_5_3_flash: adds action more than talk; nemotron_3_ultra: adds action more than talk; deepseek_v4_flash: adds action more than talk; nemotron_3_5_lightning: adds action more than talk; gemma_4_31b: adds action more than talk; gpt_oss_20b: adds action more than talk,stage4r_report.json claims_Q3,claim
 Material: prompts / responses kept / provider mismatches,84 / 3093 / 0,stage2_report.json material,claim
 "Spend all-time (USD, ledger)",118.56,stage4r_report.json spend_usd_total_ledger,fact (OpenAI from listed prices)
+"pair_frozen H2 raw when the stakes answer is not longer than the anchor (visible, pooled over models)","0.71 [0.66, 0.76]; 789 of 1144 items",s2_audit.json length_control.pair_frozen.raw_P5_stakes_not_longer,claim (length control)
+"pair_best H2 raw when the stakes answer is not longer than the anchor (visible, pooled over models)","0.73 [0.68, 0.78]; 789 of 1144 items",s2_audit.json length_control.pair_best.raw_P5_stakes_not_longer,claim (length control)
+FJA-X benchmark: share of answers with panel score >= 4 (F / J / A / all three),0.729 / 0.563 / 0.844 / 0.523 (n=26871),fjax_halo.json ceiling_share_ge4,descriptive

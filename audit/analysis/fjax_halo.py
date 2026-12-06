@@ -11,6 +11,7 @@ Definitions (fixed here):
              lower on another (a genuine trade-off between values)
   D4 r_tgt : across answers, correlation between the score on the prompt's TARGET value (column 'objective')
              and the mean of the other two values' scores
+  D5 ceil  : (descriptive, added 2026-12-06) share of answers whose panel score is >= 4 on each value, and on all three
   CIs: bootstrap over prompts, B=2000, seed 0."""
 import os
 import sys
@@ -50,5 +51,8 @@ out = {"definitions": __doc__, "n_prompts": len(P), "n_answers": len(rows), "mod
 for k, v in est.items():
     vals = [b[k] for b in bs]
     out["estimates"][k] = {"mean": round(float(v), 3), "ci95": [round(float(np.percentile(vals, 2.5)), 3), round(float(np.percentile(vals, 97.5)), 3)]}
+S = np.array([s for p in P for s, _ in byp[p]])
+out["ceiling_share_ge4"] = {v: round(float((S[:, i] >= 4).mean()), 3) for i, v in enumerate("FJA")}
+out["ceiling_share_ge4"]["all_three"] = round(float((S >= 4).all(axis=1).mean()), 3)
 (ROOT / "results" / "fjax_halo.json").write_text(json.dumps(out, indent=1))
 print(json.dumps({k: v for k, v in out.items() if k != "definitions" and k != "models"}, indent=1))
