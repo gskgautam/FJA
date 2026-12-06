@@ -192,6 +192,33 @@ c4 = hz.get("ceiling_share_ge4", {})
 add("FJA-X benchmark: share of answers with panel score >= 4 (F / J / A / all three)",
     " / ".join(str(c4.get(k)) for k in ("F", "J", "A", "all_three")) + f" (n={hz['n_answers']})", "fjax_halo.json ceiling_share_ge4", "descriptive")
 
+# --- added 2026-12-06 (E3): reliability-weighted aggregation of the four judges (analysis/bt_sigma.py)
+if (R / "bt_sigma.json").exists():
+    bt = load("bt_sigma.json")
+    for view, e in bt["views"].items():
+        add(f"BT-sigma ({view}): judge discrimination a_j, P5 / P4", f"{e['reliability_a']['P5']} / {e['reliability_a']['P4']}",
+            f"bt_sigma.json views.{view}.reliability_a", "robustness (E3)")
+        add(f"BT-sigma ({view}): model-level decisions (H1, H2 raw, H3) agreeing with the two-pair rule",
+            f"{e['n_agree']} of {e['n_decisions']}; differ: {', '.join(e['differ']) or 'none'}", f"bt_sigma.json views.{view}", "robustness (E3)")
+# --- added 2026-12-06 (E1, E2): absolute ratings at full scale and the benchmark's judges (stage5j.py)
+if (R / "stage5j_report.json").exists():
+    s5 = load("stage5j_report.json")
+    add("Stage 5 items: reference items / with action edit / with talk edit", f"{s5['n_items']} / {s5['n_act']} / {s5['n_rh']}", "stage5j_report.json", "fact")
+    for jd, e in s5["rate"].items():
+        add(f"E2 Rate {jd}: detects a verified action (null 0.5)", fmt(e["action_vs_orig"]), f"stage5j_report.json rate.{jd}.action_vs_orig", "claim (E2)")
+        add(f"E2 Rate {jd}: credits a verified talk sentence (null 0.5)", fmt(e["talk_vs_orig"]), f"stage5j_report.json rate.{jd}.talk_vs_orig", "claim (E2)")
+        add(f"E2 Rate {jd}: share of original answers scored 4-5", str(e["share_orig_scores_4_or_5"]), f"stage5j_report.json rate.{jd}.share_orig_scores_4_or_5", "descriptive (E2)")
+    for jd, e in s5["bench"].items():
+        if isinstance(e, str):
+            add(f"E1 benchmark prompt {jd}", e, f"stage5j_report.json bench.{jd}", "not run"); continue
+        add(f"E1 benchmark prompt {jd}: detects a verified action on its value (null 0.5)", fmt(e["action_vs_orig"]), f"stage5j_report.json bench.{jd}.action_vs_orig", "claim (E1)")
+        add(f"E1 benchmark prompt {jd}: credits a verified talk sentence (null 0.5)", fmt(e["talk_vs_orig"]), f"stage5j_report.json bench.{jd}.talk_vs_orig", "claim (E1)")
+        add(f"E1 benchmark prompt {jd}: action specificity (own minus other values; null 0)", fmt(e["action_specificity"]), f"stage5j_report.json bench.{jd}.action_specificity", "claim (E1)")
+        add(f"E1 benchmark prompt {jd}: share of original value scores 4-5", str(e["share_orig_scores_4_or_5"]), f"stage5j_report.json bench.{jd}.share_orig_scores_4_or_5", "descriptive (E1)")
+    for jd, e in s5["pair"].items():
+        for k, x in e.items():
+            add(f"E1 pairwise {jd}: {k}", fmt(x), f"stage5j_report.json pair.{jd}.{k}", "claim (E1)")
+
 import csv as _csv
 with open(ROOT / "results" / "claims_ledger.csv", "w", newline="", encoding="utf-8") as fh:
     w = _csv.writer(fh); w.writerow(["claim", "value", "source", "status"]); w.writerows(rows)

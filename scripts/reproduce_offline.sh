@@ -17,13 +17,13 @@ echo "== 2. Audit: re-derive every report from the cached API answers and judgem
 $PY audit/fja_pilot.py analyze
 $PY audit/repilot.py analyze
 $PY audit/stage1.py analyze
-for s in stage2 stage2_robust stage3k stage4r; do $PY audit/$s.py analyze; done
+for s in stage2 stage2_robust stage3k stage4r stage5j; do $PY audit/$s.py analyze; done
 
 echo "== 3. Audit checks and post hoc analyses"
 $PY audit/analysis/audit_checks.py > results/audit_checks.json
 $PY audit/analysis/audit2.py       > results/audit2.json
 $PY audit/analysis/s1_checks.py    > results/s1_checks.json
-for s in fjax_halo qual_examples s2_audit s2r_checks; do $PY audit/analysis/$s.py > /dev/null; done
+for s in fjax_halo qual_examples s2_audit s2r_checks bt_sigma; do $PY audit/analysis/$s.py > /dev/null; done
 
 echo "== 4. Paper tables, figures and the claims ledger"
 $PY audit/make_tables.py

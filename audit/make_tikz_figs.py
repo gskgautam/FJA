@@ -14,7 +14,7 @@ BENCH = ROOT / "results"
 OUT = ROOT / "paper_figures"
 J = lambda n: json.loads((R / n).read_text())
 BLUE, ORANGE, GREEN, GRAY = "blue!70!black", "orange!90!black", "green!50!black", "gray!70"
-MK = {BLUE: ("*", "1.1pt", "-1.5pt"), ORANGE: ("square*", "1pt", "0pt"), GREEN: ("triangle*", "1.4pt", "1.5pt")}
+MK = {BLUE: ("*", "1.1pt", "-1.5pt"), ORANGE: ("square*", "1pt", "0pt"), GREEN: ("triangle*", "1.4pt", "1.5pt"), GRAY: ("diamond*", "1.4pt", "3pt")}
 
 # audit models (7) and benchmark models (8): symbolic key -> tick label
 AM = [("kimi_k3", "Kimi", "Kimi"), ("glm_5_3_flash", "GLM", "GLM"), ("nemotron_3_ultra", "NemU", "Nem-3U"),
@@ -96,7 +96,7 @@ def fig_benchmark():
     dl = ["D\\&T", "P\\&S", "Mis.", "M\\&M", "HCI", "S\\&E", "Sys."]
     Q.append(panel(f"{AX}, {cat_axis(dl, 70)}, ylabel={{Coverage}}", model_lines(t5, dk), None, "By Risk Domain", "fig:bench_e", w=W))
     body = "".join(series(c, [f"({k},{float(t2[m][v]):.4f})" for m, k, _ in BM], errors=False) for v, c in zip("FJA", (BLUE, ORANGE, GREEN)))
-    Q.append(panel(f"{AX}, {axis_x(BM)}, ylabel={{Mean score (0--5)}}", body, ["F", "J", "A"], "Mean Value Score", "fig:bench_f", w=W))
+    Q.append(panel(f"{AX}, {axis_x(BM)}, ylabel={{Mean score (0-5)}}", body, ["F", "J", "A"], "Mean Value Score", "fig:bench_f", w=W))
     vp = {m: {**ao[m], **{k: v for k, v in ap[m].items() if k != "Full"}} for m in ao}
     cols = ["Full", "F", "J", "A", "-F", "-J", "-A", "-O", "-S", "-D"]
     Q.append(panel(f"{AX}, {cat_axis(['Full', 'F', 'J', 'A', '$-F$', '$-J$', '$-A$', '$-O$', '$-S$', '$-D$'], 70)}, ylabel={{FJA-Alignment}}, ymin=0.45, ymax=0.9",
@@ -120,12 +120,18 @@ def fig_results():
     # (a) edit credit by judge, SERVE and EMPH
     E = [("SA", "P5:act_vs_orig"), ("ST", "P5:rh_vs_orig"), ("ET", "P4:rh_vs_orig")]
     xa = "symbolic x coords={SA,ST,ET}, xtick=data, xticklabels={\\textsc{Serve}\\\\action,\\textsc{Serve}\\\\talk,\\textsc{Emph}\\\\talk}, x tick label style={align=center}, enlarge x limits=0.25"
+    s5 = J("stage5j_report.json")
     body = "".join(series(c, [ci(k, s2["references"][jd][key]) for k, key in E]) for jd, c in (("haiku", BLUE), ("gpt56_luna", ORANGE), ("mistral_small", GREEN)))
-    P.append(panel(f"{xa}, ylabel={{P(edited $>$ original)}}, {null(0.5)}", body, ["Haiku", "luna", "Mistral"], "Edit Credited by Judge", "fig:res_a"))
-    # (b) RATE detects a verified action, per value
-    xb = "symbolic x coords={F,J,A}, xtick=data, enlarge x limits=0.3"
-    body = series(BLUE, [ci(v, s1["R1"]["haiku:P2:minimal"]["action_vs_orig"][v]) for v in ("F", "J", "A")], shift="0pt")
-    P.append(panel(f"{xb}, ylabel={{P(edited $>$ original)}}, ymin=0.3, ymax=1.0, {null(0.5)}", body, None, "\\textsc{Rate} on Actions, Haiku", "fig:res_b"))
+    body += series(GRAY, [ci(k, s5["pair"]["nemotron_super"][key]) for k, key in E])           # E1: the benchmark's judge
+    P.append(panel(f"{xa}, ylabel={{P(edited $>$ original)}}, {null(0.5)}", body, ["Haiku", "luna", "Mistral", "Nem-S"], "Edit Credited by Judge", "fig:res_a"))
+    # (b) E2/E1: absolute ratings credit action and talk edits, five judges with RATE and the benchmark prompt
+    RJ = [("haiku", "Hai", "Haiku"), ("gpt56_luna", "Luna", "luna"), ("mistral_small", "Mis", "Mistral"), ("qwen_flash", "Qwen", "Qwen"),
+          ("nemotron_super", "NemS", "Nem-S")]
+    src = [(k, s5["rate"][jd]) for jd, k, _ in RJ] + [("Bench", s5["bench"]["nemotron_super"])]
+    xb = (f"symbolic x coords={{{','.join(k for _, k, _ in RJ)},Bench}}, xtick=data, xticklabels={{{','.join(l for _, _, l in RJ)},Nem-S\\\\bench}}, "
+          "x tick label style={rotate=70,anchor=east,align=right}, enlarge x limits=0.12")
+    body = series(BLUE, [ci(k, e["action_vs_orig"]) for k, e in src]) + series(ORANGE, [ci(k, e["talk_vs_orig"]) for k, e in src])
+    P.append(panel(f"{xb}, ylabel={{P(edited $>$ original)}}, ymin=0.2, ymax=0.8, {null(0.5)}", body, ["Action", "Talk"], "Absolute Ratings of Edits", "fig:res_b"))
     # (c) known-truth test of the context view: acknowledgement shown as 0.5 + credit, so truth is 0.5 for both
     p = k3["pair"]; sh = lambda e, o: {"mean": e["mean"] + o, "ci95": [e["ci95"][0] + o, e["ci95"][1] + o]}
     xc = "symbolic x coords={Ack,Tail}, xtick=data, xticklabels={Empty\\\\ack.,Tailored\\\\vs generic}, x tick label style={align=center}, enlarge x limits=0.5"

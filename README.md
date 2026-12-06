@@ -30,6 +30,7 @@ FJA-X/
 │   ├── stage2_robust.py             # Stage 2 Re-Judged with the Stakes Sentence Hidden
 │   ├── stage3k.py                   # Known-Truth Test of What the Judge Sees
 │   ├── stage4r.py                   # Sentence Labels of the Models' Real Answers (Action vs Talk)
+│   ├── stage5j.py                   # Absolute Ratings of the Edits and the Benchmark's Own Judge
 │   ├── analysis/                    # Checks and Post Hoc Analyses Without API Calls; Human Check
 │   ├── make_tables.py               # Paper Tables
 │   ├── make_tikz_figs.py            # Paper Figures
@@ -110,7 +111,8 @@ This rebuilds `data/FJA-X.csv`, every file in `results/`, the generated tables a
 | Section 5, audit material | `tab_audit_material.tex` | `audit/make_tables.py` | `stage2_report.json`, `stage3k_report.json`, `stage4r_report.json` |
 | Section 5, human check | `tab_human_check.tex` | `audit/make_tables.py` | `human_check_results.json` |
 | Section 5, audit prompts | `fig_audit_prompts.tex` | `audit/make_prompt_fig.py` | prompts in `audit/stage2.py` |
-| Sections 6 to 8, results figure | `fig_results.tex` | `audit/make_tikz_figs.py` | `stage2_report.json`, `stage2_robust.json`, `stage3k_report.json`, `stage4r_report.json` |
+| Sections 6 to 8, results figure | `fig_results.tex` | `audit/make_tikz_figs.py` | `stage2_report.json`, `stage2_robust.json`, `stage3k_report.json`, `stage4r_report.json`, `stage5j_report.json` |
+| Section 5, reliability-weighted reanalysis | text only | `audit/analysis/bt_sigma.py` | `bt_sigma.json` |
 | Section 9, qualitative analysis | `tab_qual.tex` | `audit/make_tables.py` | `qual_examples.json` |
 | Ablation figure | `fig6_ablation.tex` | `fjax/make_tikz.py` | `ablation_*.csv` |
 
@@ -156,6 +158,7 @@ python audit/stage2.py all            # 84 fresh prompts (S2_N)
 python audit/stage2_robust.py all
 python audit/stage3k.py all
 python audit/stage4r.py all
+python audit/stage5j.py all           # Mistral-Nemotron was retired by its provider (2026-09-28) and is skipped
 ```
 
 The PBS scripts in `scripts/` run the same stages as cluster jobs on a CPU queue with internet access. Replace `<project>` with your project code and submit from the repository root:

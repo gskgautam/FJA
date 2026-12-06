@@ -1,0 +1,13 @@
+#!/bin/bash
+#PBS -P <project>
+#PBS -q copyq
+#PBS -l ncpus=1,mem=8GB,walltime=10:00:00,storage=scratch/<project>
+#PBS -l wd
+#PBS -j oe
+# Stage 5 (E1, E2): absolute ratings at full scale and the benchmark's judges on the Stage 2 reference edits.
+set -u
+cd "${FJA_ROOT:-$PBS_O_WORKDIR}"
+source venv/bin/activate
+export S2_N=84
+python audit/stage5j.py all
+python audit/fja_pilot.py spend

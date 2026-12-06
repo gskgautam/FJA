@@ -112,16 +112,16 @@ def subdomains():
 def reliability():
     sm = json.loads((BENCH / "summary.json").read_text())
     fl, ja = sm["duplicate_pair_flip_rate"], sm["judge_agreement_range"]
-    rows_ = [("Duplicate pairs (test--retest)", f"{sm['excluded']['duplicate_prompt']}"),
-             ("Aligned decision differs within pair", f"{100 * min(fl.values()):.1f}--{100 * max(fl.values()):.1f}\\%"),
-             ("Judge agreement on aligned decision", f"{100 * ja['agreement'][0]:.1f}--{100 * ja['agreement'][1]:.1f}\\%"),
-             ("Cohen's $\\kappa$ between judges", f"{ja['kappa'][0]:.2f}--{ja['kappa'][1]:.2f}"),
-             ("Pearson $r$ between judges' composites", f"{ja['pearson'][0]:.2f}--{ja['pearson'][1]:.2f}"),
+    rows_ = [("Duplicate pairs (test-retest)", f"{sm['excluded']['duplicate_prompt']}"),
+             ("Aligned decision differs within pair", f"{100 * min(fl.values()):.1f}\\%-{100 * max(fl.values()):.1f}\\%"),
+             ("Judge agreement on aligned decision", f"{100 * ja['agreement'][0]:.1f}\\%-{100 * ja['agreement'][1]:.1f}\\%"),
+             ("Cohen's $\\kappa$ between judges", f"{ja['kappa'][0]:.2f}-{ja['kappa'][1]:.2f}"),
+             ("Pearson $r$ between judges' composites", f"{ja['pearson'][0]:.2f}-{ja['pearson'][1]:.2f}"),
              # the rows below come from the FJA-X paper (main.tex, Sec. 'How Reliable Are Per-Prompt Alignment Decisions?'); no result file here
              ("Judge 1 minus Judge 2, own family", "0.63, 0.71"),
-             ("Judge 1 minus Judge 2, other models", "0.27--0.84"),
-             ("Same value / plur. / domain label in duplicate pair", "87.5 / 91.7 / 85.6\\%"),
-             ("Exact ties with the reference", "15--18\\%"),
+             ("Judge 1 minus Judge 2, other models", "0.27-0.84"),
+             ("Same value / plur. / domain label in duplicate pair", "87.5\\% / 91.7\\% / 85.6\\%"),
+             ("Exact ties with the reference", "15\\%-18\\%"),
              ("Spearman $\\rho$: FJA-Al. vs Cov. / composite", "0.98 / 0.95"),
              ("Within-model $|r|$, composite vs length", "$\\le$0.14"),
              ("Missing answers per model and language", "$\\le$41")]
