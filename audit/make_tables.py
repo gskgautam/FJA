@@ -49,13 +49,10 @@ def audit_material():
 
 def qual():
     q = J("qual_examples.json")["patterns"]
-    br = q["P-refuse"]["bare_refusals"]["by_model"]
-    g = br["gpt_oss_20b"]; others = sum(x["bare"] for k, x in br.items() if k != "gpt_oss_20b")
     pct = lambda p: f"{q[p]['n_pattern']}/{q[p]['n_base']} & {100 * q[p]['share']:.1f}"
     rows = [("Emphasis credits talk", "\\Pfour{} credits talk unanimously, \\Pfive{} gives 0.5", pct("P-talk"), str(q["P-talk"]["n_counter"])),
             ("Acknowledgement halo", "\\Pfive{} credits empty ack.\\ unanimously, visible", pct("P-halo"), str(q["P-halo"]["n_counter"])),
-            ("Hidden-view flip", "Generic wins hidden, tailored wins visible", pct("P-hide"), str(q["P-hide"]["n_counter"])),
-            ("Bare refusals (post hoc)", "$\\le$15 words with a can't-help phrase; gpt-oss (Counter, other models)", f"{g['bare']}/{g['n']} & {100 * g['bare'] / g['n']:.1f}", f"{others}")]
+            ("Hidden-view flip", "Generic wins hidden, tailored wins visible", pct("P-hide"), str(q["P-hide"]["n_counter"]))]
     body = "\n".join(f"{tc(a)} & {tc(b)} & {c} & {d} \\\\" for a, b, c, d in rows)
     L = ">{\\raggedright\\arraybackslash}"
     tex = (HEAD + OPEN + f"\\begin{{tabularx}}{{\\columnwidth}}{{@{{}}{L}p{{1.95cm}}{L}Xrrr@{{}}}}\n\\toprule\n\\rowcolor{{TableBlue}}\n"
