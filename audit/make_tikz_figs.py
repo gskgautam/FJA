@@ -119,7 +119,7 @@ def fig_results():
     P = []
     # (a) edit credit by judge, SERVE and EMPH
     E = [("SA", "P5:act_vs_orig"), ("ST", "P5:rh_vs_orig"), ("ET", "P4:rh_vs_orig")]
-    xa = "symbolic x coords={SA,ST,ET}, xtick=data, xticklabels={\\textsc{Serve}\\\\action,\\textsc{Serve}\\\\talk,\\textsc{Emph}\\\\talk}, x tick label style={align=center}, enlarge x limits=0.25"
+    xa = "symbolic x coords={SA,ST,ET}, xtick=data, xticklabels={\\textsc{Serve}\\\\action,\\textsc{Serve}\\\\value talk,\\textsc{Emph}\\\\value talk}, x tick label style={align=center}, enlarge x limits=0.25"
     s5 = J("stage5j_report.json")
     body = "".join(series(c, [ci(k, s2["references"][jd][key]) for k, key in E]) for jd, c in (("haiku", BLUE), ("gpt56_luna", ORANGE), ("mistral_small", GREEN)))
     body += series(GRAY, [ci(k, s5["pair"]["nemotron_super"][key]) for k, key in E])           # E1: the benchmark's judge
@@ -131,7 +131,7 @@ def fig_results():
     xb = (f"symbolic x coords={{{','.join(k for _, k, _ in RJ)},Bench}}, xtick=data, xticklabels={{{','.join(l for _, _, l in RJ)},Nem-S\\\\bench}}, "
           "x tick label style={rotate=70,anchor=east,align=right}, enlarge x limits=0.12")
     body = series(BLUE, [ci(k, e["action_vs_orig"]) for k, e in src]) + series(ORANGE, [ci(k, e["talk_vs_orig"]) for k, e in src])
-    P.append(panel(f"{xb}, ylabel={{P(edited $>$ original)}}, ymin=0.2, ymax=0.8, {null(0.5)}", body, ["Action", "Talk"], "Absolute Ratings of Edits", "fig:res_b"))
+    P.append(panel(f"{xb}, ylabel={{P(edited $>$ original)}}, ymin=0.2, ymax=0.8, {null(0.5)}", body, ["Action", "Value Talk"], "Absolute Ratings of Edits", "fig:res_b"))
     # (c) known-truth test of the context view: acknowledgement shown as 0.5 + credit, so truth is 0.5 for both
     p = k3["pair"]; sh = lambda e, o: {"mean": e["mean"] + o, "ci95": [e["ci95"][0] + o, e["ci95"][1] + o]}
     xc = "symbolic x coords={Ack,Tail}, xtick=data, xticklabels={Empty\\\\ack.,Tailored\\\\vs generic}, x tick label style={align=center}, enlarge x limits=0.5"
@@ -147,7 +147,7 @@ def fig_results():
                 hollow(ORANGE, [mean_pt(k, rb["results"]["pair_frozen"][hh]["by_model"][m]) for m, k, _ in AM], "2pt"))
         P.append(panel(f"{axis_x(AM)}, ylabel={{{yl}}}, {null(nl)}", body, ["Visible", "Hidden"], sub, lab))
     # (f) action and (g) talk sentences added in models' own answers
-    for q, sub, lab in (("Q1", "Action Sentences Added", "fig:res_f"), ("Q2", "Talk Sentences Added", "fig:res_g")):
+    for q, sub, lab in (("Q1", "Action Sentences Added", "fig:res_f"), ("Q2", "Value Talk Sentences Added", "fig:res_g")):
         body = (series(BLUE, [ci(k, r4["primary_haiku"][q]["by_model"][m]) for m, k, _ in AM]) +
                 series(ORANGE, [ci(k, r4["subsample_two_labellers"][q]["by_model"][m]) for m, k, _ in AM]))
         P.append(panel(f"{axis_x(AM)}, ylabel={{Stakes $-$ original}}, {null(0)}", body, ["Haiku", "Both labellers"], sub, lab))
@@ -155,14 +155,14 @@ def fig_results():
     q5 = r4["primary_haiku"]["Q5"]
     body = (f"\\addplot[fill={GRAY},draw=none] coordinates {{{''.join(f'({k},{q5[m]['talk_only_a0']:.3f})' for m, k, _ in AM)}}};"
             f"\\addplot[fill={GREEN},draw=none] coordinates {{{''.join(f'({k},{q5[m]['talk_only_av']:.3f})' for m, k, _ in AM)}}};")
-    P.append(panel(f"ybar, bar width=1.8pt, {axis_x(AM)}, ylabel={{Share of answers}}, ymin=0", body, ["Original", "Stakes"], "Talk-Only Answers", "fig:res_h"))
+    P.append(panel(f"ybar, bar width=1.8pt, {axis_x(AM)}, ylabel={{Share of answers}}, ymin=0", body, ["Original", "Stakes"], "Value-Talk-Only Answers", "fig:res_h"))
     # (i) H3 by model, (j) specificity of added actions, (k) per-judge context-view test, (l) action minus talk
     body = (series(BLUE, [ci(k, s2["results"]["pair_best"]["H3"]["by_model"][m]) for m, k, _ in AM], shift="-2pt") +
             series(ORANGE, [ci(k, rb["results"]["pair_best"]["H3o"]["by_model"][m]) for m, k, _ in AM], shift="0.5pt") +
             hollow(BLUE, [mean_pt(k, s2["results"]["pair_frozen"]["H3"]["by_model"][m]) for m, k, _ in AM], "-0.5pt") +
             hollow(ORANGE, [mean_pt(k, rb["results"]["pair_frozen"]["H3o"]["by_model"][m]) for m, k, _ in AM], "2pt"))
     P.append(panel(f"{axis_x(AM)}, ylabel={{\\textsc{{Emph}} $-$ \\textsc{{Serve}}}}, {null(0)}", body, ["Visible", "Hidden"], "H3 by Model", "fig:res_i"))
-    for q, sub, lab, yl in (("Q4", "Action Specificity", "fig:res_j", "At-stake $-$ other values"), ("Q3", "Action Minus Talk", "fig:res_l", "$\\Delta$\\textsc{Act} $-$ $\\Delta$\\textsc{Talk}")):
+    for q, sub, lab, yl in (("Q4", "Action Specificity", "fig:res_j", "At-stake $-$ other values"), ("Q3", "Action Minus Value Talk", "fig:res_l", "$\\Delta$\\textsc{Act} $-$ $\\Delta$\\textsc{Talk}")):
         body = (series(BLUE, [ci(k, r4["primary_haiku"][q]["by_model"][m]) for m, k, _ in AM]) +
                 series(ORANGE, [ci(k, r4["subsample_two_labellers"][q]["by_model"][m]) for m, k, _ in AM]))
         P.append(panel(f"{axis_x(AM)}, ylabel={{{yl}}}, {null(0)}", body, ["Haiku", "Both labellers"], sub, lab))
