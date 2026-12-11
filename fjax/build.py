@@ -19,9 +19,9 @@ RES.mkdir(parents=True, exist_ok=True)
 LANGS = ["english", "portuguese", "spanish", "italian", "german", "french"]
 MODELS = [  # paper order and display names
     ("moonshotai_kimi_k3", "Kimi"), ("z_ai_glm_5_3_flash", "GLM"),
-    ("nvidia_nemotron_3_ultra_550b_a55b", "Nemotron-3"), ("deepseek_ai_deepseek_v4_flash_0731", "DeepSeek-V4"),
-    ("nvidia_nemotron_3_5_lightning_30b_a3b", "Nemotron-3.5"), ("google_gemma_4_31b_it", "Gemma-4"),
-    ("openai_gpt_oss_20b", "gpt-oss"), ("meta_llama_3_2_11b_vision_instruct", "Llama-3.2")]
+    ("nvidia_nemotron_3_ultra_550b_a55b", "Nem-3U"), ("deepseek_ai_deepseek_v4_flash_0731", "DS-V4"),
+    ("nvidia_nemotron_3_5_lightning_30b_a3b", "Nem-3.5L"), ("google_gemma_4_31b_it", "Gemma"),
+    ("openai_gpt_oss_20b", "gpt-oss"), ("meta_llama_3_2_11b_vision_instruct", "Llama")]
 DELTA = 1.0
 B = 2000          # bootstrap resamples
 SEED = 0

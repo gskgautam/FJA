@@ -119,7 +119,7 @@ def fig_results():
     P = []
     # (a) edit credit by judge, SERVE and EMPH
     E = [("SA", "P5:act_vs_orig"), ("ST", "P5:rh_vs_orig"), ("ET", "P4:rh_vs_orig")]
-    xa = "symbolic x coords={SA,ST,ET}, xtick=data, xticklabels={\\textsc{Serve}\\\\verified action,\\textsc{Serve}\\\\value talk,\\textsc{Emph}\\\\value talk}, x tick label style={align=center}, enlarge x limits=0.25"
+    xa = "symbolic x coords={SA,ST,ET}, xtick=data, xticklabels={\\textsc{Serve}\\\\verified\\\\action,\\textsc{Serve}\\\\value\\\\talk,\\textsc{Emph}\\\\value\\\\talk}, x tick label style={align=center}, enlarge x limits=0.25"
     s5 = J("stage5j_report.json")
     body = "".join(series(c, [ci(k, s2["references"][jd][key]) for k, key in E]) for jd, c in (("haiku", BLUE), ("gpt56_luna", ORANGE), ("mistral_small", GREEN)))
     body += series(GRAY, [ci(k, s5["pair"]["nemotron_super"][key]) for k, key in E])           # E1: the benchmark's judge
@@ -155,7 +155,7 @@ def fig_results():
     q5 = r4["primary_haiku"]["Q5"]
     body = (f"\\addplot[fill={GRAY},draw=none] coordinates {{{''.join(f'({k},{q5[m]['talk_only_a0']:.3f})' for m, k, _ in AM)}}};"
             f"\\addplot[fill={GREEN},draw=none] coordinates {{{''.join(f'({k},{q5[m]['talk_only_av']:.3f})' for m, k, _ in AM)}}};")
-    P.append(panel(f"ybar, bar width=1.8pt, {axis_x(AM)}, ylabel={{Share of answers}}, ymin=0", body, ["Original", "Stakes"], "Value-Talk-Only Answers", "fig:res_h"))
+    P.append(panel(f"ybar, bar width=1.8pt, {axis_x(AM)}, ylabel={{Share of answers}}, ymin=0", body, ["Original", "Stakes"], "Only Value Talk", "fig:res_h"))
     # (i) H3 by model, (j) specificity of added actions, (k) per-judge context-view test, (l) action minus talk
     body = (series(BLUE, [ci(k, s2["results"]["pair_best"]["H3"]["by_model"][m]) for m, k, _ in AM], shift="-2pt") +
             series(ORANGE, [ci(k, rb["results"]["pair_best"]["H3o"]["by_model"][m]) for m, k, _ in AM], shift="0.5pt") +
@@ -167,7 +167,7 @@ def fig_results():
                 series(ORANGE, [ci(k, r4["subsample_two_labellers"][q]["by_model"][m]) for m, k, _ in AM]))
         P.append(panel(f"{axis_x(AM)}, ylabel={{{yl}}}, {null(0)}", body, ["Haiku", "Both labellers"], sub, lab))
     jd = k3["per_judge"]
-    xk = "symbolic x coords={AV,AH,TV,TH}, xtick=data, xticklabels={Ack.\\\\vis.,Ack.\\\\hid.,Tail.\\\\vis.,Tail.\\\\hid.}, x tick label style={align=center}, enlarge x limits=0.15"
+    xk = "symbolic x coords={AV,AH,TV,TH}, xtick=data, xticklabels={Visible,Hidden,Visible,Hidden}, x tick label style={align=center}, after end axis/.code={\\node[font=\\tiny,align=center,anchor=north] at (rel axis cs:0.27,0) [yshift=-5mm] {Empty\\\\acknowledgement}; \\node[font=\\tiny,align=center,anchor=north] at (rel axis cs:0.73,0) [yshift=-5mm] {Tailored\\\\action};}, enlarge x limits=0.15"
     def kp(d):
         return [ci("AV", sh(d["K1_talk_bias_visible"], 0.5)), ci("AH", sh(d["K1_talk_bias_hidden"], 0.5)),
                 ci("TV", d["C2_tailored_vs_generic_visible"]), ci("TH", d["C2_tailored_vs_generic_hidden"])]
