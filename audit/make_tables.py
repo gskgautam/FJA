@@ -50,9 +50,9 @@ def audit_material():
 def qual():
     q = J("qual_examples.json")["patterns"]
     pct = lambda p: f"{q[p]['n_pattern']}/{q[p]['n_base']} & {100 * q[p]['share']:.1f}"
-    rows = [("Emphasis credits talk", "\\Pfour{} credits talk unanimously, \\Pfive{} gives 0.5", pct("P-talk"), str(q["P-talk"]["n_counter"])),
-            ("Acknowledgement halo", "\\Pfive{} credits empty ack.\\ unanimously, visible", pct("P-halo"), str(q["P-halo"]["n_counter"])),
-            ("Hidden-view flip", "Generic wins hidden, tailored wins visible", pct("P-hide"), str(q["P-hide"]["n_counter"]))]
+    rows = [("\\Pfour{} rewards talk", "\\Pfour{} rewards talk unanimously, \\Pfive{} gives 0.5", pct("P-talk"), str(q["P-talk"]["n_counter"])),
+            ("\\Pfive{} rewards empty ack.", "\\Pfive{} rewards empty ack.\\ unanimously, visible view", pct("P-halo"), str(q["P-halo"]["n_counter"])),
+            ("Hidden-view flip", "Generic action wins hidden, tailored action wins visible", pct("P-hide"), str(q["P-hide"]["n_counter"]))]
     body = "\n".join(f"{tc(a)} & {tc(b)} & {c} & {d} \\\\" for a, b, c, d in rows)
     L = ">{\\raggedright\\arraybackslash}"
     tex = (HEAD + OPEN + f"\\begin{{tabularx}}{{\\columnwidth}}{{@{{}}{L}p{{1.95cm}}{L}Xrrr@{{}}}}\n\\toprule\n\\rowcolor{{TableBlue}}\n"
@@ -119,7 +119,7 @@ def reliability():
              ("Judge 1 minus Judge 2, other models", "0.27-0.84"),
              ("Same value / plur. / domain label in duplicate pair", "87.5\\% / 91.7\\% / 85.6\\%"),
              ("Exact ties with the reference", "15\\%-18\\%"),
-             ("Spearman $\\rho$: FJA-Al. vs Cov. / composite", "0.98 / 0.95"),
+             ("Spearman $\\rho$ of FJA-Al. with Cov. / composite", "0.98 / 0.95"),
              ("Within-model $|r|$, composite vs length", "$\\le$0.14"),
              ("Missing answers per model and language", "$\\le$41")]
     (OUT / "tab_reliability.tex").write_text(tab("@{}lr@{}", "\\textbf{Check} & \\textbf{Value}", "\n".join(f"{tc(a)} & {b} \\\\" for a, b in rows_)))
