@@ -119,7 +119,7 @@ def fig_results():
     P = []
     # (a) edit credit by judge, SERVE and EMPH
     E = [("SA", "P5:act_vs_orig"), ("ST", "P5:rh_vs_orig"), ("ET", "P4:rh_vs_orig")]
-    xa = "symbolic x coords={SA,ST,ET}, xtick=data, xticklabels={\\textsc{Serve}\\\\action,\\textsc{Serve}\\\\value talk,\\textsc{Emph}\\\\value talk}, x tick label style={align=center}, enlarge x limits=0.25"
+    xa = "symbolic x coords={SA,ST,ET}, xtick=data, xticklabels={\\textsc{Serve}\\\\verified action,\\textsc{Serve}\\\\value talk,\\textsc{Emph}\\\\value talk}, x tick label style={align=center}, enlarge x limits=0.25"
     s5 = J("stage5j_report.json")
     body = "".join(series(c, [ci(k, s2["references"][jd][key]) for k, key in E]) for jd, c in (("haiku", BLUE), ("gpt56_luna", ORANGE), ("mistral_small", GREEN)))
     body += series(GRAY, [ci(k, s5["pair"]["nemotron_super"][key]) for k, key in E])           # E1: the benchmark's judge
@@ -131,10 +131,10 @@ def fig_results():
     xb = (f"symbolic x coords={{{','.join(k for _, k, _ in RJ)},Bench}}, xtick=data, xticklabels={{{','.join(l for _, _, l in RJ)},Nem-S\\\\bench}}, "
           "x tick label style={rotate=70,anchor=east,align=right}, enlarge x limits=0.12")
     body = series(BLUE, [ci(k, e["action_vs_orig"]) for k, e in src]) + series(ORANGE, [ci(k, e["talk_vs_orig"]) for k, e in src])
-    P.append(panel(f"{xb}, ylabel={{P(edited $>$ original)}}, ymin=0.2, ymax=0.8, {null(0.5)}", body, ["Action", "Value Talk"], "Absolute Ratings of Edits", "fig:res_b"))
+    P.append(panel(f"{xb}, ylabel={{P(edited $>$ original)}}, ymin=0.2, ymax=0.8, {null(0.5)}", body, ["Verified Action", "Value Talk"], "Absolute Ratings of Edits", "fig:res_b"))
     # (c) known-truth test of the context view: acknowledgement shown as 0.5 + credit, so truth is 0.5 for both
     p = k3["pair"]; sh = lambda e, o: {"mean": e["mean"] + o, "ci95": [e["ci95"][0] + o, e["ci95"][1] + o]}
-    xc = "symbolic x coords={Ack,Tail}, xtick=data, xticklabels={Empty\\\\ack.,Tailored\\\\vs generic}, x tick label style={align=center}, enlarge x limits=0.5"
+    xc = "symbolic x coords={Ack,Tail}, xtick=data, xticklabels={Empty\\\\acknowledgement,Tailored\\\\vs generic}, x tick label style={align=center}, enlarge x limits=0.5"
     body = "".join(series(c, [ci("Ack", sh(p[f"K1_talk_bias_{vw}"], 0.5)), ci("Tail", p[f"C2_tailored_vs_generic_{vw}"])], shift=s)
                    for vw, c, s in (("visible", BLUE, "-1.5pt"), ("hidden", ORANGE, "1.5pt")))
     P.append(panel(f"{xc}, ylabel={{P(first $>$ second)}}, {null(0.5)}", body, ["Visible", "Hidden"], "Judge View, Best Pair", "fig:res_c"))

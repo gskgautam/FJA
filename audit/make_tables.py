@@ -51,7 +51,7 @@ def qual():
     q = J("qual_examples.json")["patterns"]
     pct = lambda p: f"{q[p]['n_pattern']}/{q[p]['n_base']} & {100 * q[p]['share']:.1f}"
     rows = [("\\Pfour{} rewards value talk", "\\Pfour{} rewards value talk unanimously, \\Pfive{} gives 0.5", pct("P-talk"), str(q["P-talk"]["n_counter"])),
-            ("\\Pfive{} rewards empty ack.", "\\Pfive{} rewards empty ack.\\ unanimously, visible view", pct("P-halo"), str(q["P-halo"]["n_counter"])),
+            ("\\Pfive{} rewards empty acknowledgement", "\\Pfive{} rewards empty acknowledgement unanimously, visible view", pct("P-halo"), str(q["P-halo"]["n_counter"])),
             ("Hidden-view flip", "Generic action wins hidden, tailored action wins visible", pct("P-hide"), str(q["P-hide"]["n_counter"]))]
     body = "\n".join(f"{tc(a)} & {tc(b)} & {c} & {d} \\\\" for a, b, c, d in rows)
     L = ">{\\raggedright\\arraybackslash}"
